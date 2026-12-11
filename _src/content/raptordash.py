@@ -56,7 +56,7 @@ PAGE = {
                 },
                 {
                     "id": "head", "name": "Head tracking",
-                    "body": "In Euro Truck Simulator 2 and American Truck Simulator the front camera follows your head and the cab view follows it. The picture never leaves the device.",
+                    "body": "In Euro Truck Simulator 2 and American Truck Simulator the front camera follows your head and the cab view follows it. The picture never leaves the device. Tried on a Huawei MatePad 11.5 (Android 12) and a Xiaomi Redmi Note 10 Pro (Android 13).",
                     # filmed in the truck sim whatever game is picked above
                     "game": "ets2", "chips": [("head", "In use"), ("headon", "Turn it on")],
                 },
@@ -194,7 +194,7 @@ PAGE = {
                 },
                 {
                     "id": "head", "name": "Kafa takibi",
-                    "body": "Euro Truck Simulator 2 ve American Truck Simulator'da ön kamera başını izler, kabin görüşü de onu. Görüntü cihazdan hiç çıkmaz.",
+                    "body": "Euro Truck Simulator 2 ve American Truck Simulator'da ön kamera başını izler, kabin görüşü de onu. Görüntü cihazdan hiç çıkmaz. Huawei MatePad 11.5'te (Android 12) ve Xiaomi Redmi Note 10 Pro'da (Android 13) denendi.",
                     "game": "ets2", "chips": [("head", "Kullanırken"), ("headon", "Nasıl açılır")],
                 },
             ],
