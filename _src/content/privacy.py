@@ -81,7 +81,7 @@ PRIVACY = {
                 ]),
                 ("What it changes in your games", [
                     [
-                        "It switches on a game's telemetry in that game's own settings file, so the game starts sending data.",
+                        "It switches on a game's telemetry in that game's own settings file, so the game starts sending data. It does this by itself for each supported game it finds on your PC, shortly after it starts, and names the games in its window.",
                         "For the button box it may add keys to a game's own controls where an action has none.",
                         "In Euro Truck Simulator 2 and American Truck Simulator it puts two plugins in the game's plugins folder: the open-source telemetry plugin by RenCloud and our own input plugin.",
                         "In BeamNG.drive and Farming Simulator 25 it adds a mod of ours to the game's mods folder.",
@@ -189,7 +189,7 @@ PRIVACY = {
                 ]),
                 ("Oyunlarında ne değiştirir", [
                     [
-                        "Oyunun veri göndermeye başlaması için, o oyunun kendi ayar dosyasında telemetriyi açar.",
+                        "Oyunun veri göndermeye başlaması için, o oyunun kendi ayar dosyasında telemetriyi açar. Bunu bilgisayarında bulduğu, desteklenen her oyun için açıldıktan kısa süre sonra kendiliğinden yapar ve ayarladığı oyunları penceresinde adlarıyla yazar.",
                         "Buton kutusu için, tuşu olmayan bir işleve oyunun kendi kontrollerinde tuş ekleyebilir.",
                         "Euro Truck Simulator 2 ve American Truck Simulator'da oyunun eklenti klasörüne iki eklenti koyar: RenCloud'un açık kaynaklı telemetri eklentisi ve bizim giriş eklentimiz.",
                         "BeamNG.drive ve Farming Simulator 25'te oyunun mod klasörüne bizim bir modumuzu ekler.",
