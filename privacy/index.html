@@ -118,7 +118,7 @@
         <p>Its settings, and a short log of the button-box keys it pressed: the time, the key, whether it worked and the name of the program that was in front. Both are in a RaptorDash folder in your own Windows profile. The log starts over when it reaches half a megabyte, and it is never sent anywhere.</p>
 <h3>The network</h3>
         <p>The bridge serves your phone on your local network, listens there for the packets games send, and announces itself with the PC's name and local address so the app can find it.</p>
-        <p>The opentrack download above is the only connection it ever makes to the internet. It does not check for updates, send statistics or report crashes.</p>
+        <p>By itself the bridge never connects to the internet: no update check in the background, no statistics, no crash reports. It goes online in two cases, each only when you press the button for it: the opentrack download above, and "Is there a new one?" in its window, which asks GitHub whether a newer bridge is out and, if you say so, downloads its installer from there.</p>
 <h3>Uninstalling</h3>
         <p>Uninstalling removes the bridge, its settings and log, its start-with-Windows entry, its input plugin in the truck games, its opentrack profile, and its script and line in DCS World.</p>
         <p>It leaves the rest in place: the telemetry settings and keys it added in your games (the .bak copies are beside them), the telemetry plugin in the truck games, which other tools use too, the mods in BeamNG.drive and Farming Simulator 25, the WRC patch, the firewall rule, and the ViGEmBus driver and opentrack, which have their own entries in Windows' list of installed apps.</p>

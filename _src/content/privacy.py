@@ -10,7 +10,8 @@ these ways and this page changes with it, BEFORE that build goes out:
     owned is asked of Play on the device and kept there, and no receipt goes to
     a server (there is none). The interest form the "Get Pro" button once
     opened left the app with Play Billing (2026-12-10).
-  * the bridge makes any other connection than the opentrack download
+  * the bridge makes any connection the user did not press a button for (today
+    there are two buttons: the opentrack download and its own update)
   * the bridge writes into a game it did not write into before, or its
     uninstaller takes away more or less than "uninstall" says
   * the site loads anything from another host, or sets a cookie
@@ -101,7 +102,7 @@ PRIVACY = {
                 ]),
                 ("The network", [
                     "The bridge serves your phone on your local network, listens there for the packets games send, and announces itself with the PC's name and local address so the app can find it.",
-                    "The opentrack download above is the only connection it ever makes to the internet. It does not check for updates, send statistics or report crashes.",
+                    "By itself the bridge never connects to the internet: no update check in the background, no statistics, no crash reports. It goes online in two cases, each only when you press the button for it: the opentrack download above, and \"Is there a new one?\" in its window, which asks GitHub whether a newer bridge is out and, if you say so, downloads its installer from there.",
                 ]),
                 ("Uninstalling", [
                     "Uninstalling removes the bridge, its settings and log, its start-with-Windows entry, its input plugin in the truck games, its opentrack profile, and its script and line in DCS World.",
@@ -208,7 +209,7 @@ PRIVACY = {
                 ]),
                 ("Ağ", [
                     "Köprü telefonuna yerel ağın üzerinden hizmet verir, oyunların gönderdiği paketleri orada dinler ve uygulama onu bulabilsin diye kendini bilgisayarın adı ve yerel adresiyle duyurur.",
-                    "İnternete yaptığı tek bağlantı yukarıdaki opentrack indirmesidir. Güncelleme denetlemez, istatistik göndermez, çökme raporu göndermez.",
+                    "Köprü kendiliğinden internete hiç bağlanmaz: arka planda güncelleme denetimi yok, istatistik yok, çökme raporu yok. İnternete iki durumda çıkar, ikisinde de yalnızca sen düğmesine bastığında: yukarıdaki opentrack indirmesi ve penceresindeki \"Yeni sürüm var mı?\" düğmesi. O düğme GitHub'a daha yeni bir köprü çıkıp çıkmadığını sorar, sen istersen kurucusunu oradan indirir.",
                 ]),
                 ("Kaldırma", [
                     "Kaldırdığında köprünün kendisi, ayarları ve kaydı, Windows ile başlama kaydı, tır oyunlarındaki giriş eklentisi, opentrack profili ve DCS World'deki betiği ile satırı silinir.",
