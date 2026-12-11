@@ -14,6 +14,8 @@ these ways and this page changes with it, BEFORE that build goes out:
     there are two buttons: the opentrack download and its own update)
   * the bridge writes into a game it did not write into before, or its
     uninstaller takes away more or less than "uninstall" says
+  * the bridge changes a Windows setting it did not change before (2026-12-11:
+    the "Fix" button puts a USB-tethered phone's network adapter last)
   * the site loads anything from another host, or sets a cookie
 
 A part is (id, heading, [(question, [paragraph, ...]), ...]). A paragraph is
@@ -21,7 +23,7 @@ HTML of ours (links only); a list is a paragraph that is a Python list.
 The page's address stays /privacy/: the Play listing points at it.
 """
 
-UPDATED = {"en": "10 December 2026", "tr": "10 Aralık 2026"}
+UPDATED = {"en": "11 December 2026", "tr": "11 Aralık 2026"}
 
 MLKIT = "https://developers.google.com/ml-kit/android-data-disclosure"
 GOOGLE = "https://policies.google.com/privacy"
@@ -94,6 +96,7 @@ PRIVACY = {
                         "A virtual game controller, for games that take the phone's wheel that way. It needs the open-source ViGEmBus driver. The bridge carries that driver's installer and runs it only when you ask; Windows asks for your consent first.",
                         "For head tracking it writes a profile for opentrack, and if you ask it to, downloads opentrack's installer from opentrack's official GitHub release.",
                         "A Windows Firewall rule for itself, when you press the button for it; Windows asks for your consent first.",
+                        "A lower priority for the network adapter of a phone connected with USB tethering, when you press the button for it, so that your PC's internet does not go through the phone; Windows asks for your consent first.",
                         "An entry that starts it with Windows, only if you switch that on.",
                     ],
                 ]),
@@ -106,7 +109,7 @@ PRIVACY = {
                 ]),
                 ("Uninstalling", [
                     "Uninstalling removes the bridge, its settings and log, its start-with-Windows entry, its input plugin in the truck games, its opentrack profile, and its script and line in DCS World.",
-                    "It leaves the rest in place: the telemetry settings and keys it added in your games (the .bak copies are beside them), the telemetry plugin in the truck games, which other tools use too, the mods in BeamNG.drive and Farming Simulator 25, the WRC patch, the firewall rule, and the ViGEmBus driver and opentrack, which have their own entries in Windows' list of installed apps.",
+                    "It leaves the rest in place: the telemetry settings and keys it added in your games (the .bak copies are beside them), the telemetry plugin in the truck games, which other tools use too, the mods in BeamNG.drive and Farming Simulator 25, the WRC patch, the firewall rule, the lowered priority of a tethered phone's adapter, and the ViGEmBus driver and opentrack, which have their own entries in Windows' list of installed apps.",
                 ]),
             ]),
             ("site", "This website", [
@@ -201,6 +204,7 @@ PRIVACY = {
                         "Telefonun direksiyonunu bu yolla alan oyunlar için sanal bir oyun kumandası. Bunun için açık kaynaklı ViGEmBus sürücüsü gerekir. Köprü bu sürücünün kurucusunu yanında taşır ve yalnızca sen isteyince çalıştırır; Windows önce onayını ister.",
                         "Kafa takibi için opentrack'e bir profil yazar; istersen opentrack'in kurucusunu opentrack'in resmi GitHub sürümünden indirir.",
                         "Düğmesine bastığında kendisi için bir Windows Güvenlik Duvarı kuralı; Windows önce onayını ister.",
+                        "Düğmesine bastığında, USB internet paylaşımıyla bağlı telefonun ağ kartına daha düşük bir öncelik; böylece bilgisayarının interneti telefonun üzerinden gitmez. Windows önce onayını ister.",
                         "Windows ile birlikte başlamasını sağlayan bir kayıt, yalnızca sen bunu açarsan.",
                     ],
                 ]),
@@ -213,7 +217,7 @@ PRIVACY = {
                 ]),
                 ("Kaldırma", [
                     "Kaldırdığında köprünün kendisi, ayarları ve kaydı, Windows ile başlama kaydı, tır oyunlarındaki giriş eklentisi, opentrack profili ve DCS World'deki betiği ile satırı silinir.",
-                    "Gerisi yerinde kalır: oyunlarına eklediği telemetri ayarları ve tuşlar (.bak yedekleri yanlarındadır), tır oyunlarındaki telemetri eklentisi (başka araçlar da onu kullanır), BeamNG.drive ve Farming Simulator 25'teki modlar, WRC yaması, güvenlik duvarı kuralı, ve Windows'un yüklü uygulamalar listesinde kendi kayıtları olan ViGEmBus sürücüsü ile opentrack.",
+                    "Gerisi yerinde kalır: oyunlarına eklediği telemetri ayarları ve tuşlar (.bak yedekleri yanlarındadır), tır oyunlarındaki telemetri eklentisi (başka araçlar da onu kullanır), BeamNG.drive ve Farming Simulator 25'teki modlar, WRC yaması, güvenlik duvarı kuralı, kabloyla bağlı telefonun ağ kartına verilen düşük öncelik, ve Windows'un yüklü uygulamalar listesinde kendi kayıtları olan ViGEmBus sürücüsü ile opentrack.",
                 ]),
             ]),
             ("site", "Bu site", [

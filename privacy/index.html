@@ -58,7 +58,7 @@
     <article class="legal-doc">
       <header class="legal-head">
         <h1>Privacy</h1>
-        <p class="legal-meta">RaptorDash, RaptorDash Bridge and this website<br>Last updated 10 December 2026</p>
+        <p class="legal-meta">RaptorDash, RaptorDash Bridge and this website<br>Last updated 11 December 2026</p>
         <p class="legal-lead">RaptorDash collects no personal data. There is no account, no sign-in, no advertising and no analytics of ours, and we run no server that the app or the bridge talks to.</p>
         <div class="legal-short">
           <h2>In short</h2>
@@ -112,6 +112,7 @@
           <li>A virtual game controller, for games that take the phone's wheel that way. It needs the open-source ViGEmBus driver. The bridge carries that driver's installer and runs it only when you ask; Windows asks for your consent first.</li>
           <li>For head tracking it writes a profile for opentrack, and if you ask it to, downloads opentrack's installer from opentrack's official GitHub release.</li>
           <li>A Windows Firewall rule for itself, when you press the button for it; Windows asks for your consent first.</li>
+          <li>A lower priority for the network adapter of a phone connected with USB tethering, when you press the button for it, so that your PC's internet does not go through the phone; Windows asks for your consent first.</li>
           <li>An entry that starts it with Windows, only if you switch that on.</li>
         </ul>
 <h3>What it keeps</h3>
@@ -121,7 +122,7 @@
         <p>By itself the bridge never connects to the internet: no update check in the background, no statistics, no crash reports. It goes online in two cases, each only when you press the button for it: the opentrack download above, and "Is there a new one?" in its window, which asks GitHub whether a newer bridge is out and, if you say so, downloads its installer from there.</p>
 <h3>Uninstalling</h3>
         <p>Uninstalling removes the bridge, its settings and log, its start-with-Windows entry, its input plugin in the truck games, its opentrack profile, and its script and line in DCS World.</p>
-        <p>It leaves the rest in place: the telemetry settings and keys it added in your games (the .bak copies are beside them), the telemetry plugin in the truck games, which other tools use too, the mods in BeamNG.drive and Farming Simulator 25, the WRC patch, the firewall rule, and the ViGEmBus driver and opentrack, which have their own entries in Windows' list of installed apps.</p>
+        <p>It leaves the rest in place: the telemetry settings and keys it added in your games (the .bak copies are beside them), the telemetry plugin in the truck games, which other tools use too, the mods in BeamNG.drive and Farming Simulator 25, the WRC patch, the firewall rule, the lowered priority of a tethered phone's adapter, and the ViGEmBus driver and opentrack, which have their own entries in Windows' list of installed apps.</p>
       </section>
       <section class="legal-part" id="site" aria-labelledby="site-h">
         <h2 id="site-h">This website</h2>

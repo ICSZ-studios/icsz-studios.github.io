@@ -120,6 +120,7 @@ PAGE = {
             "items": [
                 ("Do I need a wheel?", "No. The phone can be the wheel and pedals. If you do have a wheel, pedals or a HOTAS, tell the app once and it leaves driving to them: you keep the dashboard and the button box."),
                 ("Does it work on PlayStation or Xbox?", "For F1 2019 to 25, Forza Horizon 5, Assetto Corsa and Project CARS 2 the phone reads the console's telemetry directly, with no PC. On a console you get the dashboard; nothing can press a key there."),
+                ("Can I connect without Wi-Fi?", "Yes, by cable. Plug the phone into the PC and switch on USB tethering in the phone's settings: the app finds the PC over the cable and marks it USB. Not every tablet offers USB tethering."),
                 ("Is there an iPhone version?", "Not yet. RaptorDash runs on Android phones and tablets."),
                 ("Windows warned me about the bridge. Is it safe?", "The installer is not code-signed yet, so Windows SmartScreen shows a warning the first time. Choose More info, then Run anyway. Each release lists its SHA-256 so you can check the file."),
                 ("Does the bridge change my game's settings?", "Only what is needed: it switches a game's telemetry output on, and for a few games adds its own plugin or the keys the button box needs, with a backup beside any file it touches. Its Games window shows every game and lets you undo each one."),
@@ -257,6 +258,7 @@ PAGE = {
             "items": [
                 ("Direksiyon setim olması gerekiyor mu?", "Hayır. Telefon direksiyon ve pedal olabilir. Direksiyonun, pedalların ya da HOTAS'ın varsa uygulamaya bir kez söylersin; sürüşü onlara bırakır, gösterge ve buton kutusu sende kalır."),
                 ("PlayStation ya da Xbox'ta çalışır mı?", "F1 2019–25, Forza Horizon 5, Assetto Corsa ve Project CARS 2'de telefon konsolun telemetrisini bilgisayar olmadan doğrudan okur. Konsolda yalnızca gösterge vardır; orada hiçbir şey tuşa basamaz."),
+                ("Wi-Fi olmadan bağlanabilir miyim?", "Evet, kabloyla. Telefonu bilgisayara tak ve telefonun ayarlarından USB internet paylaşımını aç: uygulama bilgisayarı kablo üzerinden bulur ve yanına USB yazar. Her tablette USB internet paylaşımı bulunmaz."),
                 ("iPhone sürümü var mı?", "Henüz yok. RaptorDash, Android telefon ve tabletlerde çalışır."),
                 ("Windows köprü için uyarı verdi. Güvenli mi?", "Kurulum dosyası henüz kod imzalı değil; bu yüzden Windows SmartScreen ilk seferde uyarı gösterir. Ek bilgi'ye, sonra Yine de çalıştır'a bas. Her sürümün SHA-256 değeri yayınlanır; dosyayı onunla doğrulayabilirsin."),
                 ("Köprü oyunumun ayarlarını değiştirir mi?", "Yalnızca gerekeni: oyunun telemetri çıkışını açar; birkaç oyunda kendi eklentisini ya da buton kutusunun ihtiyaç duyduğu tuşları ekler ve dokunduğu her dosyanın yanına yedek bırakır. Oyunlar penceresi her oyunu gösterir ve her birini geri almana izin verir."),
