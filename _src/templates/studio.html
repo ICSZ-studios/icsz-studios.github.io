@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ t.title }}</title>
+<meta name="description" content="{{ t.description }}">
+<link rel="canonical" href="https://icszstudios.com{{ prefix(lang) }}/">
+{% for l in langs %}
+<link rel="alternate" hreflang="{{ l }}" href="https://icszstudios.com{{ prefix(l) }}/">
+{% endfor %}
+<link rel="alternate" hreflang="x-default" href="https://icszstudios.com/">
+<meta property="og:title" content="{{ t.title }}">
+<meta property="og:description" content="{{ t.description }}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://icszstudios.com/assets/clips/{{ reel.wide }}.jpg?v={{ cv }}">
+<meta name="theme-color" content="#03050a">
+<link rel="icon" href="/assets/img/icsz-mark.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/Archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+{% if lang == 'tr' %}<link rel="preload" href="/assets/fonts/Archivo-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+{% endif %}<link rel="preload" href="/assets/fonts/IBMPlexSans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v={{ v }}">
+</head>
+<body class="studio">
+<a class="skip" href="#main">{{ t.skip }}</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="{{ prefix(lang) }}/" aria-current="page">
+      <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M11.22 46A24 24 0 0 1 40.21 11.45" stroke="#5C2E0E" stroke-width="6.5"/><path d="M40.21 11.45A24 24 0 0 1 56 34" stroke="#FF7A1A" stroke-width="6.5"/><path d="M56 34A24 24 0 0 1 52.78 46" stroke="#FF453A" stroke-width="6.5"/><path d="M39.6 17.8 35.1 35.5 28.9 32.6Z" fill="#FF9447"/><circle cx="32" cy="34" r="4.8" fill="#F2F2F5"/></svg>
+      <span class="brand-product">ICSZ Studios</span>
+    </a>
+    <nav class="top-nav" aria-label="ICSZ Studios">
+      <a href="#projects">{{ t.nav.projects }}</a>
+      <a href="#studio">{{ t.nav.studio }}</a>
+      <a href="#contact">{{ t.nav.contact }}</a>
+    </nav>
+    <div class="top-end">
+      <div class="langs" role="group" aria-label="Language">
+        {% for l in langs %}
+        <a href="{{ prefix(l) }}/" lang="{{ l }}" hreflang="{{ l }}"{% if l == lang %} aria-current="true"{% endif %} title="{{ names[l] }}">{{ l|upper }}</a>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+{# the opening: the studio's most cinematic footage behind what it does, named in the corner #}
+<section class="s-open">
+  <video class="s-open-film" muted playsinline loop preload="none" poster="/assets/clips/{{ reel.wide }}.jpg?v={{ cv }}"
+         data-wide="/assets/clips/{{ reel.wide }}.mp4?v={{ cv }}" data-small="/assets/clips/{{ reel.small }}.mp4?v={{ cv }}" aria-hidden="true" tabindex="-1"></video>
+  <div class="wrap s-open-say">
+    <h1><span class="sr">ICSZ Studios: </span>{{ t.h1 }}</h1>
+    <p class="lede">{{ t.lede }}</p>
+    <p class="cta"><a class="btn" href="#projects">{{ t.see }}</a></p>
+  </div>
+  <p class="s-open-note">{{ t.reel_note|replace('{name}', reel.of) }}</p>
+</section>
+
+<section class="s-projects" id="projects" aria-labelledby="projects-h">
+  <div class="wrap s-head">
+    <h2 id="projects-h">{{ t.projects }}</h2>
+    <p>{{ t.projects_say }}</p>
+  </div>
+
+  {% for w in works %}
+  <article class="feature feature-{{ w.show }}" id="{{ w.id }}" style="--w: {{ w.accent }}">
+    <div class="wrap feature-row">
+      <div class="feature-say">
+        <p class="work-status" data-status="{{ w.status }}">{{ t.status[w.status] }}</p>
+        <h3>{{ w.name }}</h3>
+        <p class="feature-text">{{ w.say }}</p>
+        <dl class="feature-facts">
+          {% for k, val in w.facts %}
+          <div><dt>{{ k }}</dt><dd>{{ val }}</dd></div>
+          {% endfor %}
+        </dl>
+        {% if w.href %}
+        <p><a class="btn" href="{{ prefix(lang) }}{{ w.href }}">{{ t.open|replace('{name}', w.name) }}</a></p>
+        {% endif %}
+      </div>
+      {% if w.show == 'product' %}
+      <div class="feature-show">
+        <div class="device tablet"><video muted playsinline loop preload="metadata" width="1536" height="1000" poster="/assets/clips/{{ w.clips[0] }}.jpg?v={{ cv }}" src="/assets/clips/{{ w.clips[0] }}.mp4?v={{ cv }}" aria-label="{{ t.video_alt|replace('{name}', w.name) }}"></video></div>
+        <div class="device phone"><video muted playsinline loop preload="metadata" width="1600" height="720" poster="/assets/clips/{{ w.clips[1] }}.jpg?v={{ cv }}" src="/assets/clips/{{ w.clips[1] }}.mp4?v={{ cv }}" aria-label="{{ t.video_alt|replace('{name}', w.name) }}"></video></div>
+      </div>
+      {% endif %}
+    </div>
+    {% if w.show == 'game' %}
+    <div class="feature-stills">
+      {% for s in w.stills %}
+      <img src="/assets/img/{{ s }}.jpg?v={{ cv }}" width="1280" height="720" loading="lazy" alt="{{ t.still_alt|replace('{name}', w.name) }}">
+      {% endfor %}
+    </div>
+    {% endif %}
+  </article>
+  {% endfor %}
+</section>
+
+<section class="s-about" id="studio" aria-labelledby="about-h">
+  <div class="wrap">
+    <h2 id="about-h">{{ t.about }}</h2>
+    <div class="s-about-grid">
+      {% for head, text in t.about_items %}
+      <div><h3>{{ head }}</h3><p>{{ text }}</p></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="s-contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <h2 id="contact-h">{{ t.contact }}</h2>
+    <p class="lede">{{ t.contact_say }}</p>
+    <p class="s-mail"><a href="mailto:{{ mail }}">{{ mail }}</a></p>
+    <p class="cta"><a class="btn btn-line" href="{{ youtube }}" rel="noopener">{{ t.youtube }}</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>ICSZ Studios</p>
+    <p class="foot-links">
+      <a href="{{ prefix(lang) }}/privacy/">{{ t.footer.privacy }}</a>
+      <a href="mailto:{{ mail }}">{{ t.footer.contact }}</a>
+      <a href="{{ youtube }}" rel="noopener">{{ t.footer.youtube }}</a>
+    </p>
+  </div>
+</footer>
+
+<script src="/assets/studio.js?v={{ v }}" defer></script>
+</body>
+</html>

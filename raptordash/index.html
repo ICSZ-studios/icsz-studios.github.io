@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="en" data-game="f1" data-clips-v="38aba7ad" style="--game: #D946EF">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RaptorDash — your phone as a sim dashboard, button box and wheel</title>
+<meta name="description" content="RaptorDash shows live telemetry from 28 PC racing, truck, farming and flight sims on your phone or tablet. It is also a button box, a wheel with pedals and a head tracker.">
+<link rel="canonical" href="https://icszstudios.com/raptordash/">
+<link rel="alternate" hreflang="en" href="https://icszstudios.com/raptordash/">
+<link rel="alternate" hreflang="tr" href="https://icszstudios.com/tr/raptordash/">
+<link rel="alternate" hreflang="x-default" href="https://icszstudios.com/raptordash/">
+<meta property="og:title" content="RaptorDash — your phone as a sim dashboard, button box and wheel">
+<meta property="og:description" content="RaptorDash shows live telemetry from 28 PC racing, truck, farming and flight sims on your phone or tablet. It is also a button box, a wheel with pedals and a head tracker.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://icszstudios.com/assets/clips/f1-dash.jpg?v=38aba7ad">
+<meta name="theme-color" content="#03050a">
+<link rel="icon" href="/assets/img/icsz-mark.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/ChakraPetch-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/IBMPlexSans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=2f780377">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="/">
+      <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M11.22 46A24 24 0 0 1 40.21 11.45" stroke="#5C2E0E" stroke-width="6.5"/><path d="M40.21 11.45A24 24 0 0 1 56 34" stroke="#FF7A1A" stroke-width="6.5"/><path d="M56 34A24 24 0 0 1 52.78 46" stroke="#FF453A" stroke-width="6.5"/><path d="M39.6 17.8 35.1 35.5 28.9 32.6Z" fill="#FF9447"/><circle cx="32" cy="34" r="4.8" fill="#F2F2F5"/></svg>
+      <span class="brand-studio">ICSZ Studios</span>
+      <span class="brand-product">RaptorDash</span>
+    </a>
+    <nav class="top-nav" aria-label="RaptorDash">
+      <a href="#roles">What it does</a>
+      <a href="#games">Games</a>
+      <a href="#start">Get started</a>
+      <a href="#price">Pricing</a>
+      <a href="#faq">Questions</a>
+    </nav>
+    <div class="top-end">
+      <div class="langs" role="group" aria-label="Language">
+        <a href="/raptordash/" lang="en" hreflang="en" aria-current="true" title="English">EN</a>
+        <a href="/tr/raptordash/" lang="tr" hreflang="tr" title="Türkçe">TR</a>
+      </div>
+      <a class="btn btn-small" href="#download">Download</a>
+    </div>
+  </div>
+  <div class="rev" data-rev aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <svg class="circuit" data-motif="car" viewBox="0 0 1200 620" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+    <defs>
+      <path id="lap" pathLength="1000" d="M150 430 C118 300 205 182 345 172 C470 163 545 236 640 158 C720 92 830 58 962 112 C1085 162 1128 268 1042 344 C968 410 868 372 822 452 C776 532 690 572 560 528 C452 492 420 426 332 504 C262 566 172 532 150 430 Z"/>
+    </defs>
+    <use href="#lap" class="circuit-kerb"/>
+    <use href="#lap" class="circuit-line"/>
+    <use href="#lap" class="circuit-glow"/>
+    <use href="#lap" class="circuit-trail"/>
+    <use href="#lap" class="circuit-car"/>
+    <path class="circuit-grid" d="M150 404 v52 M162 404 v52"/>
+  </svg>
+  <svg class="circuit air" data-motif="flight" viewBox="0 0 1200 620" preserveAspectRatio="xMidYMid meet" aria-hidden="true" hidden>
+    <defs>
+      <path id="hold" pathLength="1000" d="M570 120 H1000 A112 112 0 0 1 1000 344 H570 A112 112 0 0 1 570 120 Z"/>
+    </defs>
+    <g transform="rotate(-14 780 250)">
+      <circle class="air-ring" cx="440" cy="440" r="120"/>
+      <circle class="air-ring" cx="440" cy="440" r="220"/>
+      <circle class="air-ring" cx="440" cy="440" r="320"/>
+      <path class="air-runway" d="M360 426 H520 V454 H360 Z"/>
+      <path class="air-marks" d="M371 432 v16 M379 432 v16 M387 432 v16 M410 440 h18 M442 440 h18 M474 440 h18"/>
+      <path class="air-final" d="M520 440 C580 440 610 400 618 346"/>
+      <use href="#hold" class="air-path"/>
+      <use href="#hold" class="circuit-glow"/>
+      <use href="#hold" class="circuit-trail"/>
+      <use href="#hold" class="circuit-car"/>
+    </g>
+  </svg>
+
+  <div class="wrap hero-say">
+    <h1 data-say="h1" data-car="Put your phone beside the wheel. It becomes the dashboard." data-flight="Put your phone beside the yoke. It becomes the flight deck.">Put your phone beside the wheel. It becomes the dashboard.</h1>
+    <p class="lede" data-say="lede" data-car="RaptorDash reads live telemetry from the sim on your PC and shows it on the phone or tablet you already own. The same screen is a button box, a wheel with pedals and, in the truck sims, a head tracker." data-flight="RaptorDash reads the live flight data from the sim on your PC and shows it on the phone or tablet you already own. The same screen is the cockpit&#39;s switches and knobs and, in your hands, the yoke and the throttle.">RaptorDash reads live telemetry from the sim on your PC and shows it on the phone or tablet you already own. The same screen is a button box, a wheel with pedals and, in the truck sims, a head tracker.</p>
+    <div class="cta">
+      <a class="btn" href="/pc/">Download the PC bridge</a>
+      <span class="btn btn-soon" aria-disabled="true">Google Play</span>
+    </div>
+    <p class="fine">The app arrives on Google Play in December. The bridge is free. Windows 10 or later, installs without admin rights.</p>
+  </div>
+
+  <div class="wrap stage">
+    <div class="stage-bar">
+      <p class="stage-caption">Recorded from the app during a real session. Pick a game: the dashboard takes that game&#39;s shape and colours, and so does this page.</p>
+      <div class="pick" role="group" aria-label="Game" style="--cols: 4">
+        <button type="button" data-pick="f1" data-accent="#D946EF" data-clips="condition dash gamepad knobs layout mine pad padedit tabs timing" data-kind="car" style="--g: #D946EF" aria-pressed="true"><b>F1 25</b><span>Formula cockpit</span></button>
+        <button type="button" data-pick="r3e" data-accent="#38BDF8" data-clips="condition dash gamepad knobs layout mine pad padedit tabs timing" data-kind="car" style="--g: #38BDF8" aria-pressed="false"><b>RaceRoom</b><span>GT cockpit</span></button>
+        <button type="button" data-pick="dr2" data-accent="#1FE08A" data-clips="condition dash gamepad mine pad padedit tabs timing" data-kind="car" style="--g: #1FE08A" aria-pressed="false"><b>DiRT Rally 2.0</b><span>Rally cockpit</span></button>
+        <button type="button" data-pick="ets2" data-accent="#FFB224" data-clips="condition dash desk gamepad head headon hgate mine pad padedit tabs timing" data-kind="car" style="--g: #FFB224" aria-pressed="false"><b>Euro Truck Simulator 2</b><span>Truck cockpit</span></button>
+        <button type="button" data-pick="bng" data-accent="#FF6B2C" data-clips="condition dash hgate mine pad tabs" data-kind="car" style="--g: #FF6B2C" aria-pressed="false"><b>BeamNG.drive</b><span>Road car cockpit</span></button>
+        <button type="button" data-pick="msfs" data-accent="#818CF8" data-clips="condition dash knobs pad tabs" data-kind="flight" data-note="Two devices at once: the tablet is the flight deck, the phone is the yoke and throttle." style="--g: #818CF8" aria-pressed="false"><b>Flight Simulator 2024</b><span>Flight deck</span></button>
+        <button type="button" data-pick="dcs" data-accent="#A3E635" data-clips="condition dash pad tabs" data-kind="flight" data-note="Two devices at once: the tablet is the flight deck and the cockpit&#39;s keys, the phone is the stick and throttle." style="--g: #A3E635" aria-pressed="false"><b>DCS World</b><span>Flight deck</span></button>
+      </div>
+    </div>
+    <div class="rig">
+      <div class="device tablet"><video data-clip="dash" muted playsinline loop preload="none" width="1536" height="1000" poster="/assets/clips/f1-dash.jpg?v=38aba7ad" aria-label="Screen recording of the RaptorDash app"></video></div>
+      <div class="rig-under">
+        <div>
+          <div class="film-frame rig-film" data-only="ets2" hidden><video data-clip="desk" data-game="ets2" muted playsinline loop preload="none" width="1280" height="720" poster="/assets/clips/ets2-desk.jpg?v=38aba7ad" aria-label="Screen recording of the RaptorDash app"></video><i aria-hidden="true"></i></div>
+          <p class="rig-note" data-note-default="Two devices at once: the tablet is the dashboard, the phone is the wheel and pedals.">Two devices at once: the tablet is the dashboard, the phone is the wheel and pedals.</p>
+          <p class="fine">More games are being recorded.</p>
+        </div>
+        <div class="device phone"><video data-clip="pad" muted playsinline loop preload="none" width="1600" height="720" poster="/assets/clips/f1-pad.jpg?v=38aba7ad" aria-label="Screen recording of the RaptorDash app"></video></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="facts">
+  <div class="wrap">
+    <h2>The short answer</h2>
+    <dl class="facts">
+      <div><dt>Works with</dt><dd>28 games on PC: circuit racing, rally, trucks, karts, farming and flight. F1, Forza Horizon 5, Assetto Corsa and Project CARS 2 on PlayStation and Xbox too.</dd></div>
+      <div><dt>Runs on</dt><dd>Android phones and tablets, several at once: one as the dashboard, another as the button box.</dd></div>
+      <div><dt>Connection</dt><dd>Wi-Fi on your own network. Nothing leaves it, and there is no account.</dd></div>
+      <div><dt>On the PC</dt><dd>A small free program, the RaptorDash Bridge. It finds your games and switches their telemetry on for you.</dd></div>
+      <div><dt>Price</dt><dd>Free for the DiRT rally games. One game from $2.99, or every game for $9.99: paid once, never a subscription, with 7 days of full access first.</dd></div>
+      <div><dt>Setup</dt><dd>About two minutes: install the bridge, open the app, start the game.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band" id="roles">
+  <div class="wrap">
+    <h2>One screen, four jobs</h2>
+    <p class="intro">Swipe between them while you drive. Each one knows which game is running.</p>
+
+    <div class="roles">
+      <article class="role role-dash">
+        <div class="role-text">
+          <h3>Dashboard</h3>
+          <p>Speed, revs, gear, lap and stage times, tyre and brake temperatures, pressures, fuel, damage and g-force. Five layouts, and one you arrange yourself. A rally shows its stage, a circuit its lap, a truck its job, an aircraft its flight deck.</p>
+          <div class="chips" role="group" aria-label="Dashboard">
+            <button type="button" data-chip="dash" aria-pressed="true">Everything</button>
+            <button type="button" data-chip="timing" aria-pressed="false">Timing</button>
+            <button type="button" data-chip="condition" aria-pressed="false">Car condition</button>
+            <button type="button" data-chip="layout" aria-pressed="false">Custom</button>
+          </div>
+        </div>
+        <div class="role-visual">
+          <div class="device tablet"><video data-clip="dash" muted playsinline loop preload="none" width="1536" height="1000" poster="/assets/clips/f1-dash.jpg?v=38aba7ad" aria-label="Screen recording of the RaptorDash app"></video></div>
+        </div>
+      </article>
+      <article class="role role-box">
+        <div class="role-text">
+          <h3>Button box</h3>
+          <p>Lights, wipers, pit limiter, traction control, brake bias, engine map: the keys of the game you are in, laid out in tabs. Keys light up from the car&#39;s real state, and rotary knobs show the step they are on. Any of them can go on a page you build yourself.</p>
+          <div class="chips" role="group" aria-label="Button box">
+            <button type="button" data-chip="knobs" aria-pressed="true">Rotary knobs</button>
+            <button type="button" data-chip="tabs" aria-pressed="false">Tabs</button>
+            <button type="button" data-chip="hgate" aria-pressed="false" hidden>H-shifter</button>
+            <button type="button" data-chip="mine" aria-pressed="false">Your own page</button>
+          </div>
+        </div>
+        <div class="role-visual">
+          <div class="device tablet"><video data-clip="knobs" muted playsinline loop preload="none" width="1536" height="1000" poster="/assets/clips/f1-knobs.jpg?v=38aba7ad" aria-label="Screen recording of the RaptorDash app"></video></div>
+        </div>
+      </article>
+      <article class="role role-pad">
+        <div class="role-text">
+          <h3>Wheel and pedals</h3>
+          <p>Tilt the phone to steer and use two thumb pedals, or switch to a touch wheel or a gamepad layout. In an aircraft it is a yoke. If you have a wheel of your own, say so once and the app keeps out of its way.</p>
+          <div class="chips" role="group" aria-label="Wheel and pedals">
+            <button type="button" data-chip="pad" aria-pressed="true">Wheel and pedals</button>
+            <button type="button" data-chip="gamepad" aria-pressed="false">Gamepad</button>
+            <button type="button" data-chip="padedit" aria-pressed="false">Set it up</button>
+          </div>
+        </div>
+        <div class="role-visual">
+          <div class="device phone"><video data-clip="pad" muted playsinline loop preload="none" width="1600" height="720" poster="/assets/clips/f1-pad.jpg?v=38aba7ad" aria-label="Screen recording of the RaptorDash app"></video></div>
+        </div>
+      </article>
+      <article class="role role-head">
+        <div class="role-text">
+          <h3>Head tracking</h3>
+          <p>In Euro Truck Simulator 2 and American Truck Simulator the front camera follows your head and the cab view follows it. The picture never leaves the device.</p>
+          <div class="chips" role="group" aria-label="Head tracking" data-fixed>
+            <button type="button" data-chip="head" aria-pressed="true">In use</button>
+            <button type="button" data-chip="headon" aria-pressed="false">Turn it on</button>
+          </div>
+        </div>
+        <div class="role-visual">
+          <div class="device room"><video data-clip="head" data-game="ets2" muted playsinline loop preload="none" width="1280" height="720" poster="/assets/clips/ets2-head.jpg?v=38aba7ad" aria-label="Screen recording of the RaptorDash app"></video></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="games">
+  <div class="wrap">
+    <h2>28 games, and what you get in each</h2>
+    <p class="intro">This table is made from the app itself, so it shows what the app does today.</p>
+
+    <div class="filters" role="group" aria-label="Game">
+      <button type="button" data-filter="all" aria-pressed="true">All games</button>
+      <button type="button" data-filter="free" aria-pressed="false">Free</button>
+      <button type="button" data-filter="box" aria-pressed="false">Button box</button>
+      <button type="button" data-filter="hgate" aria-pressed="false">H-shifter</button>
+      <button type="button" data-filter="knobs" aria-pressed="false">Rotary knobs</button>
+      <button type="button" data-filter="head" aria-pressed="false">Head tracking</button>
+      <button type="button" data-filter="console" aria-pressed="false">PlayStation and Xbox</button>
+      <span class="filters-count" data-count data-tpl="{shown} of {total} games" aria-live="polite"></span>
+    </div>
+
+    <div class="tower-scroll">
+    <table class="tower">
+      <thead>
+        <tr>
+          <th scope="col">Game</th>
+          <th scope="col">Dashboard</th>
+          <th scope="col">Phone drives</th>
+          <th scope="col">Button box</th>
+          <th scope="col">Also</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr data-game data-free="1" data-box="1" data-hgate="0" data-knobs="0" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #FFC300">DR2</span>
+            <span class="game-name">DiRT Rally 2.0</span>
+<span class="free">Free</span>          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">
+          </td>
+        </tr>
+        <tr data-game data-free="1" data-box="1" data-hgate="0" data-knobs="0" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #FFC300">DR</span>
+            <span class="game-name">DiRT Rally</span>
+<span class="free">Free</span>          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">
+          </td>
+        </tr>
+        <tr data-game data-free="1" data-box="1" data-hgate="0" data-knobs="0" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #FFC300">D4</span>
+            <span class="game-name">DiRT 4</span>
+<span class="free">Free</span>          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="1" data-head="0" data-console="1">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #22D3EE">AC</span>
+            <span class="game-name">Assetto Corsa</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">Rotary knobs, H-shifter, PlayStation / Xbox
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="1" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #22D3EE">ACC</span>
+            <span class="game-name">Assetto Corsa Competizione</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">Rotary knobs
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="1" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #22D3EE">EVO</span>
+            <span class="game-name">Assetto Corsa EVO</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">Rotary knobs, H-shifter
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="1" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #22D3EE">ACR</span>
+            <span class="game-name">Assetto Corsa Rally</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">Rotary knobs, H-shifter
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="1" data-head="0" data-console="1">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #E10600">25</span>
+            <span class="game-name">F1 25</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">Rotary knobs, Live track map, PlayStation / Xbox
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="0" data-hgate="0" data-knobs="0" data-head="0" data-console="1">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #E10600">24</span>
+            <span class="game-name">F1 24</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="no" aria-hidden="true"></span><span class="sr">No</span></td>
+          <td class="more">Live track map, PlayStation / Xbox
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="0" data-hgate="0" data-knobs="0" data-head="0" data-console="1">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #E10600">23</span>
+            <span class="game-name">F1 23</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="no" aria-hidden="true"></span><span class="sr">No</span></td>
+          <td class="more">Live track map, PlayStation / Xbox
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="1" data-head="0" data-console="1">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #E10600">22</span>
+            <span class="game-name">F1 2022</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">Rotary knobs, Live track map, PlayStation / Xbox
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="0" data-hgate="0" data-knobs="0" data-head="0" data-console="1">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #E10600">21</span>
+            <span class="game-name">F1 2021</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="no" aria-hidden="true"></span><span class="sr">No</span></td>
+          <td class="more">Live track map, PlayStation / Xbox
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="0" data-hgate="0" data-knobs="0" data-head="0" data-console="1">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #E10600">20</span>
+            <span class="game-name">F1 2020</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="no" aria-hidden="true"></span><span class="sr">No</span></td>
+          <td class="more">Live track map, PlayStation / Xbox
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="1" data-head="0" data-console="1">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #E10600">19</span>
+            <span class="game-name">F1 2019</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">Rotary knobs, Live track map, PlayStation / Xbox
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="0" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #2EC4B6">WRC</span>
+            <span class="game-name">EA SPORTS WRC</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">H-shifter, Bound once in the game
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="0" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #2EC4B6">W10</span>
+            <span class="game-name">WRC 10</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">H-shifter, Bound once in the game
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="0" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #2EC4B6">WGN</span>
+            <span class="game-name">WRC Generations</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">H-shifter, Bound once in the game
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="1" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #FF8A00">iR</span>
+            <span class="game-name">iRacing</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">Rotary knobs, H-shifter
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="1" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #00B4D8">R3E</span>
+            <span class="game-name">RaceRoom Racing Experience</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">Rotary knobs, H-shifter
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="1" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #00B4D8">AMS2</span>
+            <span class="game-name">Automobilista 2</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">Rotary knobs, Bound once in the game
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="0" data-head="0" data-console="1">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #7B61FF">FH5</span>
+            <span class="game-name">Forza Horizon 5</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">PlayStation / Xbox
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="0" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #FF4D8D">KK</span>
+            <span class="game-name">KartKraft</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="0" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #FF8A00">BNG</span>
+            <span class="game-name">BeamNG.drive</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">H-shifter
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="0" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #4CAF50">FS25</span>
+            <span class="game-name">Farming Simulator 25</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="1" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #38BDF8">MSFS</span>
+            <span class="game-name">Microsoft Flight Simulator 2024</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span> Yoke</td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">Rotary knobs
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="0" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #38BDF8">DCS</span>
+            <span class="game-name">DCS World</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span> Yoke</td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="0" data-head="1" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #8AC926">ETS2</span>
+            <span class="game-name">Euro Truck Simulator 2</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">H-shifter, Head tracking
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="0" data-head="1" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #8AC926">ATS</span>
+            <span class="game-name">American Truck Simulator</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
+          <td class="more">H-shifter, Head tracking
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="note">On a console the phone reads the game&#39;s telemetry itself, with no PC: dashboard only. Project CARS 2 works this way too.</p>
+  </div>
+</section>
+
+<section class="band" id="start">
+  <div class="wrap">
+    <h2>Three steps, about two minutes</h2>
+    <ol class="steps">
+      <li><h3>Install the bridge on the PC you play on</h3><p>A small free program. It finds the games you have and switches their telemetry on, so there are no config files to edit.</p></li>
+      <li><h3>Open RaptorDash on the same Wi-Fi</h3><p>The phone finds the PC by itself. If it cannot, type the address the bridge shows.</p></li>
+      <li><h3>Start your game</h3><p>The dashboard fills in and takes the shape of that game. Swipe for the button box and the wheel.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="price">
+  <div class="wrap">
+    <h2>Pricing</h2>
+    <p class="intro">Everything is open for the first 7 days. After that the DiRT games stay free, and you buy either the game you play or all of them.</p>
+    <div class="offers">
+      <div class="offer offer-free">
+        <h3>Free</h3>
+        <p class="offer-price">$0</p>
+        <p class="offer-say">The DiRT rally games, for good.</p>
+        <ul>
+          <li>DiRT Rally, DiRT Rally 2.0 and DiRT 4</li>
+          <li>Dashboard, button box and the phone as wheel and pedals</li>
+          <li>The PC bridge, for every game</li>
+        </ul>
+      </div>
+      <div class="offer offer-pack">
+        <h3>Game pack</h3>
+        <p class="offer-price">$2.99 / $4.99</p>
+        <p class="offer-say">The game you play, completely.</p>
+        <ul>
+          <li>The games of one family: F1 2019 to 25 are one pack</li>
+          <li>Everything the app does in those games: detailed panels, every layout and your own, button box, the phone as wheel or yoke</li>
+          <li>Move to Pro later and what you paid comes off its price</li>
+        </ul>
+      </div>
+      <div class="offer offer-pro">
+        <h3>Pro</h3>
+        <p class="offer-price">$9.99</p>
+        <p class="offer-say">Every game, now and later.</p>
+        <ul>
+          <li>All 28 games</li>
+          <li>Games added later are included</li>
+          <li>Everything the app does, in every game</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="packs-h">The game packs</h3>
+    <p class="intro">Bought one by one the packs come to $53.86. Pro is $9.99.</p>
+    <div class="packs">
+      <div class="pack-group">
+        <p class="pack-price">$4.99 each</p>
+        <ul>
+          <li>
+            <span class="pack-name">Assetto Corsa family</span>
+            <span class="pack-codes"><span class="code" style="--c:#22D3EE">AC</span><span class="code" style="--c:#22D3EE">ACC</span><span class="code" style="--c:#22D3EE">EVO</span><span class="code" style="--c:#22D3EE">ACR</span></span>
+          </li>
+          <li>
+            <span class="pack-name">F1 2019 to 25</span>
+            <span class="pack-codes"><span class="code" style="--c:#E10600">25</span><span class="code" style="--c:#E10600">24</span><span class="code" style="--c:#E10600">23</span><span class="code" style="--c:#E10600">22</span><span class="code" style="--c:#E10600">21</span><span class="code" style="--c:#E10600">20</span><span class="code" style="--c:#E10600">19</span></span>
+          </li>
+          <li>
+            <span class="pack-name">iRacing</span>
+            <span class="pack-codes"><span class="code" style="--c:#FF8A00">iR</span></span>
+          </li>
+          <li>
+            <span class="pack-name">Microsoft Flight Simulator 2024</span>
+            <span class="pack-codes"><span class="code" style="--c:#38BDF8">MSFS</span></span>
+          </li>
+          <li>
+            <span class="pack-name">DCS World</span>
+            <span class="pack-codes"><span class="code" style="--c:#38BDF8">DCS</span></span>
+          </li>
+          <li>
+            <span class="pack-name">Euro Truck Simulator 2 + American Truck Simulator</span>
+            <span class="pack-codes"><span class="code" style="--c:#8AC926">ETS2</span><span class="code" style="--c:#8AC926">ATS</span></span>
+          </li>
+        </ul>
+      </div>
+      <div class="pack-group">
+        <p class="pack-price">$2.99 each</p>
+        <ul>
+          <li>
+            <span class="pack-name">EA SPORTS WRC</span>
+            <span class="pack-codes"><span class="code" style="--c:#2EC4B6">WRC</span></span>
+          </li>
+          <li>
+            <span class="pack-name">WRC 10 + WRC Generations</span>
+            <span class="pack-codes"><span class="code" style="--c:#2EC4B6">W10</span><span class="code" style="--c:#2EC4B6">WGN</span></span>
+          </li>
+          <li>
+            <span class="pack-name">RaceRoom Racing Experience</span>
+            <span class="pack-codes"><span class="code" style="--c:#00B4D8">R3E</span></span>
+          </li>
+          <li>
+            <span class="pack-name">Automobilista 2</span>
+            <span class="pack-codes"><span class="code" style="--c:#00B4D8">AMS2</span></span>
+          </li>
+          <li>
+            <span class="pack-name">Forza Horizon 5</span>
+            <span class="pack-codes"><span class="code" style="--c:#7B61FF">FH5</span></span>
+          </li>
+          <li>
+            <span class="pack-name">KartKraft</span>
+            <span class="pack-codes"><span class="code" style="--c:#FF4D8D">KK</span></span>
+          </li>
+          <li>
+            <span class="pack-name">BeamNG.drive</span>
+            <span class="pack-codes"><span class="code" style="--c:#FF8A00">BNG</span></span>
+          </li>
+          <li>
+            <span class="pack-name">Farming Simulator 25</span>
+            <span class="pack-codes"><span class="code" style="--c:#4CAF50">FS25</span></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <ul class="price-notes">
+      <li>One payment through Google Play, never a subscription.</li>
+      <li>Own a pack and want Pro? You pay Pro&#39;s price less what your packs cost.</li>
+      <li>Prices are in US dollars. Google Play shows the price in your own currency, and it can differ by country.</li>
+      <li>Buying opens when the app is on Google Play.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap">
+    <h2>Questions people ask</h2>
+    <div class="faq">
+      <details><summary>Do I need a wheel?</summary><p>No. The phone can be the wheel and pedals. If you do have a wheel, pedals or a HOTAS, tell the app once and it leaves driving to them: you keep the dashboard and the button box.</p></details>
+      <details><summary>Does it work on PlayStation or Xbox?</summary><p>For F1 2019 to 25, Forza Horizon 5, Assetto Corsa and Project CARS 2 the phone reads the console&#39;s telemetry directly, with no PC. On a console you get the dashboard; nothing can press a key there.</p></details>
+      <details><summary>Is there an iPhone version?</summary><p>Not yet. RaptorDash runs on Android phones and tablets.</p></details>
+      <details><summary>Windows warned me about the bridge. Is it safe?</summary><p>The installer is not code-signed yet, so Windows SmartScreen shows a warning the first time. Choose More info, then Run anyway. Each release lists its SHA-256 so you can check the file.</p></details>
+      <details><summary>Does the bridge change my game&#39;s settings?</summary><p>Only what is needed: it switches a game&#39;s telemetry output on, and for a few games adds its own plugin or the keys the button box needs, with a backup beside any file it touches. Its Games window shows every game and lets you undo each one.</p></details>
+      <details><summary>Can I check that the button box keys really work?</summary><p>Yes. In the bridge, each game has Check the keys: every key of the box beside what the game&#39;s own file binds it to, and why one is left out.</p></details>
+      <details><summary>I bought a game pack. What if I want Pro later?</summary><p>You pay only the difference: Pro&#39;s price less what your packs cost. Nothing you bought is lost.</p></details>
+      <details><summary>How fast is it?</summary><p>Telemetry arrives 30 times a second over your own Wi-Fi. There is no cloud in between.</p></details>
+      <details><summary>Which languages?</summary><p>English and Turkish, in the app, the bridge and this site.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band band-download" id="download">
+  <div class="wrap">
+    <h2>Get RaptorDash</h2>
+    <div class="get">
+      <div>
+        <h3>PC bridge for Windows</h3>
+        <p>Free. Windows 10 or later.</p>
+        <a class="btn" href="/pc/">Download the bridge</a>
+        <p class="fine"><a href="https://github.com/ICSZ-studios/RaptorDashBridge/releases">All releases and checksums</a></p>
+      </div>
+      <div>
+        <h3>The app for Android</h3>
+        <p>On Google Play in December.</p>
+        <span class="btn btn-soon" aria-disabled="true">Google Play</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><a href="/">A project of ICSZ Studios</a></p>
+    <p class="foot-links">
+      <a href="/privacy/">Privacy</a>
+      <a href="mailto:support@icszstudios.com">Contact</a>
+      <a href="https://github.com/ICSZ-studios/RaptorDashBridge">Bridge on GitHub</a>
+    </p>
+    <p class="fine">Game names are trademarks of their owners. RaptorDash is not affiliated with or endorsed by any of them.</p>
+  </div>
+</footer>
+
+<script src="/assets/site.js?v=2f780377" defer></script>
+</body>
+</html>

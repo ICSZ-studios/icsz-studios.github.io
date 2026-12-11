@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="tr" data-game="f1" data-clips-v="38aba7ad" style="--game: #D946EF">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RaptorDash — telefonun gösterge paneli, buton kutusu ve direksiyon olsun</title>
+<meta name="description" content="RaptorDash; bilgisayardaki 28 yarış, tır, çiftlik ve uçuş simülasyonunun canlı verisini telefonunda ya da tabletinde gösterir. Aynı zamanda buton kutusu, pedallı direksiyon ve kafa takipçisidir.">
+<link rel="canonical" href="https://icszstudios.com/tr/raptordash/">
+<link rel="alternate" hreflang="en" href="https://icszstudios.com/raptordash/">
+<link rel="alternate" hreflang="tr" href="https://icszstudios.com/tr/raptordash/">
+<link rel="alternate" hreflang="x-default" href="https://icszstudios.com/raptordash/">
+<meta property="og:title" content="RaptorDash — telefonun gösterge paneli, buton kutusu ve direksiyon olsun">
+<meta property="og:description" content="RaptorDash; bilgisayardaki 28 yarış, tır, çiftlik ve uçuş simülasyonunun canlı verisini telefonunda ya da tabletinde gösterir. Aynı zamanda buton kutusu, pedallı direksiyon ve kafa takipçisidir.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://icszstudios.com/assets/clips/f1-dash.jpg?v=38aba7ad">
+<meta name="theme-color" content="#03050a">
+<link rel="icon" href="/assets/img/icsz-mark.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/ChakraPetch-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/IBMPlexSans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=2f780377">
+</head>
+<body>
+<a class="skip" href="#main">İçeriğe geç</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="/tr/">
+      <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M11.22 46A24 24 0 0 1 40.21 11.45" stroke="#5C2E0E" stroke-width="6.5"/><path d="M40.21 11.45A24 24 0 0 1 56 34" stroke="#FF7A1A" stroke-width="6.5"/><path d="M56 34A24 24 0 0 1 52.78 46" stroke="#FF453A" stroke-width="6.5"/><path d="M39.6 17.8 35.1 35.5 28.9 32.6Z" fill="#FF9447"/><circle cx="32" cy="34" r="4.8" fill="#F2F2F5"/></svg>
+      <span class="brand-studio">ICSZ Studios</span>
+      <span class="brand-product">RaptorDash</span>
+    </a>
+    <nav class="top-nav" aria-label="RaptorDash">
+      <a href="#roles">Ne yapar</a>
+      <a href="#games">Oyunlar</a>
+      <a href="#start">Başlarken</a>
+      <a href="#price">Fiyat</a>
+      <a href="#faq">Sorular</a>
+    </nav>
+    <div class="top-end">
+      <div class="langs" role="group" aria-label="Language">
+        <a href="/raptordash/" lang="en" hreflang="en" title="English">EN</a>
+        <a href="/tr/raptordash/" lang="tr" hreflang="tr" aria-current="true" title="Türkçe">TR</a>
+      </div>
+      <a class="btn btn-small" href="#download">İndir</a>
+    </div>
+  </div>
+  <div class="rev" data-rev aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <svg class="circuit" data-motif="car" viewBox="0 0 1200 620" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+    <defs>
+      <path id="lap" pathLength="1000" d="M150 430 C118 300 205 182 345 172 C470 163 545 236 640 158 C720 92 830 58 962 112 C1085 162 1128 268 1042 344 C968 410 868 372 822 452 C776 532 690 572 560 528 C452 492 420 426 332 504 C262 566 172 532 150 430 Z"/>
+    </defs>
+    <use href="#lap" class="circuit-kerb"/>
+    <use href="#lap" class="circuit-line"/>
+    <use href="#lap" class="circuit-glow"/>
+    <use href="#lap" class="circuit-trail"/>
+    <use href="#lap" class="circuit-car"/>
+    <path class="circuit-grid" d="M150 404 v52 M162 404 v52"/>
+  </svg>
+  <svg class="circuit air" data-motif="flight" viewBox="0 0 1200 620" preserveAspectRatio="xMidYMid meet" aria-hidden="true" hidden>
+    <defs>
+      <path id="hold" pathLength="1000" d="M570 120 H1000 A112 112 0 0 1 1000 344 H570 A112 112 0 0 1 570 120 Z"/>
+    </defs>
+    <g transform="rotate(-14 780 250)">
+      <circle class="air-ring" cx="440" cy="440" r="120"/>
+      <circle class="air-ring" cx="440" cy="440" r="220"/>
+      <circle class="air-ring" cx="440" cy="440" r="320"/>
+      <path class="air-runway" d="M360 426 H520 V454 H360 Z"/>
+      <path class="air-marks" d="M371 432 v16 M379 432 v16 M387 432 v16 M410 440 h18 M442 440 h18 M474 440 h18"/>
+      <path class="air-final" d="M520 440 C580 440 610 400 618 346"/>
+      <use href="#hold" class="air-path"/>
+      <use href="#hold" class="circuit-glow"/>
+      <use href="#hold" class="circuit-trail"/>
+      <use href="#hold" class="circuit-car"/>
+    </g>
+  </svg>
+
+  <div class="wrap hero-say">
+    <h1 data-say="h1" data-car="Telefonunu direksiyonun yanına koy. Gösterge paneline dönüşsün." data-flight="Telefonunu lövyenin yanına koy. Uçuş göstergesine dönüşsün.">Telefonunu direksiyonun yanına koy. Gösterge paneline dönüşsün.</h1>
+    <p class="lede" data-say="lede" data-car="RaptorDash, bilgisayarındaki simülasyonun canlı verisini okur ve zaten elinde olan telefonda ya da tablette gösterir. Aynı ekran buton kutusu, pedallı direksiyon ve tır simülasyonlarında kafa takipçisi olur." data-flight="RaptorDash, bilgisayarındaki simülasyonun canlı uçuş verisini okur ve zaten elinde olan telefonda ya da tablette gösterir. Aynı ekran kokpitin düğmeleri ve anahtarları, elinde tuttuğunda da lövye ve gaz kolu olur.">RaptorDash, bilgisayarındaki simülasyonun canlı verisini okur ve zaten elinde olan telefonda ya da tablette gösterir. Aynı ekran buton kutusu, pedallı direksiyon ve tır simülasyonlarında kafa takipçisi olur.</p>
+    <div class="cta">
+      <a class="btn" href="/pc/">PC köprüsünü indir</a>
+      <span class="btn btn-soon" aria-disabled="true">Google Play</span>
+    </div>
+    <p class="fine">Uygulama aralık ayında Google Play&#39;de. Köprü ücretsizdir. Windows 10 ve üzeri, yönetici izni gerektirmeden kurulur.</p>
+  </div>
+
+  <div class="wrap stage">
+    <div class="stage-bar">
+      <p class="stage-caption">Gerçek bir sürüş sırasında uygulamadan kaydedildi. Bir oyun seç: gösterge o oyunun şeklini ve renklerini alır, bu sayfa da.</p>
+      <div class="pick" role="group" aria-label="Oyun" style="--cols: 4">
+        <button type="button" data-pick="f1" data-accent="#D946EF" data-clips="condition dash gamepad knobs layout mine pad padedit tabs timing" data-kind="car" style="--g: #D946EF" aria-pressed="true"><b>F1 25</b><span>Formula kokpiti</span></button>
+        <button type="button" data-pick="r3e" data-accent="#38BDF8" data-clips="condition dash gamepad knobs layout mine pad padedit tabs timing" data-kind="car" style="--g: #38BDF8" aria-pressed="false"><b>RaceRoom</b><span>GT kokpiti</span></button>
+        <button type="button" data-pick="dr2" data-accent="#1FE08A" data-clips="condition dash gamepad mine pad padedit tabs timing" data-kind="car" style="--g: #1FE08A" aria-pressed="false"><b>DiRT Rally 2.0</b><span>Ralli kokpiti</span></button>
+        <button type="button" data-pick="ets2" data-accent="#FFB224" data-clips="condition dash desk gamepad head headon hgate mine pad padedit tabs timing" data-kind="car" style="--g: #FFB224" aria-pressed="false"><b>Euro Truck Simulator 2</b><span>Tır kokpiti</span></button>
+        <button type="button" data-pick="bng" data-accent="#FF6B2C" data-clips="condition dash hgate mine pad tabs" data-kind="car" style="--g: #FF6B2C" aria-pressed="false"><b>BeamNG.drive</b><span>Yol arabası kokpiti</span></button>
+        <button type="button" data-pick="msfs" data-accent="#818CF8" data-clips="condition dash knobs pad tabs" data-kind="flight" data-note="Aynı anda iki cihaz: tablet uçuş göstergesi, telefon lövye ve gaz kolu." style="--g: #818CF8" aria-pressed="false"><b>Flight Simulator 2024</b><span>Uçuş güvertesi</span></button>
+        <button type="button" data-pick="dcs" data-accent="#A3E635" data-clips="condition dash pad tabs" data-kind="flight" data-note="Aynı anda iki cihaz: tablet uçuş göstergesi ve kokpit tuşları, telefon lövye ve gaz kolu." style="--g: #A3E635" aria-pressed="false"><b>DCS World</b><span>Uçuş güvertesi</span></button>
+      </div>
+    </div>
+    <div class="rig">
+      <div class="device tablet"><video data-clip="dash" muted playsinline loop preload="none" width="1536" height="1000" poster="/assets/clips/f1-dash.jpg?v=38aba7ad" aria-label="RaptorDash uygulamasının ekran kaydı"></video></div>
+      <div class="rig-under">
+        <div>
+          <div class="film-frame rig-film" data-only="ets2" hidden><video data-clip="desk" data-game="ets2" muted playsinline loop preload="none" width="1280" height="720" poster="/assets/clips/ets2-desk.jpg?v=38aba7ad" aria-label="RaptorDash uygulamasının ekran kaydı"></video><i aria-hidden="true"></i></div>
+          <p class="rig-note" data-note-default="Aynı anda iki cihaz: tablet gösterge paneli, telefon direksiyon ve pedallar.">Aynı anda iki cihaz: tablet gösterge paneli, telefon direksiyon ve pedallar.</p>
+          <p class="fine">Diğer oyunların kaydı sürüyor.</p>
+        </div>
+        <div class="device phone"><video data-clip="pad" muted playsinline loop preload="none" width="1600" height="720" poster="/assets/clips/f1-pad.jpg?v=38aba7ad" aria-label="RaptorDash uygulamasının ekran kaydı"></video></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="facts">
+  <div class="wrap">
+    <h2>Kısa cevap</h2>
+    <dl class="facts">
+      <div><dt>Neyle çalışır</dt><dd>Bilgisayarda 28 oyun: pist yarışı, ralli, tır, karting, çiftlik ve uçuş. F1, Forza Horizon 5, Assetto Corsa ve Project CARS 2, PlayStation ve Xbox&#39;ta da.</dd></div>
+      <div><dt>Hangi cihazda</dt><dd>Android telefon ve tabletlerde. Aynı anda birkaç cihaz: biri gösterge, diğeri buton kutusu.</dd></div>
+      <div><dt>Bağlantı</dt><dd>Kendi ağındaki Wi-Fi. Veri ağından çıkmaz, hesap açmak gerekmez.</dd></div>
+      <div><dt>Bilgisayarda</dt><dd>Küçük ve ücretsiz bir program: RaptorDash Köprüsü. Oyunlarını bulur, telemetrilerini senin yerine açar.</dd></div>
+      <div><dt>Fiyat</dt><dd>DiRT ralli oyunlarında ücretsiz. Tek oyun 2,99 $&#39;dan başlar, bütün oyunlar 9,99 $: tek seferlik ödeme, abonelik yok; önce 7 gün tam erişim.</dd></div>
+      <div><dt>Kurulum</dt><dd>Yaklaşık iki dakika: köprüyü kur, uygulamayı aç, oyunu başlat.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band" id="roles">
+  <div class="wrap">
+    <h2>Tek ekran, dört iş</h2>
+    <p class="intro">Sürerken aralarında kaydırarak geçersin. Her biri hangi oyunun açık olduğunu bilir.</p>
+
+    <div class="roles">
+      <article class="role role-dash">
+        <div class="role-text">
+          <h3>Gösterge paneli</h3>
+          <p>Hız, devir, vites, tur ve etap süreleri, lastik ve fren sıcaklıkları, basınçlar, yakıt, hasar ve G kuvveti. Beş hazır düzen, bir de kendi dizdiğin düzen. Rallide etabı, pistte turu, tırda işi, uçakta uçuş güvertesini gösterir.</p>
+          <div class="chips" role="group" aria-label="Gösterge paneli">
+            <button type="button" data-chip="dash" aria-pressed="true">Tümü</button>
+            <button type="button" data-chip="timing" aria-pressed="false">Zamanlar</button>
+            <button type="button" data-chip="condition" aria-pressed="false">Araç durumu</button>
+            <button type="button" data-chip="layout" aria-pressed="false">Özel</button>
+          </div>
+        </div>
+        <div class="role-visual">
+          <div class="device tablet"><video data-clip="dash" muted playsinline loop preload="none" width="1536" height="1000" poster="/assets/clips/f1-dash.jpg?v=38aba7ad" aria-label="RaptorDash uygulamasının ekran kaydı"></video></div>
+        </div>
+      </article>
+      <article class="role role-box">
+        <div class="role-text">
+          <h3>Buton kutusu</h3>
+          <p>Farlar, silecekler, pit limiti, çekiş kontrolü, fren dengesi, motor haritası: içinde olduğun oyunun tuşları, sekmeler hâlinde. Tuşlar aracın gerçek durumuna göre yanar, döner düğmeler hangi kademede olduğunu gösterir. İstediklerini kendi kurduğun bir sayfaya da dizebilirsin.</p>
+          <div class="chips" role="group" aria-label="Buton kutusu">
+            <button type="button" data-chip="knobs" aria-pressed="true">Döner düğmeler</button>
+            <button type="button" data-chip="tabs" aria-pressed="false">Sekmeler</button>
+            <button type="button" data-chip="hgate" aria-pressed="false" hidden>H vites</button>
+            <button type="button" data-chip="mine" aria-pressed="false">Kendi sayfan</button>
+          </div>
+        </div>
+        <div class="role-visual">
+          <div class="device tablet"><video data-clip="knobs" muted playsinline loop preload="none" width="1536" height="1000" poster="/assets/clips/f1-knobs.jpg?v=38aba7ad" aria-label="RaptorDash uygulamasının ekran kaydı"></video></div>
+        </div>
+      </article>
+      <article class="role role-pad">
+        <div class="role-text">
+          <h3>Direksiyon ve pedallar</h3>
+          <p>Telefonu eğerek sür, iki başparmak pedalını kullan; istersen dokunmatik direksiyona ya da oyun kolu düzenine geç. Uçakta kumanda koluna dönüşür. Kendi direksiyonun varsa bir kez söylemen yeter, uygulama ona karışmaz.</p>
+          <div class="chips" role="group" aria-label="Direksiyon ve pedallar">
+            <button type="button" data-chip="pad" aria-pressed="true">Direksiyon ve pedallar</button>
+            <button type="button" data-chip="gamepad" aria-pressed="false">Oyun kolu</button>
+            <button type="button" data-chip="padedit" aria-pressed="false">Kendine göre ayarla</button>
+          </div>
+        </div>
+        <div class="role-visual">
+          <div class="device phone"><video data-clip="pad" muted playsinline loop preload="none" width="1600" height="720" poster="/assets/clips/f1-pad.jpg?v=38aba7ad" aria-label="RaptorDash uygulamasının ekran kaydı"></video></div>
+        </div>
+      </article>
+      <article class="role role-head">
+        <div class="role-text">
+          <h3>Kafa takibi</h3>
+          <p>Euro Truck Simulator 2 ve American Truck Simulator&#39;da ön kamera başını izler, kabin görüşü de onu. Görüntü cihazdan hiç çıkmaz.</p>
+          <div class="chips" role="group" aria-label="Kafa takibi" data-fixed>
+            <button type="button" data-chip="head" aria-pressed="true">Kullanırken</button>
+            <button type="button" data-chip="headon" aria-pressed="false">Nasıl açılır</button>
+          </div>
+        </div>
+        <div class="role-visual">
+          <div class="device room"><video data-clip="head" data-game="ets2" muted playsinline loop preload="none" width="1280" height="720" poster="/assets/clips/ets2-head.jpg?v=38aba7ad" aria-label="RaptorDash uygulamasının ekran kaydı"></video></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="games">
+  <div class="wrap">
+    <h2>28 oyun ve her birinde ne var</h2>
+    <p class="intro">Bu tablo uygulamanın kendisinden üretilir; yani uygulamanın bugün yaptığını gösterir.</p>
+
+    <div class="filters" role="group" aria-label="Oyun">
+      <button type="button" data-filter="all" aria-pressed="true">Bütün oyunlar</button>
+      <button type="button" data-filter="free" aria-pressed="false">Ücretsiz</button>
+      <button type="button" data-filter="box" aria-pressed="false">Buton kutusu</button>
+      <button type="button" data-filter="hgate" aria-pressed="false">H vites</button>
+      <button type="button" data-filter="knobs" aria-pressed="false">Döner düğme</button>
+      <button type="button" data-filter="head" aria-pressed="false">Kafa takibi</button>
+      <button type="button" data-filter="console" aria-pressed="false">PlayStation ve Xbox</button>
+      <span class="filters-count" data-count data-tpl="{total} oyundan {shown}" aria-live="polite"></span>
+    </div>
+
+    <div class="tower-scroll">
+    <table class="tower">
+      <thead>
+        <tr>
+          <th scope="col">Oyun</th>
+          <th scope="col">Gösterge</th>
+          <th scope="col">Telefonla sürüş</th>
+          <th scope="col">Buton kutusu</th>
+          <th scope="col">Ayrıca</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr data-game data-free="1" data-box="1" data-hgate="0" data-knobs="0" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #FFC300">DR2</span>
+            <span class="game-name">DiRT Rally 2.0</span>
+<span class="free">Ücretsiz</span>          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">
+          </td>
+        </tr>
+        <tr data-game data-free="1" data-box="1" data-hgate="0" data-knobs="0" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #FFC300">DR</span>
+            <span class="game-name">DiRT Rally</span>
+<span class="free">Ücretsiz</span>          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">
+          </td>
+        </tr>
+        <tr data-game data-free="1" data-box="1" data-hgate="0" data-knobs="0" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #FFC300">D4</span>
+            <span class="game-name">DiRT 4</span>
+<span class="free">Ücretsiz</span>          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="1" data-head="0" data-console="1">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #22D3EE">AC</span>
+            <span class="game-name">Assetto Corsa</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">Döner düğme, H vites, PlayStation / Xbox
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="1" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #22D3EE">ACC</span>
+            <span class="game-name">Assetto Corsa Competizione</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">Döner düğme
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="1" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #22D3EE">EVO</span>
+            <span class="game-name">Assetto Corsa EVO</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">Döner düğme, H vites
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="1" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #22D3EE">ACR</span>
+            <span class="game-name">Assetto Corsa Rally</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">Döner düğme, H vites
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="1" data-head="0" data-console="1">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #E10600">25</span>
+            <span class="game-name">F1 25</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">Döner düğme, Canlı pist haritası, PlayStation / Xbox
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="0" data-hgate="0" data-knobs="0" data-head="0" data-console="1">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #E10600">24</span>
+            <span class="game-name">F1 24</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="no" aria-hidden="true"></span><span class="sr">Yok</span></td>
+          <td class="more">Canlı pist haritası, PlayStation / Xbox
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="0" data-hgate="0" data-knobs="0" data-head="0" data-console="1">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #E10600">23</span>
+            <span class="game-name">F1 23</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="no" aria-hidden="true"></span><span class="sr">Yok</span></td>
+          <td class="more">Canlı pist haritası, PlayStation / Xbox
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="1" data-head="0" data-console="1">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #E10600">22</span>
+            <span class="game-name">F1 2022</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">Döner düğme, Canlı pist haritası, PlayStation / Xbox
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="0" data-hgate="0" data-knobs="0" data-head="0" data-console="1">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #E10600">21</span>
+            <span class="game-name">F1 2021</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="no" aria-hidden="true"></span><span class="sr">Yok</span></td>
+          <td class="more">Canlı pist haritası, PlayStation / Xbox
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="0" data-hgate="0" data-knobs="0" data-head="0" data-console="1">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #E10600">20</span>
+            <span class="game-name">F1 2020</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="no" aria-hidden="true"></span><span class="sr">Yok</span></td>
+          <td class="more">Canlı pist haritası, PlayStation / Xbox
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="1" data-head="0" data-console="1">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #E10600">19</span>
+            <span class="game-name">F1 2019</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">Döner düğme, Canlı pist haritası, PlayStation / Xbox
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="0" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #2EC4B6">WRC</span>
+            <span class="game-name">EA SPORTS WRC</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">H vites, Oyunda bir kez atanır
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="0" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #2EC4B6">W10</span>
+            <span class="game-name">WRC 10</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">H vites, Oyunda bir kez atanır
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="0" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #2EC4B6">WGN</span>
+            <span class="game-name">WRC Generations</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">H vites, Oyunda bir kez atanır
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="1" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #FF8A00">iR</span>
+            <span class="game-name">iRacing</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">Döner düğme, H vites
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="1" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #00B4D8">R3E</span>
+            <span class="game-name">RaceRoom Racing Experience</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">Döner düğme, H vites
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="1" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #00B4D8">AMS2</span>
+            <span class="game-name">Automobilista 2</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">Döner düğme, Oyunda bir kez atanır
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="0" data-head="0" data-console="1">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #7B61FF">FH5</span>
+            <span class="game-name">Forza Horizon 5</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">PlayStation / Xbox
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="0" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #FF4D8D">KK</span>
+            <span class="game-name">KartKraft</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="0" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #FF8A00">BNG</span>
+            <span class="game-name">BeamNG.drive</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">H vites
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="0" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #4CAF50">FS25</span>
+            <span class="game-name">Farming Simulator 25</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="1" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #38BDF8">MSFS</span>
+            <span class="game-name">Microsoft Flight Simulator 2024</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span> Kumanda kolu</td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">Döner düğme
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="0" data-head="0" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #38BDF8">DCS</span>
+            <span class="game-name">DCS World</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span> Kumanda kolu</td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="0" data-head="1" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #8AC926">ETS2</span>
+            <span class="game-name">Euro Truck Simulator 2</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">H vites, Kafa takibi
+          </td>
+        </tr>
+        <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="0" data-head="1" data-console="0">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: #8AC926">ATS</span>
+            <span class="game-name">American Truck Simulator</span>
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">Var</span></td>
+          <td class="more">H vites, Kafa takibi
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="note">Konsolda telefon oyunun telemetrisini bilgisayar olmadan kendisi okur: yalnızca gösterge. Project CARS 2 de böyle çalışır.</p>
+  </div>
+</section>
+
+<section class="band" id="start">
+  <div class="wrap">
+    <h2>Üç adım, yaklaşık iki dakika</h2>
+    <ol class="steps">
+      <li><h3>Köprüyü oyun oynadığın bilgisayara kur</h3><p>Küçük ve ücretsiz bir program. Yüklü oyunlarını bulur ve telemetrilerini açar; ayar dosyası düzenlemen gerekmez.</p></li>
+      <li><h3>RaptorDash&#39;i aynı Wi-Fi&#39;da aç</h3><p>Telefon bilgisayarı kendisi bulur. Bulamazsa köprünün gösterdiği adresi yazarsın.</p></li>
+      <li><h3>Oyununu başlat</h3><p>Gösterge dolar ve o oyunun şeklini alır. Buton kutusu ve direksiyon için kaydır.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="price">
+  <div class="wrap">
+    <h2>Fiyat</h2>
+    <p class="intro">İlk 7 gün her şey açık. Sonrasında DiRT oyunları ücretsiz kalır; istersen yalnızca oynadığın oyunu, istersen hepsini alırsın.</p>
+    <div class="offers">
+      <div class="offer offer-free">
+        <h3>Ücretsiz</h3>
+        <p class="offer-price">0 $</p>
+        <p class="offer-say">DiRT ralli oyunları, süresiz.</p>
+        <ul>
+          <li>DiRT Rally, DiRT Rally 2.0 ve DiRT 4</li>
+          <li>Gösterge, buton kutusu, direksiyon ve pedal olarak telefon</li>
+          <li>PC köprüsü, bütün oyunlar için</li>
+        </ul>
+      </div>
+      <div class="offer offer-pack">
+        <h3>Oyun paketi</h3>
+        <p class="offer-price">2,99 $ / 4,99 $</p>
+        <p class="offer-say">Oynadığın oyun, eksiksiz.</p>
+        <ul>
+          <li>Bir ailenin oyunları: F1 2019–25 tek pakettir</li>
+          <li>O oyunlarda uygulamanın yaptığı her şey: ayrıntılı paneller, bütün düzenler ve kendi düzenin, buton kutusu, direksiyon ya da uçuş kolu olarak telefon</li>
+          <li>Sonradan Pro&#39;ya geçersen ödediğin tutar Pro&#39;nun fiyatından düşülür</li>
+        </ul>
+      </div>
+      <div class="offer offer-pro">
+        <h3>Pro</h3>
+        <p class="offer-price">9,99 $</p>
+        <p class="offer-say">Bütün oyunlar, bugün ve sonrası.</p>
+        <ul>
+          <li>28 oyunun hepsi</li>
+          <li>Sonradan eklenen oyunlar dahil</li>
+          <li>Uygulamanın yaptığı her şey, her oyunda</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="packs-h">Oyun paketleri</h3>
+    <p class="intro">Paketler tek tek alındığında 53,86 $ eder. Pro 9,99 $.</p>
+    <div class="packs">
+      <div class="pack-group">
+        <p class="pack-price">Tanesi 4,99 $</p>
+        <ul>
+          <li>
+            <span class="pack-name">Assetto Corsa ailesi</span>
+            <span class="pack-codes"><span class="code" style="--c:#22D3EE">AC</span><span class="code" style="--c:#22D3EE">ACC</span><span class="code" style="--c:#22D3EE">EVO</span><span class="code" style="--c:#22D3EE">ACR</span></span>
+          </li>
+          <li>
+            <span class="pack-name">F1 2019–25</span>
+            <span class="pack-codes"><span class="code" style="--c:#E10600">25</span><span class="code" style="--c:#E10600">24</span><span class="code" style="--c:#E10600">23</span><span class="code" style="--c:#E10600">22</span><span class="code" style="--c:#E10600">21</span><span class="code" style="--c:#E10600">20</span><span class="code" style="--c:#E10600">19</span></span>
+          </li>
+          <li>
+            <span class="pack-name">iRacing</span>
+            <span class="pack-codes"><span class="code" style="--c:#FF8A00">iR</span></span>
+          </li>
+          <li>
+            <span class="pack-name">Microsoft Flight Simulator 2024</span>
+            <span class="pack-codes"><span class="code" style="--c:#38BDF8">MSFS</span></span>
+          </li>
+          <li>
+            <span class="pack-name">DCS World</span>
+            <span class="pack-codes"><span class="code" style="--c:#38BDF8">DCS</span></span>
+          </li>
+          <li>
+            <span class="pack-name">Euro Truck Simulator 2 + American Truck Simulator</span>
+            <span class="pack-codes"><span class="code" style="--c:#8AC926">ETS2</span><span class="code" style="--c:#8AC926">ATS</span></span>
+          </li>
+        </ul>
+      </div>
+      <div class="pack-group">
+        <p class="pack-price">Tanesi 2,99 $</p>
+        <ul>
+          <li>
+            <span class="pack-name">EA SPORTS WRC</span>
+            <span class="pack-codes"><span class="code" style="--c:#2EC4B6">WRC</span></span>
+          </li>
+          <li>
+            <span class="pack-name">WRC 10 + WRC Generations</span>
+            <span class="pack-codes"><span class="code" style="--c:#2EC4B6">W10</span><span class="code" style="--c:#2EC4B6">WGN</span></span>
+          </li>
+          <li>
+            <span class="pack-name">RaceRoom Racing Experience</span>
+            <span class="pack-codes"><span class="code" style="--c:#00B4D8">R3E</span></span>
+          </li>
+          <li>
+            <span class="pack-name">Automobilista 2</span>
+            <span class="pack-codes"><span class="code" style="--c:#00B4D8">AMS2</span></span>
+          </li>
+          <li>
+            <span class="pack-name">Forza Horizon 5</span>
+            <span class="pack-codes"><span class="code" style="--c:#7B61FF">FH5</span></span>
+          </li>
+          <li>
+            <span class="pack-name">KartKraft</span>
+            <span class="pack-codes"><span class="code" style="--c:#FF4D8D">KK</span></span>
+          </li>
+          <li>
+            <span class="pack-name">BeamNG.drive</span>
+            <span class="pack-codes"><span class="code" style="--c:#FF8A00">BNG</span></span>
+          </li>
+          <li>
+            <span class="pack-name">Farming Simulator 25</span>
+            <span class="pack-codes"><span class="code" style="--c:#4CAF50">FS25</span></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <ul class="price-notes">
+      <li>Google Play üzerinden tek seferlik ödeme; abonelik yok.</li>
+      <li>Paketin var, Pro mu istiyorsun? Pro&#39;nun fiyatından paketlerine ödediğin düşülür.</li>
+      <li>Fiyatlar ABD doları cinsindendir. Google Play fiyatı kendi para biriminde gösterir; ülkeye göre değişebilir.</li>
+      <li>Satın alma, uygulama Google Play&#39;e çıktığında açılır.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap">
+    <h2>Sık sorulanlar</h2>
+    <div class="faq">
+      <details><summary>Direksiyon setim olması gerekiyor mu?</summary><p>Hayır. Telefon direksiyon ve pedal olabilir. Direksiyonun, pedalların ya da HOTAS&#39;ın varsa uygulamaya bir kez söylersin; sürüşü onlara bırakır, gösterge ve buton kutusu sende kalır.</p></details>
+      <details><summary>PlayStation ya da Xbox&#39;ta çalışır mı?</summary><p>F1 2019–25, Forza Horizon 5, Assetto Corsa ve Project CARS 2&#39;de telefon konsolun telemetrisini bilgisayar olmadan doğrudan okur. Konsolda yalnızca gösterge vardır; orada hiçbir şey tuşa basamaz.</p></details>
+      <details><summary>iPhone sürümü var mı?</summary><p>Henüz yok. RaptorDash, Android telefon ve tabletlerde çalışır.</p></details>
+      <details><summary>Windows köprü için uyarı verdi. Güvenli mi?</summary><p>Kurulum dosyası henüz kod imzalı değil; bu yüzden Windows SmartScreen ilk seferde uyarı gösterir. Ek bilgi&#39;ye, sonra Yine de çalıştır&#39;a bas. Her sürümün SHA-256 değeri yayınlanır; dosyayı onunla doğrulayabilirsin.</p></details>
+      <details><summary>Köprü oyunumun ayarlarını değiştirir mi?</summary><p>Yalnızca gerekeni: oyunun telemetri çıkışını açar; birkaç oyunda kendi eklentisini ya da buton kutusunun ihtiyaç duyduğu tuşları ekler ve dokunduğu her dosyanın yanına yedek bırakır. Oyunlar penceresi her oyunu gösterir ve her birini geri almana izin verir.</p></details>
+      <details><summary>Buton kutusunun tuşlarının gerçekten çalıştığını kontrol edebilir miyim?</summary><p>Evet. Köprüde her oyunun Tuşları denetle düğmesi vardır: kutunun her tuşu, oyunun kendi dosyasındaki karşılığıyla birlikte ve bir tuş neden devre dışıysa sebebiyle gösterilir.</p></details>
+      <details><summary>Oyun paketi aldım. Sonradan Pro istersem?</summary><p>Yalnızca farkı ödersin: Pro&#39;nun fiyatından paketlerine ödediğin düşülür. Aldığın hiçbir şey boşa gitmez.</p></details>
+      <details><summary>Ne kadar hızlı?</summary><p>Telemetri kendi Wi-Fi ağın üzerinden saniyede 30 kez gelir. Arada bulut yoktur.</p></details>
+      <details><summary>Hangi diller?</summary><p>Uygulamada, köprüde ve bu sitede Türkçe ve İngilizce.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band band-download" id="download">
+  <div class="wrap">
+    <h2>RaptorDash&#39;i edin</h2>
+    <div class="get">
+      <div>
+        <h3>Windows için PC köprüsü</h3>
+        <p>Ücretsiz. Windows 10 ve üzeri.</p>
+        <a class="btn" href="/pc/">Köprüyü indir</a>
+        <p class="fine"><a href="https://github.com/ICSZ-studios/RaptorDashBridge/releases">Bütün sürümler ve doğrulama değerleri</a></p>
+      </div>
+      <div>
+        <h3>Android uygulaması</h3>
+        <p>Aralık ayında Google Play&#39;de.</p>
+        <span class="btn btn-soon" aria-disabled="true">Google Play</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><a href="/tr/">Bir ICSZ Studios projesi</a></p>
+    <p class="foot-links">
+      <a href="/tr/privacy/">Gizlilik</a>
+      <a href="mailto:support@icszstudios.com">İletişim</a>
+      <a href="https://github.com/ICSZ-studios/RaptorDashBridge">Köprü GitHub&#39;da</a>
+    </p>
+    <p class="fine">Oyun adları sahiplerinin ticari markalarıdır. RaptorDash bunların hiçbiriyle bağlantılı değildir ve onlar tarafından desteklenmemektedir.</p>
+  </div>
+</footer>
+
+<script src="/assets/site.js?v=2f780377" defer></script>
+</body>
+</html>

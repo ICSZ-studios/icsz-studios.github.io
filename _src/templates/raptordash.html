@@ -1,0 +1,326 @@
+<!doctype html>
+{% set first = reel[0] %}
+{% macro clip(name, w, h, game=none) -%}
+<video data-clip="{{ name }}"{% if game %} data-game="{{ game }}"{% endif %} muted playsinline loop preload="none" width="{{ w }}" height="{{ h }}" poster="/assets/clips/{{ game or first.id }}-{{ name }}.jpg?v={{ cv }}" aria-label="{{ t.hero.video_alt }}"></video>
+{%- endmacro %}
+<html lang="{{ lang }}" data-game="{{ first.id }}" data-clips-v="{{ cv }}" style="--game: {{ first.accent }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ t.title }}</title>
+<meta name="description" content="{{ t.description }}">
+<link rel="canonical" href="https://icszstudios.com{{ prefix(lang) }}{{ path }}">
+{% for l in langs %}
+<link rel="alternate" hreflang="{{ l }}" href="https://icszstudios.com{{ prefix(l) }}{{ path }}">
+{% endfor %}
+<link rel="alternate" hreflang="x-default" href="https://icszstudios.com{{ path }}">
+<meta property="og:title" content="{{ t.title }}">
+<meta property="og:description" content="{{ t.description }}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://icszstudios.com/assets/clips/{{ first.id }}-dash.jpg?v={{ cv }}">
+<meta name="theme-color" content="#03050a">
+<link rel="icon" href="/assets/img/icsz-mark.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/ChakraPetch-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/IBMPlexSans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v={{ v }}">
+</head>
+<body>
+<a class="skip" href="#main">{{ t.skip }}</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="{{ prefix(lang) }}/">
+      <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M11.22 46A24 24 0 0 1 40.21 11.45" stroke="#5C2E0E" stroke-width="6.5"/><path d="M40.21 11.45A24 24 0 0 1 56 34" stroke="#FF7A1A" stroke-width="6.5"/><path d="M56 34A24 24 0 0 1 52.78 46" stroke="#FF453A" stroke-width="6.5"/><path d="M39.6 17.8 35.1 35.5 28.9 32.6Z" fill="#FF9447"/><circle cx="32" cy="34" r="4.8" fill="#F2F2F5"/></svg>
+      <span class="brand-studio">ICSZ Studios</span>
+      <span class="brand-product">RaptorDash</span>
+    </a>
+    <nav class="top-nav" aria-label="RaptorDash">
+      <a href="#roles">{{ t.nav.roles }}</a>
+      <a href="#games">{{ t.nav.games }}</a>
+      <a href="#start">{{ t.nav.start }}</a>
+      <a href="#price">{{ t.nav.price }}</a>
+      <a href="#faq">{{ t.nav.faq }}</a>
+    </nav>
+    <div class="top-end">
+      <div class="langs" role="group" aria-label="Language">
+        {% for l in langs %}
+        <a href="{{ prefix(l) }}{{ path }}" lang="{{ l }}" hreflang="{{ l }}"{% if l == lang %} aria-current="true"{% endif %} title="{{ names[l] }}">{{ l|upper }}</a>
+        {% endfor %}
+      </div>
+      <a class="btn btn-small" href="#download">{{ t.nav.download }}</a>
+    </div>
+  </div>
+  {# the app's shift lights: they fill as the page is read #}
+  <div class="rev" data-rev aria-hidden="true">{% for i in range(15) %}<i></i>{% endfor %}</div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  {# a circuit of our own (no real track), with a car lapping it in the game's colour #}
+  <svg class="circuit" data-motif="car" viewBox="0 0 1200 620" preserveAspectRatio="xMidYMid meet" aria-hidden="true"{% if first.kind is defined and first.kind == 'flight' %} hidden{% endif %}>
+    <defs>
+      <path id="lap" pathLength="1000" d="M150 430 C118 300 205 182 345 172 C470 163 545 236 640 158 C720 92 830 58 962 112 C1085 162 1128 268 1042 344 C968 410 868 372 822 452 C776 532 690 572 560 528 C452 492 420 426 332 504 C262 566 172 532 150 430 Z"/>
+    </defs>
+    <use href="#lap" class="circuit-kerb"/>
+    <use href="#lap" class="circuit-line"/>
+    <use href="#lap" class="circuit-glow"/>
+    <use href="#lap" class="circuit-trail"/>
+    <use href="#lap" class="circuit-car"/>
+    <path class="circuit-grid" d="M150 404 v52 M162 404 v52"/>
+  </svg>
+  {# with an aircraft picked: a holding pattern over a runway of our own, an aircraft flying it #}
+  <svg class="circuit air" data-motif="flight" viewBox="0 0 1200 620" preserveAspectRatio="xMidYMid meet" aria-hidden="true"{% if not (first.kind is defined and first.kind == 'flight') %} hidden{% endif %}>
+    <defs>
+      <path id="hold" pathLength="1000" d="M570 120 H1000 A112 112 0 0 1 1000 344 H570 A112 112 0 0 1 570 120 Z"/>
+    </defs>
+    <g transform="rotate(-14 780 250)">
+      <circle class="air-ring" cx="440" cy="440" r="120"/>
+      <circle class="air-ring" cx="440" cy="440" r="220"/>
+      <circle class="air-ring" cx="440" cy="440" r="320"/>
+      {# the runway, its centreline and threshold marks, and the way in to it #}
+      <path class="air-runway" d="M360 426 H520 V454 H360 Z"/>
+      <path class="air-marks" d="M371 432 v16 M379 432 v16 M387 432 v16 M410 440 h18 M442 440 h18 M474 440 h18"/>
+      <path class="air-final" d="M520 440 C580 440 610 400 618 346"/>
+      <use href="#hold" class="air-path"/>
+      <use href="#hold" class="circuit-glow"/>
+      <use href="#hold" class="circuit-trail"/>
+      <use href="#hold" class="circuit-car"/>
+    </g>
+  </svg>
+
+  <div class="wrap hero-say">
+    {% set flying = first.kind is defined and first.kind == 'flight' %}
+    <h1 data-say="h1" data-car="{{ t.hero.h1 }}" data-flight="{{ t.hero.h1_flight }}">{{ t.hero.h1_flight if flying else t.hero.h1 }}</h1>
+    <p class="lede" data-say="lede" data-car="{{ t.hero.lede }}" data-flight="{{ t.hero.lede_flight }}">{{ t.hero.lede_flight if flying else t.hero.lede }}</p>
+    <div class="cta">
+      <a class="btn" href="/pc/">{{ t.hero.cta_bridge }}</a>
+      <span class="btn btn-soon" aria-disabled="true">{{ t.hero.cta_play }}</span>
+    </div>
+    <p class="fine">{{ t.hero.cta_play_note }} {{ t.hero.fine }}</p>
+  </div>
+
+  <div class="wrap stage">
+    <div class="stage-bar">
+      <p class="stage-caption">{{ t.hero.reel_caption }}</p>
+      {# two even rows once one row is too many #}
+      <div class="pick" role="group" aria-label="{{ t.hero.reel_pick }}" style="--cols: {{ reel|length if reel|length <= 5 else ((reel|length + 1) // 2) }}">
+        {% for g in reel %}
+        <button type="button" data-pick="{{ g.id }}" data-accent="{{ g.accent }}" data-clips="{{ g.clips|join(' ') }}" data-kind="{{ g.kind if g.kind is defined else 'car' }}"{% if g.rig is defined %} data-note="{{ g.rig[lang] }}"{% endif %} style="--g: {{ g.accent }}" aria-pressed="{{ 'true' if loop.first else 'false' }}"><b>{{ g.name }}</b><span>{{ g.cockpit[lang] }}</span></button>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="rig">
+      <div class="device tablet">{{ clip('dash', 1536, 1000) }}</div>
+      <div class="rig-under">
+        <div>
+          {# a camera film of a real desk, the truck sim's: shown while that game is picked #}
+          <div class="film-frame rig-film" data-only="ets2"{% if first.id != 'ets2' %} hidden{% endif %}>{{ clip('desk', 1280, 720, 'ets2') }}<i aria-hidden="true"></i></div>
+          <p class="rig-note" data-note-default="{{ t.hero.rig_note }}">{{ first.rig[lang] if first.rig is defined else t.hero.rig_note }}</p>
+          <p class="fine">{{ t.hero.reel_more }}</p>
+        </div>
+        <div class="device phone">{{ clip('pad', 1600, 720) }}</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="facts">
+  <div class="wrap">
+    <h2>{{ t.facts.h2 }}</h2>
+    <dl class="facts">
+      {% for k, v in t.facts.rows %}
+      <div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>
+      {% endfor %}
+    </dl>
+  </div>
+</section>
+
+<section class="band" id="roles">
+  <div class="wrap">
+    <h2>{{ t.roles.h2 }}</h2>
+    <p class="intro">{{ t.roles.intro }}</p>
+
+    <div class="roles">
+      {% for r in t.roles['items'] %}
+      <article class="role role-{{ r.id }}">
+        <div class="role-text">
+          <h3>{{ r.name }}</h3>
+          <p>{{ r.body }}</p>
+          {% if r.chips is defined %}
+          <div class="chips" role="group" aria-label="{{ r.name }}"{% if r.game is defined %} data-fixed{% endif %}>
+            {% for id, name in r.chips %}
+            <button type="button" data-chip="{{ id }}" aria-pressed="{{ 'true' if loop.first else 'false' }}"{% if r.game is not defined and id not in first.clips %} hidden{% endif %}>{{ name }}</button>
+            {% endfor %}
+          </div>
+          {% endif %}
+        </div>
+        <div class="role-visual">
+          {% if r.chips is defined and r.id == 'pad' %}
+          <div class="device phone">{{ clip(r.chips[0][0], 1600, 720) }}</div>
+          {% elif r.chips is defined and r.game is defined %}
+          <div class="device room">{{ clip(r.chips[0][0], 1280, 720, r.game) }}</div>
+          {% elif r.chips is defined %}
+          <div class="device tablet">{{ clip(r.chips[0][0], 1536, 1000) }}</div>
+          {% else %}
+          <div class="slot"><span>{{ t.roles.shot_note }}</span></div>
+          {% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band" id="games">
+  <div class="wrap">
+    <h2>{{ t.games.h2 }}</h2>
+    <p class="intro">{{ t.games.intro }}</p>
+
+    <div class="filters" role="group" aria-label="{{ t.games.cols.game }}">
+      {% for id, name in t.games.filters.items() %}
+      <button type="button" data-filter="{{ id }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ name }}</button>
+      {% endfor %}
+      <span class="filters-count" data-count data-tpl="{{ t.games.count }}" aria-live="polite"></span>
+    </div>
+
+    <div class="tower-scroll">
+    <table class="tower">
+      <thead>
+        <tr>
+          <th scope="col">{{ t.games.cols.game }}</th>
+          <th scope="col">{{ t.games.cols.dash }}</th>
+          <th scope="col">{{ t.games.cols.pad }}</th>
+          <th scope="col">{{ t.games.cols.box }}</th>
+          <th scope="col">{{ t.games.cols.more }}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for g in games %}
+        <tr data-game data-free="{{ 1 if g.free else 0 }}" data-box="{{ 1 if g.caps.box else 0 }}" data-hgate="{{ 1 if g.caps.hgate else 0 }}" data-knobs="{{ 1 if g.caps.knobs else 0 }}" data-head="{{ 1 if g.caps.head else 0 }}" data-console="{{ 1 if g.caps.console else 0 }}">
+          <th scope="row"><span class="game">
+            <span class="code" style="--c: {{ g.accent }}">{{ g.short }}</span>
+            <span class="game-name">{{ g.name }}</span>
+            {% if g.free %}<span class="free">{{ t.games.free }}</span>{% endif %}
+          </span></th>
+          <td><span class="yes" aria-hidden="true"></span><span class="sr">{{ t.games.yes }}</span></td>
+          <td>{% if g.caps.yoke %}<span class="yes" aria-hidden="true"></span> {{ t.games.yoke }}{% else %}<span class="yes" aria-hidden="true"></span><span class="sr">{{ t.games.yes }}</span>{% endif %}</td>
+          <td>{% if g.caps.box %}<span class="yes" aria-hidden="true"></span><span class="sr">{{ t.games.yes }}</span>{% else %}<span class="no" aria-hidden="true"></span><span class="sr">{{ t.games.no }}</span>{% endif %}</td>
+          <td class="more">
+            {%- set extra = [] -%}
+            {%- for k in ['knobs', 'hgate', 'head', 'map', 'console', 'wizard'] if g.caps[k] -%}{%- if extra.append(t.games.more[k]) -%}{%- endif -%}{%- endfor -%}
+            {{ extra|join(', ') }}
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    </div>
+    <p class="note">{{ t.games.console_note }}</p>
+  </div>
+</section>
+
+<section class="band" id="start">
+  <div class="wrap">
+    <h2>{{ t.start.h2 }}</h2>
+    <ol class="steps">
+      {% for h, p in t.start.steps %}
+      <li><h3>{{ h }}</h3><p>{{ p }}</p></li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="price">
+  <div class="wrap">
+    <h2>{{ t.price.h2 }}</h2>
+    <p class="intro">{{ t.price.intro }}</p>
+    {# three ways in: nothing, the game you play, everything #}
+    <div class="offers">
+      {% for o in t.price.offers %}
+      <div class="offer offer-{{ o.id }}">
+        <h3>{{ o.name }}</h3>
+        <p class="offer-price">{{ o.price }}</p>
+        <p class="offer-say">{{ o.say }}</p>
+        <ul>
+          {% for item in o['items'] %}
+          <li>{{ item }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
+    </div>
+
+    <h3 class="packs-h">{{ t.price.packs_h }}</h3>
+    <p class="intro">{{ t.price.packs_say }}</p>
+    <div class="packs">
+      {% for group in packs %}
+      <div class="pack-group">
+        <p class="pack-price">{{ t.price.each|replace('{price}', group.price) }}</p>
+        <ul>
+          {% for pack in group.packs %}
+          <li>
+            <span class="pack-name">{{ pack.name }}</span>
+            <span class="pack-codes">{% for g in pack.games %}<span class="code" style="--c:{{ g.accent }}">{{ g.short }}</span>{% endfor %}</span>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
+    </div>
+
+    <ul class="price-notes">
+      {% for n in t.price.notes %}
+      <li>{{ n }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap">
+    <h2>{{ t.faq.h2 }}</h2>
+    <div class="faq">
+      {% for q, a in t.faq['items'] %}
+      <details><summary>{{ q }}</summary><p>{{ a }}</p></details>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band band-download" id="download">
+  <div class="wrap">
+    <h2>{{ t.download.h2 }}</h2>
+    <div class="get">
+      <div>
+        <h3>{{ t.download.bridge_h }}</h3>
+        <p>{{ t.download.bridge_p }}</p>
+        <a class="btn" href="/pc/">{{ t.download.bridge_btn }}</a>
+        <p class="fine"><a href="https://github.com/ICSZ-studios/RaptorDashBridge/releases">{{ t.download.releases }}</a></p>
+      </div>
+      <div>
+        <h3>{{ t.download.app_h }}</h3>
+        <p>{{ t.download.app_p }}</p>
+        <span class="btn btn-soon" aria-disabled="true">{{ t.hero.cta_play }}</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><a href="{{ prefix(lang) }}/">{{ t.footer.studio }}</a></p>
+    <p class="foot-links">
+      <a href="{{ prefix(lang) }}/privacy/">{{ t.footer.privacy }}</a>
+      <a href="mailto:support@icszstudios.com">{{ t.footer.contact }}</a>
+      <a href="https://github.com/ICSZ-studios/RaptorDashBridge">{{ t.footer.source }}</a>
+    </p>
+    <p class="fine">{{ t.footer.trademarks }}</p>
+  </div>
+</footer>
+
+<script src="/assets/site.js?v={{ v }}" defer></script>
+</body>
+</html>
