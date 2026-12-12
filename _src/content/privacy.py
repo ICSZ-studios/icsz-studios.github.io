@@ -1,7 +1,8 @@
 """The privacy page's words, in each language.
 
 EVERY SENTENCE HERE IS A CLAIM ABOUT WHAT THE CODE DOES, checked against the
-app and the bridge on 2026-12-10 (the app's manifest and pubspec, the bridge's
+app and the bridge on 2026-12-10, the app's manifest again on 2026-12-12
+(VIBRATE added for the on-screen pedals) (the app's manifest and pubspec, the bridge's
 Setup/, ButtonBox/, Net/ and its installer script). Change the code in one of
 these ways and this page changes with it, BEFORE that build goes out:
 
@@ -23,7 +24,7 @@ HTML of ours (links only); a list is a paragraph that is a Python list.
 The page's address stays /privacy/: the Play listing points at it.
 """
 
-UPDATED = {"en": "11 December 2026", "tr": "11 Aralık 2026"}
+UPDATED = {"en": "12 December 2026", "tr": "12 Aralık 2026"}
 
 MLKIT = "https://developers.google.com/ml-kit/android-data-disclosure"
 GOOGLE = "https://policies.google.com/privacy"
@@ -70,7 +71,7 @@ PRIVACY = {
                     "Each time it starts, the app asks Google Play on the device what your account has bought from it, so that a purchase made on your tablet is there on your phone, and keeps the answer on the device. It sends that to nobody: there is no server of ours to send it to.",
                 ]),
                 ("Permissions", [
-                    "The app uses the network to find and reach the bridge, and keeps the screen and the Wi-Fi awake while a dashboard is open. It asks for the camera only for head tracking, and only when you switch head tracking on. It reads the motion sensor when you steer or fly by tilting the phone.",
+                    "The app uses the network to find and reach the bridge, and keeps the screen and the Wi-Fi awake while a dashboard is open. It asks for the camera only for head tracking, and only when you switch head tracking on. It reads the motion sensor when you steer or fly by tilting the phone, and it may vibrate the phone as you press the pedals on the screen.",
                     "It asks for nothing else: no location, no contacts, no microphone, no files.",
                 ]),
             ]),
@@ -178,7 +179,7 @@ PRIVACY = {
                     "Uygulama her açılışta, cihazdaki Google Play'e hesabının ondan ne satın aldığını sorar; böylece tablette yaptığın satın alma telefonunda da görünür. Cevabı cihazda saklar. Bunu kimseye göndermez: göndereceği bir sunucumuz yok.",
                 ]),
                 ("İzinler", [
-                    "Uygulama köprüyü bulmak ve ona ulaşmak için ağı kullanır; gösterge ekranı açıkken ekranı ve Wi-Fi'yi uyanık tutar. Kamerayı yalnızca kafa takibi için, yalnızca sen kafa takibini açtığında ister. Telefonu eğerek sürdüğünde ya da uçtuğunda hareket sensörünü okur.",
+                    "Uygulama köprüyü bulmak ve ona ulaşmak için ağı kullanır; gösterge ekranı açıkken ekranı ve Wi-Fi'yi uyanık tutar. Kamerayı yalnızca kafa takibi için, yalnızca sen kafa takibini açtığında ister. Telefonu eğerek sürdüğünde ya da uçtuğunda hareket sensörünü okur; ekrandaki pedallara bastığında telefonu titretebilir.",
                     "Başka hiçbir şey istemez: konum yok, kişiler yok, mikrofon yok, dosyalar yok.",
                 ]),
             ]),
