@@ -7,7 +7,7 @@ PAGE = {
         "lang_name": "English",
         "title": "RaptorDash — your phone as a sim dashboard, button box and wheel",
         "description": "RaptorDash shows live telemetry from {n_games} PC racing, truck, farming and flight sims on your phone or tablet. It is also a button box, a wheel with pedals and a head tracker.",
-        "nav": {"games": "Games", "roles": "What it does", "start": "Get started", "price": "Pricing", "faq": "Questions", "download": "Download"},
+        "nav": {"games": "Games", "roles": "What it does", "start": "Get started", "guide": "Guide", "price": "Pricing", "faq": "Questions", "download": "Download"},
         "hero": {
             "h1": "Put your phone beside the wheel. It becomes the dashboard.",
             "lede": "RaptorDash reads live telemetry from the sim on your PC and shows it on the phone or tablet you already own. The same screen is a button box, a wheel with pedals and, in the truck sims, a head tracker.",
@@ -83,7 +83,7 @@ PAGE = {
                 ("Open RaptorDash on the same Wi-Fi", "The phone finds the PC by itself. If it cannot, type the address the bridge shows."),
                 ("Start your game", "The dashboard fills in and takes the shape of that game. Swipe for the button box and the wheel."),
             ],
-            "guide": "Read the step-by-step guide",
+            "guide": "The full guide, step by step with pictures",
         },
         "price": {
             "h2": "Pricing",
@@ -148,7 +148,7 @@ PAGE = {
         "lang_name": "Türkçe",
         "title": "RaptorDash — telefonun gösterge paneli, buton kutusu ve direksiyon olsun",
         "description": "RaptorDash; bilgisayardaki {n_games} yarış, tır, çiftlik ve uçuş simülasyonunun canlı verisini telefonunda ya da tabletinde gösterir. Aynı zamanda buton kutusu, pedallı direksiyon ve kafa takipçisidir.",
-        "nav": {"games": "Oyunlar", "roles": "Ne yapar", "start": "Başlarken", "price": "Fiyat", "faq": "Sorular", "download": "İndir"},
+        "nav": {"games": "Oyunlar", "roles": "Ne yapar", "start": "Başlarken", "guide": "Kılavuz", "price": "Fiyat", "faq": "Sorular", "download": "İndir"},
         "hero": {
             "h1": "Telefonunu direksiyonun yanına koy. Gösterge paneline dönüşsün.",
             "lede": "RaptorDash, bilgisayarındaki simülasyonun canlı verisini okur ve zaten elinde olan telefonda ya da tablette gösterir. Aynı ekran buton kutusu, pedallı direksiyon ve tır simülasyonlarında kafa takipçisi olur.",
@@ -222,7 +222,7 @@ PAGE = {
                 ("RaptorDash'i aynı Wi-Fi'da aç", "Telefon bilgisayarı kendisi bulur. Bulamazsa köprünün gösterdiği adresi yazarsın."),
                 ("Oyununu başlat", "Gösterge dolar ve o oyunun şeklini alır. Buton kutusu ve direksiyon için kaydır."),
             ],
-            "guide": "Adım adım kılavuzu oku",
+            "guide": "Kılavuzun tamamı: adım adım, ekran görüntüleriyle",
         },
         "price": {
             "h2": "Fiyat",

@@ -430,3 +430,6 @@ tr[hidden] { display: none; }
   .legal-doc ol.guide-steps > li { padding-left: 0; padding-top: 34px; }
   .legal-doc ol.guide-steps > li::before { top: 0; }
 }
+
+/* under the three steps: the way to the whole guide */
+.start-more { margin-top: 26px; }

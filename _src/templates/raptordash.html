@@ -38,6 +38,7 @@
       <a href="#roles">{{ t.nav.roles }}</a>
       <a href="#games">{{ t.nav.games }}</a>
       <a href="#start">{{ t.nav.start }}</a>
+      <a href="{{ prefix(lang) }}/raptordash/guide/">{{ t.nav.guide }}</a>
       <a href="#price">{{ t.nav.price }}</a>
       <a href="#faq">{{ t.nav.faq }}</a>
     </nav>
@@ -228,6 +229,7 @@
       <li><h3>{{ h }}</h3><p>{{ p }}</p></li>
       {% endfor %}
     </ol>
+    <p class="start-more"><a class="btn" href="{{ prefix(lang) }}/raptordash/guide/">{{ t.start.guide }}</a></p>
   </div>
 </section>
 
