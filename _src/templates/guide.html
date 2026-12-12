@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ t.title }}</title>
+<meta name="description" content="{{ t.description }}">
+<link rel="canonical" href="https://icszstudios.com{{ prefix(lang) }}/raptordash/guide/">
+{% for l in langs %}
+<link rel="alternate" hreflang="{{ l }}" href="https://icszstudios.com{{ prefix(l) }}/raptordash/guide/">
+{% endfor %}
+<link rel="alternate" hreflang="x-default" href="https://icszstudios.com/raptordash/guide/">
+<meta property="og:title" content="{{ t.title }}">
+<meta property="og:description" content="{{ t.description }}">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#03050a">
+<link rel="icon" href="/assets/img/icsz-mark.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/Archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+{% if lang == 'tr' %}<link rel="preload" href="/assets/fonts/Archivo-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+{% endif %}<link rel="preload" href="/assets/fonts/IBMPlexSans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v={{ v }}">
+</head>
+<body class="studio">
+<a class="skip" href="#main">{{ t.skip }}</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="{{ prefix(lang) }}/">
+      <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M11.22 46A24 24 0 0 1 40.21 11.45" stroke="#5C2E0E" stroke-width="6.5"/><path d="M40.21 11.45A24 24 0 0 1 56 34" stroke="#FF7A1A" stroke-width="6.5"/><path d="M56 34A24 24 0 0 1 52.78 46" stroke="#FF453A" stroke-width="6.5"/><path d="M39.6 17.8 35.1 35.5 28.9 32.6Z" fill="#FF9447"/><circle cx="32" cy="34" r="4.8" fill="#F2F2F5"/></svg>
+      <span class="brand-product">ICSZ Studios</span>
+    </a>
+    <nav class="top-nav" aria-label="ICSZ Studios">
+      <a href="{{ prefix(lang) }}/">{{ t.nav.home }}</a>
+      <a href="{{ prefix(lang) }}/raptordash/">{{ t.nav.raptordash }}</a>
+    </nav>
+    <div class="top-end">
+      <div class="langs" role="group" aria-label="Language">
+        {% for l in langs %}
+        <a href="{{ prefix(l) }}/raptordash/guide/" lang="{{ l }}" hreflang="{{ l }}"{% if l == lang %} aria-current="true"{% endif %} title="{{ names[l] }}">{{ l|upper }}</a>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="legal guide">
+  <div class="wrap legal-grid">
+
+    {# the parts of the page, beside it on a wide screen #}
+    <nav class="legal-nav" aria-label="{{ t.on_page }}">
+      <p>{{ t.on_page }}</p>
+      <ul>
+        {% for id, head, _ in t.parts %}
+        <li><a href="#{{ id }}">{{ head }}</a></li>
+        {% endfor %}
+        <li><a href="#contact">{{ t.contact }}</a></li>
+      </ul>
+    </nav>
+
+    <article class="legal-doc">
+      <header class="legal-head">
+        <h1>{{ t.h1 }}</h1>
+        <p class="legal-meta">{{ t.covers }}</p>
+        <p class="legal-lead">{{ t.lead }}</p>
+        <div class="legal-short">
+          <h2>{{ t.short }}</h2>
+          <ul>
+            {% for item in t.short_items %}
+            <li>{{ item }}</li>
+            {% endfor %}
+          </ul>
+        </div>
+      </header>
+
+      {% for id, head, steps in t.parts %}
+      <section class="legal-part guide-part" id="{{ id }}" aria-labelledby="{{ id }}-h">
+        <h2 id="{{ id }}-h"><span class="guide-no">{{ loop.index }}</span>{{ head }}</h2>
+        <ol class="guide-steps">
+          {% for step in steps %}
+          <li>
+            {% for p in step.p %}
+            <p>{{ p|safe }}</p>
+            {% endfor %}
+            {% for src, alt in step.get('img', []) %}
+            {% set im = pictures[src] %}
+            <figure class="guide-fig"><img src="{{ im.url }}" width="{{ im.w }}" height="{{ im.h }}" alt="{{ alt }}" loading="lazy" decoding="async"></figure>
+            {% endfor %}
+          </li>
+          {% endfor %}
+        </ol>
+      </section>
+      {% endfor %}
+
+      <section class="legal-part" id="contact" aria-labelledby="contact-h">
+        <h2 id="contact-h">{{ t.contact }}</h2>
+        <p>{{ t.contact_say }}</p>
+        <p class="legal-mail"><a href="mailto:{{ mail }}">{{ mail }}</a></p>
+      </section>
+    </article>
+
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>ICSZ Studios</p>
+    <p class="foot-links">
+      <a href="{{ prefix(lang) }}/privacy/">{{ t.footer.privacy }}</a>
+      <a href="mailto:{{ mail }}">{{ t.footer.contact }}</a>
+      <a href="{{ youtube }}" rel="noopener">{{ t.footer.youtube }}</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>

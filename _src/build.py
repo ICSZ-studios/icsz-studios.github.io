@@ -12,6 +12,8 @@ writes plain HTML next to the hand-kept page (/pc/):
     /tr/raptordash/index.html     Turkish
     /privacy/index.html           English (the address the Play listing points at)
     /tr/privacy/index.html        Turkish
+    /raptordash/guide/index.html      the written guide, English
+    /tr/raptordash/guide/index.html   Turkish
 
 The recordings on the page are assets/clips/<game>-<clip>.mp4 with a poster
 beside each. Every game needs the two in the hero; of the rest a game brings
@@ -34,6 +36,7 @@ sys.path.insert(0, str(SRC))
 
 from content.raptordash import PACK_BIG, PACK_SMALL, PACKS, PAGE, PRO_PRICE, REEL_GAMES  # noqa: E402
 from content.privacy import PRIVACY, UPDATED  # noqa: E402
+from content.guide import GUIDE  # noqa: E402
 from content.studio import MAIL, REEL, STUDIO, WORKS, YOUTUBE  # noqa: E402
 
 LANGS = ["en", "tr"]
@@ -142,6 +145,7 @@ def main():
     cv = clips_stamp()
     studio(env, v, cv, len(games))
     privacy(env, v)
+    guide(env, v)
     for lang in LANGS:
         packs_sum = sum(price for price, _ in PACKS.values())
         t = fill(PAGE[lang], n_games=len(games), shown="{shown}", total="{total}", price="{price}",
@@ -186,6 +190,42 @@ def privacy(env, v):
         html = tpl.render(t=t, lang=lang, langs=LANGS, names={l: PRIVACY[l]["lang_name"] for l in LANGS},
                           prefix=prefix, youtube=YOUTUBE, mail=MAIL, v=v)
         out = ROOT / prefix(lang).lstrip("/") / "privacy" / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(html, encoding="utf-8", newline="\n")
+        print(f"{out.relative_to(ROOT)}  {len(html) // 1024} KB")
+
+
+def jpeg_size(path):
+    """(width, height) of a JPEG, read from its frame header."""
+    b = path.read_bytes()
+    i = 2
+    while i < len(b):
+        if b[i] != 0xFF:
+            i += 1
+            continue
+        m = b[i + 1]
+        if 0xC0 <= m <= 0xCF and m not in (0xC4, 0xC8, 0xCC):
+            return int.from_bytes(b[i + 7:i + 9], "big"), int.from_bytes(b[i + 5:i + 7], "big")
+        i += 2 + int.from_bytes(b[i + 2:i + 4], "big")
+    raise ValueError(f"no size in {path}")
+
+
+def guide(env, v):
+    """The written guide: content/guide.py's steps, each with its pictures."""
+    tpl = env.get_template("guide.html")
+    pictures = {}
+    for lang in LANGS:
+        for _, _, steps in GUIDE[lang]["parts"]:
+            for step in steps:
+                for src, _ in step.get("img", []):
+                    url = src if src.startswith("/") else f"/assets/img/guide/{src}.jpg"
+                    w, h = jpeg_size(ROOT / url.lstrip("/"))
+                    # shown no wider than the text column, and never larger than taken
+                    pictures[src] = {"url": url, "w": w, "h": h}
+    for lang in LANGS:
+        html = tpl.render(t=GUIDE[lang], lang=lang, langs=LANGS, names={l: GUIDE[l]["lang_name"] for l in LANGS},
+                          prefix=prefix, youtube=YOUTUBE, mail=MAIL, v=v, pictures=pictures)
+        out = ROOT / prefix(lang).lstrip("/") / "raptordash" / "guide" / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(html, encoding="utf-8", newline="\n")
         print(f"{out.relative_to(ROOT)}  {len(html) // 1024} KB")

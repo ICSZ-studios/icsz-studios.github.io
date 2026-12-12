@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RaptorDash: kurulum ve kullanım</title>
+<meta name="description" content="Adım adım: PC köprüsünü kur, telefonu bağla, oyunu başlat; sonra gösterge, buton kutusu, telefonla sürüş ve kafa takibi.">
+<link rel="canonical" href="https://icszstudios.com/tr/raptordash/guide/">
+<link rel="alternate" hreflang="en" href="https://icszstudios.com/raptordash/guide/">
+<link rel="alternate" hreflang="tr" href="https://icszstudios.com/tr/raptordash/guide/">
+<link rel="alternate" hreflang="x-default" href="https://icszstudios.com/raptordash/guide/">
+<meta property="og:title" content="RaptorDash: kurulum ve kullanım">
+<meta property="og:description" content="Adım adım: PC köprüsünü kur, telefonu bağla, oyunu başlat; sonra gösterge, buton kutusu, telefonla sürüş ve kafa takibi.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#03050a">
+<link rel="icon" href="/assets/img/icsz-mark.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/Archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Archivo-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/IBMPlexSans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=2924550e">
+</head>
+<body class="studio">
+<a class="skip" href="#main">İçeriğe geç</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="/tr/">
+      <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M11.22 46A24 24 0 0 1 40.21 11.45" stroke="#5C2E0E" stroke-width="6.5"/><path d="M40.21 11.45A24 24 0 0 1 56 34" stroke="#FF7A1A" stroke-width="6.5"/><path d="M56 34A24 24 0 0 1 52.78 46" stroke="#FF453A" stroke-width="6.5"/><path d="M39.6 17.8 35.1 35.5 28.9 32.6Z" fill="#FF9447"/><circle cx="32" cy="34" r="4.8" fill="#F2F2F5"/></svg>
+      <span class="brand-product">ICSZ Studios</span>
+    </a>
+    <nav class="top-nav" aria-label="ICSZ Studios">
+      <a href="/tr/">Stüdyo</a>
+      <a href="/tr/raptordash/">RaptorDash</a>
+    </nav>
+    <div class="top-end">
+      <div class="langs" role="group" aria-label="Language">
+        <a href="/raptordash/guide/" lang="en" hreflang="en" title="English">EN</a>
+        <a href="/tr/raptordash/guide/" lang="tr" hreflang="tr" aria-current="true" title="Türkçe">TR</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="legal guide">
+  <div class="wrap legal-grid">
+
+    <nav class="legal-nav" aria-label="Bu sayfada">
+      <p>Bu sayfada</p>
+      <ul>
+        <li><a href="#install">Köprüyü bilgisayara kur</a></li>
+        <li><a href="#games">Köprü oyunlarını kendisi ayarlar</a></li>
+        <li><a href="#app">Uygulamayı aç</a></li>
+        <li><a href="#connect">Bağlan</a></li>
+        <li><a href="#start">Oyunu başlat</a></li>
+        <li><a href="#dashboard">Gösterge</a></li>
+        <li><a href="#box">Buton kutusu</a></li>
+        <li><a href="#wheel">Direksiyonun yok mu? Telefonla sür</a></li>
+        <li><a href="#pad">Pad&#39;i kendine göre kur</a></li>
+        <li><a href="#head">Tır oyunlarında kafa takibi</a></li>
+        <li><a href="#price">Ücretsiz, oyun paketi ya da Pro</a></li>
+        <li><a href="#help">Bir şey çalışmazsa</a></li>
+        <li><a href="#contact">Hâlâ çözemedin mi?</a></li>
+      </ul>
+    </nav>
+
+    <article class="legal-doc">
+      <header class="legal-head">
+        <h1>RaptorDash kurulum ve kullanım</h1>
+        <p class="legal-meta">İlk kurulumdan kendi pad&#39;ine ve göstergene kadar</p>
+        <p class="legal-lead">RaptorDash, telefonunu ya da tabletini bilgisayarındaki simülasyonun canlı göstergesine, buton kutusuna ve direksiyonuna çevirir. Yalnızca ihtiyacın olanı kullan: yalnızca gösterge, yalnızca buton kutusu, yalnızca direksiyon ya da hepsi birden.</p>
+        <div class="legal-short">
+          <h2>Ne gerekiyor</h2>
+          <ul>
+            <li>Oyununun kurulu olduğu bir Windows bilgisayar.</li>
+            <li>Bir Android telefon ya da tablet.</li>
+            <li>İkisinin aynı Wi-Fi ağında olması ya da bir USB kablosu.</li>
+            <li>İki program: bilgisayarda RaptorDash Bridge (köprü), telefonda RaptorDash uygulaması. İkisi de birkaç dakikada kurulur.</li>
+          </ul>
+        </div>
+      </header>
+
+      <section class="legal-part guide-part" id="install" aria-labelledby="install-h">
+        <h2 id="install-h"><span class="guide-no">1</span>Köprüyü bilgisayara kur</h2>
+        <ol class="guide-steps">
+          <li>
+            <p>Oyun oynadığın bilgisayarda <a href="/pc/">icszstudios.com/pc</a> adresini aç. İndirme kendiliğinden başlar.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/02-download.jpg" width="1280" height="720" alt="Köprünün indirme sayfası" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p>İnen dosyayı çalıştır. Kurulum dosyası henüz imzalı olmadığı için Windows uyarır. Yayımcı doğrulanamadı derse <b>Çalıştır</b>'a bas. Bilgisayarını koruduğunu söylerse <b>Ek bilgi</b>'ye, sonra <b>Yine de çalıştır</b>'a bas.</p>
+          </li>
+          <li>
+            <p>Dilini seç ve kurulumu tamamla. Köprü yalnızca kendi hesabına kurulur ve yönetici izni istemez.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/02-setup.jpg" width="598" height="464" alt="Köprünün kurulum sihirbazı" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p>Köprü açılır. İlk açılışta Windows Güvenlik Duvarı, bağlantı kabul edip edemeyeceğini sorar: <b>Erişime izin ver</b>'e bas.</p>
+          </li>
+          <li>
+            <p>Köprü bu küçük pencereden ibaret. Bu bilgisayarın adresini, açık olan oyunu, bağlı cihazları ve güvenlik duvarı satırını gösterir; o satırda artık <b>Allowed by Windows</b> yazmalı.</p>
+            <p>Pencereyi kapatabilirsin: köprü saatin yanında, tepside çalışmaya devam eder. <b>Start with Windows</b> işaretliyse her oynadığında hazır olur.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/02-bridge.jpg" width="486" height="622" alt="İlk açılıştan sonra köprü penceresi" loading="lazy" decoding="async"></figure>
+          </li>
+        </ol>
+      </section>
+      <section class="legal-part guide-part" id="games" aria-labelledby="games-h">
+        <h2 id="games-h"><span class="guide-no">2</span>Köprü oyunlarını kendisi ayarlar</h2>
+        <ol class="guide-steps">
+          <li>
+            <p>Yeşil satıra bak. Köprü bu bilgisayardaki oyunları bulmuş ve telemetrilerini açmıştır. Bir dosya düzenlemen ya da bir düğmeye basman gerekmedi.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/03-setupforyou.jpg" width="486" height="250" alt="Köprü penceresi: Set up for you ve oyunların adları" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p><b>Games</b> düğmesi, bulduğu desteklenen bütün oyunları listeler ve her biri için göstergenin ve buton kutusunun hazır olup olmadığını söyler.</p>
+            <p>Bir not: köprü ayarı yaparken oyun açıktıysa oyunu kapatıp yeniden başlat.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/03-games.jpg" width="606" height="752" alt="Köprünün Games penceresi" loading="lazy" decoding="async"></figure>
+          </li>
+        </ol>
+      </section>
+      <section class="legal-part guide-part" id="app" aria-labelledby="app-h">
+        <h2 id="app-h"><span class="guide-no">3</span>Uygulamayı aç</h2>
+        <ol class="guide-steps">
+          <li>
+            <p>RaptorDash'i Google Play'den kur ve aç. İlk yedi gün bütün oyunlar ve bütün özellikler açıktır. Kart da hesap da istenmez.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/04-trial.jpg" width="1280" height="762" alt="Uygulamanın ilk kartı: 7 gün boyunca her şey açık" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p>Uygulama iki şey sorar.</p>
+            <p><b>Bu cihaz ne olacak:</b> gösterge mi, buton kutusu mu, ikisi de mi? İhtiyacın olanı seç. Seçmediğin şey açılmaz, köprü de onun için hiçbir ayara dokunmaz. İki cihazın varsa her biri kendi cevabını verir: tablet gösterge olurken telefon direksiyon olabilir.</p>
+            <p><b>Kendi direksiyonun, oyun kolun, pedalın ya da HOTAS'ın var mı?</b> Evet dersen köprü sürüşü senin donanımına bırakır; gösterge ve buton kutusu sende kalır. Hayır dersen telefon direksiyonun ve pedalların da olur.</p>
+            <p>İki cevabı da sonradan Settings içinde, How you use it altından değiştirebilirsin.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/04-question.jpg" width="1280" height="762" alt="Soru: uygulamayı nasıl kullanacaksın?" loading="lazy" decoding="async"></figure>
+          </li>
+        </ol>
+      </section>
+      <section class="legal-part guide-part" id="connect" aria-labelledby="connect-h">
+        <h2 id="connect-h"><span class="guide-no">4</span>Bağlan</h2>
+        <ol class="guide-steps">
+          <li>
+            <p>Uygulama köprüyü kendisi arar. Bilgisayarın adıyla listede görünür: <b>Connect</b>'e dokun.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/05-connect.jpg" width="1280" height="834" alt="Uygulamanın bağlantı ekranı, listede bilgisayar" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p>Bilgisayar listede çıkmazsa <b>Connect by IP</b>'ye dokun ve köprü penceresindeki adresi yaz.</p>
+          </li>
+          <li>
+            <p>Oynadığın yerde Wi-Fi yok mu? Telefonu bilgisayara kabloyla tak ve telefonun ayarlarından USB internet paylaşımını aç. Bilgisayar listede USB etiketiyle görünür. USB internet paylaşımı her tablette bulunmaz.</p>
+          </li>
+          <li>
+            <p>Bağlandıktan sonra uygulama bir oyunun açılmasını bekler.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/05-waiting.jpg" width="1280" height="834" alt="Bağlı: uygulama oyunun başlamasını bekliyor" loading="lazy" decoding="async"></figure>
+          </li>
+        </ol>
+      </section>
+      <section class="legal-part guide-part" id="start" aria-labelledby="start-h">
+        <h2 id="start-h"><span class="guide-no">5</span>Oyunu başlat</h2>
+        <ol class="guide-steps">
+          <li>
+            <p>Oyununu başlat ve araca bin. Etap ya da seans yüklenirken gösterge kendiliğinden dolar; ayarlanacak bir şey yoktur. Veri sen sürerken gelir: oyunun menülerinde gösterge bekler.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/06-dirt.jpg" width="1280" height="834" alt="Etap yüklenirken tablette DiRT Rally 2.0" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p>İki tür oyun senden tek bir şey ister.</p>
+            <p>Euro Truck Simulator 2 ve American Truck Simulator her açılışta SDK özellikleriyle ilgili bir onay penceresi gösterir. O, köprünün eklentisidir: <b>OK</b>'e bas.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/06-sdk.jpg" width="960" height="540" alt="Tır oyununun SDK özellikleri onay penceresi" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p>F1 oyunları ve Forza telemetri ayarını oyunun içinde tutar; uygulamanın bekleme ekranı ayarın yerini söyler. F1 25'te: Settings, Telemetry Settings, <b>UDP Telemetry: On</b>. Gösterge hemen dolar; yeniden başlatmak gerekmez.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/06-hint.jpg" width="1280" height="834" alt="Uygulamanın bekleme ekranı oyundaki ayarı söylüyor" loading="lazy" decoding="async"></figure>
+            <figure class="guide-fig"><img src="/assets/img/guide/06-f1udp.jpg" width="1160" height="652" alt="F1 25&#39;in telemetri ayarları, UDP Telemetry açık" loading="lazy" decoding="async"></figure>
+          </li>
+        </ol>
+      </section>
+      <section class="legal-part guide-part" id="dashboard" aria-labelledby="dashboard-h">
+        <h2 id="dashboard-h"><span class="guide-no">6</span>Gösterge</h2>
+        <ol class="guide-steps">
+          <li>
+            <p>Gösterge, sürdüğün aracın biçimini alır. Ralli arabası etabı gösterir; Formula arabası tur zamanını, farkı, lastikleri ve enerjiyi; tır ise işi, rotayı ve yükü.</p>
+            <figure class="guide-fig"><img src="/assets/clips/dr2-dash.jpg" width="1536" height="1000" alt="Ralli göstergesi" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p>Sağ üstteki menü düzeni değiştirir: Everything, Speed only, Timing, Car condition ya da Custom.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/07-menu.jpg" width="1280" height="834" alt="Düzen menüsü, açık" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p>Custom senindir. Oyun açıkken <b>Edit the custom layout</b>'a gir: panelleri aç ya da kapat, oklarla sırala ve üst blokta ne kalacağını seç. Ekrandaki oyunun düzenini değiştirir; sonucu hemen görürsün.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/07-editor.jpg" width="1280" height="834" alt="Özel düzen editörü: paneller açılmış ve sıralanmış" loading="lazy" decoding="async"></figure>
+            <figure class="guide-fig"><img src="/assets/img/guide/07-result.jpg" width="1280" height="834" alt="Hemen ardından gösterge: üstte hız ve vites, altında seçilen paneller" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p>Menünün yanındaki düğme kokpitin görünümünü değiştirir. Automatic'te bırakırsan oyuna göre kendisi seçer.</p>
+          </li>
+        </ol>
+      </section>
+      <section class="legal-part guide-part" id="box" aria-labelledby="box-h">
+        <h2 id="box-h"><span class="guide-no">7</span>Buton kutusu</h2>
+        <ol class="guide-steps">
+          <li>
+            <p><b>Controls</b>'a dokun. Her oyunun sekmelere ayrılmış kendi buton kutusu vardır. Tırda: farlar, silecekler, hız sabitleyici, motor freni, akslar ve daha fazlası. Tuşlar tırın gerçek durumuna göre yanar; klavyeden bastıktan sonra bile doğru gösterir.</p>
+            <figure class="guide-fig"><img src="/assets/clips/ets2-tabs.jpg" width="1536" height="1000" alt="Tırın kabin tuşları, oyundaki duruma göre yanıyor" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p>Formula arabasında döner düğmeler fren dengesinin, diferansiyelin, yakıt karışımının ve enerji modunun gerçek kademesini gösterir.</p>
+            <figure class="guide-fig"><img src="/assets/clips/f1-knobs.jpg" width="1536" height="1000" alt="Formula arabasının döner düğmeleri" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p><b>Custom</b> sekmesi senin kendi sayfandır. Yalnızca kullandığın tuşları ve düğmeleri seç, istediğin gibi diz ya da bir şablondan başla.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/08-custom.jpg" width="1280" height="834" alt="Custom sekmesi: kendi sayfanı yap ya da şablondan başla" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p>Çoğu oyunda hiçbir tuş atamazsın: köprü oyunun kendi tuş ayarlarını okur ve yalnızca eksik olanı ekler. Birkaç oyunda uygulama tuşları bir kez atamanda sana yol gösterir.</p>
+          </li>
+        </ol>
+      </section>
+      <section class="legal-part guide-part" id="wheel" aria-labelledby="wheel-h">
+        <h2 id="wheel-h"><span class="guide-no">8</span>Direksiyonun yok mu? Telefonla sür</h2>
+        <ol class="guide-steps">
+          <li>
+            <p>Kendi direksiyonun ya da oyun kolun olmadığını söylediysen telefon senin direksiyonundur. Tır oyunlarında hemen çalışır.</p>
+          </li>
+          <li>
+            <p>Diğer oyunlarda bilgisayara küçük bir sürücü gerekir; böylece telefon bir oyun kolu gibi görünür. Köprü penceresi bunu söyler: <b>Phone wheel</b>, sürücü eksik. <b>Install</b>'a bas ve Windows'un sorusuna Evet de. Sürücünün kendi kurulumu açılır: lisansını kabul et ve ilerlet. Bilgisayarı yeniden başlatmayı önerirse gerek yok.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/09-driver.jpg" width="486" height="290" alt="Köprü penceresi: sanal kolun sürücüsü eksik ve Install düğmesi" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p>Şimdi Controls'u, sonra <b>Pad</b>'i aç. Telefonu eğerek direksiyon çevir. Pedallar başparmaklarının altında, vites tuşları üstte. Oyun hangi kontrolcüyü kullanacağını sorarsa Xbox kontrolcüsünü seç.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/09-pad.jpg" width="1280" height="576" alt="Telefonda pad: direksiyon, pedallar ve vites tuşları" loading="lazy" decoding="async"></figure>
+          </li>
+        </ol>
+      </section>
+      <section class="legal-part guide-part" id="pad" aria-labelledby="pad-h">
+        <h2 id="pad-h"><span class="guide-no">9</span>Pad&#39;i kendine göre kur</h2>
+        <ol class="guide-steps">
+          <li>
+            <p>Pad sayfasında <b>PAD</b>'e dokun. Pad ile ilgili her şey bu tek menüdedir.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/10-menu.jpg" width="1280" height="576" alt="Pad menüsü: yerleşim, direksiyon, pedallar, hold pedals, edit keys" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p><b>Layout (yerleşim).</b> Wheel and pedals sürüş içindir. Gamepad ise bir çubuk, dört düğme ve omuz tuşları verir; kontrolcü isteyen oyunlar ve menüler için.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/10-gamepad.jpg" width="1280" height="576" alt="Gamepad yerleşimi" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p><b>Steering (direksiyon).</b> Tilt to steer'da telefonun kendisi direksiyondur. Wheel on the screen'de direksiyonu başparmağınla çevirirsin; telefon masada durabilir.</p>
+            <p>Steering range, tam kilit için ne kadar çevireceğini belirler: küçük açı hızlı eller için, büyük açı hassas sürüş için. <b>Centre</b>, telefonu şu an tuttuğun konumu düz kabul eder.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/10-touch.jpg" width="1280" height="576" alt="Ekrandaki direksiyon, başparmakla çevriliyor" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p><b>Pedals (pedallar).</b> Drawn on the pad, her başparmağının altına bir pedal koyar. <b>Whole side</b>'da aranacak bir şey yoktur: ekranın solunun tamamı fren, sağının tamamı gazdır. Parmağını nereye koyarsan koy, yukarı kaydır. Pedal ısırınca telefon titrer, tam basınca bir kez daha.</p>
+            <p>Hold pedals, pedalı bıraktığın yerde tutar; el gazı gibi.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/10-wholeside.jpg" width="1280" height="576" alt="Whole side: gaza basıldıkça ekranın sağı doluyor" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p><b>Edit keys</b> pad'i karelere böler. Bir kareye dokun ve oraya ne geleceğini seç: vites, el freni ya da oyunun herhangi bir tuşu. <b>Done</b>'a bas; pad artık senin.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/10-edit.jpg" width="1280" height="576" alt="Edit keys: karelere bölünmüş pad" loading="lazy" decoding="async"></figure>
+            <figure class="guide-fig"><img src="/assets/img/guide/10-pick.jpg" width="1280" height="576" alt="Bir kareye ne geleceğini seçmek" loading="lazy" decoding="async"></figure>
+            <figure class="guide-fig"><img src="/assets/img/guide/10-done.jpg" width="1280" height="576" alt="Bitmiş pad" loading="lazy" decoding="async"></figure>
+          </li>
+        </ol>
+      </section>
+      <section class="legal-part guide-part" id="head" aria-labelledby="head-h">
+        <h2 id="head-h"><span class="guide-no">10</span>Tır oyunlarında kafa takibi</h2>
+        <ol class="guide-steps">
+          <li>
+            <p>Euro Truck Simulator 2 ve American Truck Simulator'da tabletin ön kamerası, kabin görüşünü başınla birlikte çevirebilir.</p>
+            <p>Bağlantı ekranında <b>Head Tracking</b>'i aç. Tableti monitörünün altına, kamerası sana bakacak şekilde yerleştir.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/11-switch.jpg" width="1280" height="834" alt="Bağlantı ekranında kafa takibi açık" loading="lazy" decoding="async"></figure>
+            <figure class="guide-fig"><img src="/assets/clips/ets2-head.jpg" width="1280" height="720" alt="Monitörün altındaki tablet; kabin görüşü başı izliyor" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p>Oyunu başlat. Tablet kamerayı kullanmak için izin ister: izin ver. Görüntü cihazdan hiç çıkmaz; bilgisayara yalnızca başının açısı gider.</p>
+          </li>
+          <li>
+            <p>İlk seferde köprü penceresi opentrack'in kurulu olmadığını söyler. <b>Install</b>'a bas. Köprü opentrack'i resmi sayfasından indirir, kurar ve senin yerine ayarlar. Dosya büyüktür, birkaç dakika sürebilir. Ardından oyunu kapatıp bir kez yeniden başlat.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/11-opentrack.jpg" width="486" height="300" alt="Köprü penceresi: opentrack kurulu değil ve Install düğmesi" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p>Monitöre bak ve <b>Centre</b>'a dokun. Üçten geriye sayar. Şimdi başını çevir; görüş seni izler.</p>
+          </li>
+          <li>
+            <p>Baş, görüşü sağa ve sola çevirir. Yukarı aşağı da bakmak istersen Settings'te, Head Tracking altında <b>Left-right and up-down</b>'u seç.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/11-settings.jpg" width="1280" height="834" alt="Settings, Head Tracking: baş görüşü hangi yöne çevirsin" loading="lazy" decoding="async"></figure>
+          </li>
+        </ol>
+      </section>
+      <section class="legal-part guide-part" id="price" aria-labelledby="price-h">
+        <h2 id="price-h"><span class="guide-no">11</span>Ücretsiz, oyun paketi ya da Pro</h2>
+        <ol class="guide-steps">
+          <li>
+            <p>Yedi gün bittikten sonra DiRT Rally 2.0, DiRT Rally ve DiRT 4 süresiz ücretsiz kalır: gösterge, direksiyon ve buton kutusuyla.</p>
+            <p>Başka bir oyun için yalnızca onun paketini al. Ya da sonradan eklenecekler dahil bütün oyunlar için Pro'yu al.</p>
+            <p>Her biri Google Play üzerinden tek seferlik ödemedir. Abonelik yoktur; paketlere ödediğin tutar Pro'nun fiyatından düşülür.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/12-packs.jpg" width="1280" height="834" alt="Uygulamadaki oyun paketleri" loading="lazy" decoding="async"></figure>
+          </li>
+        </ol>
+      </section>
+      <section class="legal-part guide-part" id="help" aria-labelledby="help-h">
+        <h2 id="help-h"><span class="guide-no">12</span>Bir şey çalışmazsa</h2>
+        <ol class="guide-steps">
+          <li>
+            <p>Önce köprü penceresine bak. Neyin eksik olduğunu söyler ve düzeltmek için düğmeyi sunar. <b>Diagnostics</b> düğmesi, bağlantıyı neyin engellediğini listeler.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="legal-part" id="contact" aria-labelledby="contact-h">
+        <h2 id="contact-h">Hâlâ çözemedin mi?</h2>
+        <p>Bize yaz; hangi oyun ve hangi telefon olduğunu da söyle.</p>
+        <p class="legal-mail"><a href="mailto:support@icszstudios.com">support@icszstudios.com</a></p>
+      </section>
+    </article>
+
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>ICSZ Studios</p>
+    <p class="foot-links">
+      <a href="/tr/privacy/">Gizlilik</a>
+      <a href="mailto:support@icszstudios.com">İletişim</a>
+      <a href="https://www.youtube.com/@ICSZStudios" rel="noopener">YouTube</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>
