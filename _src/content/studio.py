@@ -53,7 +53,7 @@ STUDIO = {
         "contact": "Contact",
         "contact_say": "For work together, press and support, write to the studio. Videos of the work are on its YouTube channel.",
         "youtube": "ICSZ Studios on YouTube",
-        "footer": {"privacy": "Privacy", "contact": "Contact", "youtube": "YouTube"},
+        "footer": {"privacy": "Privacy", "terms": "Terms", "contact": "Contact", "youtube": "YouTube"},
     },
     "tr": {
         "lang_name": "Türkçe",
@@ -80,7 +80,7 @@ STUDIO = {
         "contact": "İletişim",
         "contact_say": "İş birliği, basın ve destek için stüdyoya yaz. Çalışmalardan videolar YouTube kanalında.",
         "youtube": "YouTube'da ICSZ Studios",
-        "footer": {"privacy": "Gizlilik", "contact": "İletişim", "youtube": "YouTube"},
+        "footer": {"privacy": "Gizlilik", "terms": "Koşullar", "contact": "İletişim", "youtube": "YouTube"},
     },
 }
 

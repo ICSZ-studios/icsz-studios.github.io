@@ -137,7 +137,7 @@ PRIVACY = {
         ],
         "contact": "Contact",
         "contact_say": "Questions about any of this:",
-        "footer": {"privacy": "Privacy", "contact": "Contact", "youtube": "YouTube"},
+        "footer": {"privacy": "Privacy", "terms": "Terms", "contact": "Contact", "youtube": "YouTube"},
     },
     "tr": {
         "lang_name": "Türkçe",
@@ -245,6 +245,6 @@ PRIVACY = {
         ],
         "contact": "İletişim",
         "contact_say": "Bunlarla ilgili soruların için:",
-        "footer": {"privacy": "Gizlilik", "contact": "İletişim", "youtube": "YouTube"},
+        "footer": {"privacy": "Gizlilik", "terms": "Koşullar", "contact": "İletişim", "youtube": "YouTube"},
     },
 }

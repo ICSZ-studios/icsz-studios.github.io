@@ -12,6 +12,8 @@ writes plain HTML next to the hand-kept page (/pc/):
     /tr/raptordash/index.html     Turkish
     /privacy/index.html           English (the address the Play listing points at)
     /tr/privacy/index.html        Turkish
+    /terms/index.html             the terms of use, English (goes into Play's trader declaration)
+    /tr/terms/index.html          Turkish
     /raptordash/guide/index.html      the written guide, English
     /tr/raptordash/guide/index.html   Turkish
 
@@ -36,6 +38,7 @@ sys.path.insert(0, str(SRC))
 
 from content.raptordash import PACK_BIG, PACK_SMALL, PACKS, PAGE, PRO_PRICE, REEL_GAMES  # noqa: E402
 from content.privacy import PRIVACY, UPDATED  # noqa: E402
+from content.terms import TERMS, UPDATED as TERMS_UPDATED  # noqa: E402
 from content.guide import GUIDE  # noqa: E402
 from content.studio import MAIL, REEL, STUDIO, WORKS, YOUTUBE  # noqa: E402
 
@@ -144,7 +147,8 @@ def main():
     v = stamp("site.css", "site.js", "studio.js")
     cv = clips_stamp()
     studio(env, v, cv, len(games))
-    privacy(env, v)
+    legal(env, v, "privacy", PRIVACY, UPDATED)
+    legal(env, v, "terms", TERMS, TERMS_UPDATED)
     guide(env, v)
     for lang in LANGS:
         packs_sum = sum(price for price, _ in PACKS.values())
@@ -182,14 +186,24 @@ def studio(env, v, cv, n_games):
         print(f"{out.relative_to(ROOT)}  {len(html) // 1024} KB")
 
 
-def privacy(env, v):
-    """The privacy page: the words in content/privacy.py, one part after another."""
+def legal(env, v, page, words, updated):
+    """A legal page (privacy, terms): the words of its content file, one part after another."""
     tpl = env.get_template("privacy.html")
     for lang in LANGS:
-        t = {**PRIVACY[lang], "updated": PRIVACY[lang]["updated"].format(date=UPDATED[lang])}
-        html = tpl.render(t=t, lang=lang, langs=LANGS, names={l: PRIVACY[l]["lang_name"] for l in LANGS},
-                          prefix=prefix, youtube=YOUTUBE, mail=MAIL, v=v)
-        out = ROOT / prefix(lang).lstrip("/") / "privacy" / "index.html"
+        here = {"{privacy}": f"{prefix(lang)}/privacy/"}
+
+        def put(p):
+            if isinstance(p, list):
+                return [put(x) for x in p]
+            for k, to in here.items():
+                p = p.replace(k, to)
+            return p
+
+        t = {**words[lang], "updated": words[lang]["updated"].format(date=updated[lang])}
+        t["parts"] = [(i, h, [(q, [put(p) for p in ps]) for q, ps in qs]) for i, h, qs in t["parts"]]
+        html = tpl.render(t=t, lang=lang, langs=LANGS, names={l: words[l]["lang_name"] for l in LANGS},
+                          prefix=prefix, youtube=YOUTUBE, mail=MAIL, v=v, page=page)
+        out = ROOT / prefix(lang).lstrip("/") / page / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(html, encoding="utf-8", newline="\n")
         print(f"{out.relative_to(ROOT)}  {len(html) // 1024} KB")

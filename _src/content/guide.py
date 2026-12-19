@@ -143,7 +143,7 @@ GUIDE = {
         ],
         "contact": "Still stuck?",
         "contact_say": "Write to us, and say which game and which phone.",
-        "footer": {"privacy": "Privacy", "contact": "Contact", "youtube": "YouTube"},
+        "footer": {"privacy": "Privacy", "terms": "Terms", "contact": "Contact", "youtube": "YouTube"},
     },
     "tr": {
         "lang_name": "Türkçe",
@@ -274,6 +274,6 @@ GUIDE = {
         ],
         "contact": "Hâlâ çözemedin mi?",
         "contact_say": "Bize yaz; hangi oyun ve hangi telefon olduğunu da söyle.",
-        "footer": {"privacy": "Gizlilik", "contact": "İletişim", "youtube": "YouTube"},
+        "footer": {"privacy": "Gizlilik", "terms": "Koşullar", "contact": "İletişim", "youtube": "YouTube"},
     },
 }

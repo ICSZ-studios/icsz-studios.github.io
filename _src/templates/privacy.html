@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ t.title }}</title>
 <meta name="description" content="{{ t.description }}">
-<link rel="canonical" href="https://icszstudios.com{{ prefix(lang) }}/privacy/">
+<link rel="canonical" href="https://icszstudios.com{{ prefix(lang) }}/{{ page }}/">
 {% for l in langs %}
-<link rel="alternate" hreflang="{{ l }}" href="https://icszstudios.com{{ prefix(l) }}/privacy/">
+<link rel="alternate" hreflang="{{ l }}" href="https://icszstudios.com{{ prefix(l) }}/{{ page }}/">
 {% endfor %}
-<link rel="alternate" hreflang="x-default" href="https://icszstudios.com/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://icszstudios.com/{{ page }}/">
 <meta property="og:title" content="{{ t.title }}">
 <meta property="og:description" content="{{ t.description }}">
 <meta property="og:type" content="website">
@@ -36,7 +36,7 @@
     <div class="top-end">
       <div class="langs" role="group" aria-label="Language">
         {% for l in langs %}
-        <a href="{{ prefix(l) }}/privacy/" lang="{{ l }}" hreflang="{{ l }}"{% if l == lang %} aria-current="true"{% endif %} title="{{ names[l] }}">{{ l|upper }}</a>
+        <a href="{{ prefix(l) }}/{{ page }}/" lang="{{ l }}" hreflang="{{ l }}"{% if l == lang %} aria-current="true"{% endif %} title="{{ names[l] }}">{{ l|upper }}</a>
         {% endfor %}
       </div>
     </div>
@@ -107,7 +107,8 @@
   <div class="wrap">
     <p>ICSZ Studios</p>
     <p class="foot-links">
-      <a href="{{ prefix(lang) }}/privacy/" aria-current="page">{{ t.footer.privacy }}</a>
+      <a href="{{ prefix(lang) }}/privacy/"{% if page == 'privacy' %} aria-current="page"{% endif %}>{{ t.footer.privacy }}</a>
+      <a href="{{ prefix(lang) }}/terms/"{% if page == 'terms' %} aria-current="page"{% endif %}>{{ t.footer.terms }}</a>
       <a href="mailto:{{ mail }}">{{ t.footer.contact }}</a>
       <a href="{{ youtube }}" rel="noopener">{{ t.footer.youtube }}</a>
     </p>
