@@ -86,7 +86,7 @@ STUDIO = {
 
 WORKS = [
     {
-        "id": "raptordash", "name": "RaptorDash", "accent": "#FF9A1F", "status": "soon", "show": "product",
+        "id": "raptordash", "name": "RaptorDash", "accent": "#FF9A1F", "status": "out", "show": "product",
         "say": {"en": "Reads live telemetry from racing, truck, farming and flight sims on your PC and shows it on the phone or tablet you already own. The same screen is a button box and a wheel with pedals.",
                 "tr": "Bilgisayarındaki yarış, tır, çiftlik ve uçuş simülasyonlarının canlı verisini okur, zaten elinde olan telefonda ya da tablette gösterir. Aynı ekran buton kutusu ve pedallı direksiyon olur."},
         "facts": {"en": [("Kind", "Companion app for PC sims"), ("Runs on", "Android, with a free bridge for Windows"), ("Works with", "{n_games} simulators")],

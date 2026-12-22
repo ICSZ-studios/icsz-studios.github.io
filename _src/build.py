@@ -39,7 +39,10 @@ sys.path.insert(0, str(SRC))
 from content.raptordash import PACK_BIG, PACK_SMALL, PACKS, PAGE, PRO_PRICE, REEL_GAMES  # noqa: E402
 from content.privacy import PRIVACY, UPDATED  # noqa: E402
 from content.terms import TERMS, UPDATED as TERMS_UPDATED  # noqa: E402
-from content.guide import GUIDE  # noqa: E402
+from content.guide import GUIDE, VIDEO  # noqa: E402
+
+# The app's page on Google Play (live since 21 December 2026).
+PLAY = "https://play.google.com/store/apps/details?id=com.icszstudios.raptordash"
 from content.studio import MAIL, REEL, STUDIO, WORKS, YOUTUBE  # noqa: E402
 
 LANGS = ["en", "tr"]
@@ -155,7 +158,7 @@ def main():
         t = fill(PAGE[lang], n_games=len(games), shown="{shown}", total="{total}", price="{price}",
                  free=money(0, lang), small=money(PACK_SMALL, lang), big=money(PACK_BIG, lang),
                  pro=money(PRO_PRICE, lang), packs_sum=money(packs_sum, lang))
-        html = tpl.render(t=t, lang=lang, langs=LANGS, names={l: PAGE[l]["lang_name"] for l in LANGS},
+        html = tpl.render(t=t, video=VIDEO, play=PLAY, lang=lang, langs=LANGS, names={l: PAGE[l]["lang_name"] for l in LANGS},
                           prefix=prefix, path="/raptordash/", games=games, reel=reel, v=v, cv=cv, packs=packs_of(games, lang),
                           n_games=len(games))
         out = ROOT / prefix(lang).lstrip("/") / "raptordash" / "index.html"
@@ -238,7 +241,7 @@ def guide(env, v):
                     pictures[src] = {"url": url, "w": w, "h": h}
     for lang in LANGS:
         html = tpl.render(t=GUIDE[lang], lang=lang, langs=LANGS, names={l: GUIDE[l]["lang_name"] for l in LANGS},
-                          prefix=prefix, youtube=YOUTUBE, mail=MAIL, v=v, pictures=pictures)
+                          prefix=prefix, youtube=YOUTUBE, mail=MAIL, v=v, pictures=pictures, video=VIDEO)
         out = ROOT / prefix(lang).lstrip("/") / "raptordash" / "guide" / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(html, encoding="utf-8", newline="\n")

@@ -96,7 +96,7 @@
     <p class="lede" data-say="lede" data-car="{{ t.hero.lede }}" data-flight="{{ t.hero.lede_flight }}">{{ t.hero.lede_flight if flying else t.hero.lede }}</p>
     <div class="cta">
       <a class="btn" href="/pc/">{{ t.hero.cta_bridge }}</a>
-      <span class="btn btn-soon" aria-disabled="true">{{ t.hero.cta_play }}</span>
+      <a class="btn" href="{{ play }}" rel="noopener">{{ t.hero.cta_play }}</a>
     </div>
     <p class="fine">{{ t.hero.cta_play_note }} {{ t.hero.fine }}</p>
   </div>
@@ -229,7 +229,7 @@
       <li><h3>{{ h }}</h3><p>{{ p }}</p></li>
       {% endfor %}
     </ol>
-    <p class="start-more"><a class="btn" href="{{ prefix(lang) }}/raptordash/guide/">{{ t.start.guide }}</a></p>
+    <p class="start-more"><a class="btn" href="{{ prefix(lang) }}/raptordash/guide/">{{ t.start.guide }}</a> <a class="start-video" href="{{ video }}" rel="noopener">{{ t.start.video }}</a></p>
   </div>
 </section>
 
@@ -304,7 +304,7 @@
       <div>
         <h3>{{ t.download.app_h }}</h3>
         <p>{{ t.download.app_p }}</p>
-        <span class="btn btn-soon" aria-disabled="true">{{ t.hero.cta_play }}</span>
+        <a class="btn" href="{{ play }}" rel="noopener">{{ t.hero.cta_play }}</a>
       </div>
     </div>
   </div>

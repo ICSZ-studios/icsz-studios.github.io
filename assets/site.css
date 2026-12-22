@@ -433,3 +433,8 @@ tr[hidden] { display: none; }
 
 /* under the three steps: the way to the whole guide */
 .start-more { margin-top: 26px; }
+
+/* the film of the guide: a link out, never an embedded player (the privacy page says nothing loads from elsewhere) */
+.guide-video { margin-top: 18px; }
+.start-video { margin-left: 18px; white-space: nowrap; }
+@media (max-width: 720px) { .start-video { display: block; margin: 14px 0 0; } }

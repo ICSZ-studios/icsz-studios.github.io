@@ -13,6 +13,9 @@ a still in assets/img/guide, a path a picture elsewhere on the site.
 
 CLIP = "/assets/clips/"
 
+# The same steps as a film (unlisted until the app is on Google Play).
+VIDEO = "https://youtu.be/iO32q4O7YD8"
+
 GUIDE = {
     "en": {
         "lang_name": "English",
@@ -24,6 +27,7 @@ GUIDE = {
         "h1": "Setting up and using RaptorDash",
         "covers": "From the first install to your own pad and dashboard",
         "lead": "RaptorDash turns your phone or tablet into a live dashboard, a button box and a wheel for the simulator on your PC. Use only what you need: just the dashboard, just the button box, just the wheel, or all of them together.",
+        "video": "Rather watch? The same steps as a 7-minute video",
         "short": "What you need",
         "short_items": [
             "A Windows PC with your game.",
@@ -155,6 +159,7 @@ GUIDE = {
         "h1": "RaptorDash kurulum ve kullanım",
         "covers": "İlk kurulumdan kendi pad'ine ve göstergene kadar",
         "lead": "RaptorDash, telefonunu ya da tabletini bilgisayarındaki simülasyonun canlı göstergesine, buton kutusuna ve direksiyonuna çevirir. Yalnızca ihtiyacın olanı kullan: yalnızca gösterge, yalnızca buton kutusu, yalnızca direksiyon ya da hepsi birden.",
+        "video": "İzlemeyi mi tercih edersin? Aynı adımlar 7 dakikalık videoda (İngilizce, Türkçe altyazılı)",
         "short": "Ne gerekiyor",
         "short_items": [
             "Oyununun kurulu olduğu bir Windows bilgisayar.",
