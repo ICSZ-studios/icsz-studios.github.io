@@ -2,9 +2,20 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Downloading RaptorDash Bridge</title>
-<meta http-equiv="refresh"
-      content="0; url=https://github.com/ICSZ-studios/RaptorDashBridge/releases/latest/download/RaptorDashBridge-Setup.exe">
+<title>RaptorDash Bridge for Windows</title>
+<!-- The file is a Windows program, so only Windows gets it by itself. The link
+     is in video descriptions and on Google Play, where most taps come from a
+     phone: there the page says where to open it instead of handing the phone a
+     55 MB .exe. Without JavaScript it downloads as before. -->
+<script>
+  var onWindows = /Windows NT/.test(navigator.userAgent);
+  document.documentElement.className = onWindows ? 'win' : 'other';
+  if (onWindows) addEventListener('load', function () {
+    location.href = document.getElementById('get').href;
+  });
+</script>
+<noscript><meta http-equiv="refresh"
+      content="0; url=https://github.com/ICSZ-studios/RaptorDashBridge/releases/latest/download/RaptorDashBridge-Setup.exe"></noscript>
 <style>
   :root{--bg:#000;--s1:#0E0E11;--line:#1F1F25;--fg:#F2F2F5;--fg2:#9B9BA6;--fg3:#6A6A75;--hot:#FF7A1A}
   *{box-sizing:border-box}
@@ -17,7 +28,7 @@
         font-size:13px;margin-bottom:28px}
   .bar{width:7px;height:19px;background:var(--hot);border-radius:4px}
   .mark span{color:var(--hot)}
-  h1{font-size:27px;margin:0 0 10px;letter-spacing:-.01em}
+  h1{font-size:27px;line-height:1.25;margin:0 0 10px;letter-spacing:-.01em}
   p{color:var(--fg2);margin:0 0 16px}
   a.btn{display:inline-block;padding:13px 22px;border-radius:9px;text-decoration:none;
         font-weight:600;font-size:15px;background:var(--hot);color:#140800;margin-bottom:22px}
@@ -27,15 +38,37 @@
   .note b{color:var(--fg)}
   .fine{color:var(--fg3);font-size:13px;margin-top:22px}
   a{color:var(--hot)}
+  .phone,.other .pc{display:none}
+  .other .phone{display:block}
+  .addr{font:700 clamp(20px,6.4vw,28px)/1.3 ui-monospace,Consolas,Menlo,monospace;color:var(--hot);
+        background:var(--s1);border:1px solid var(--line);border-radius:10px;
+        padding:16px 18px;margin:0 0 14px;user-select:all;-webkit-user-select:all}
+  .row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+  button{flex:1 1 150px;padding:14px 18px;border-radius:9px;border:1px solid var(--line);
+         background:var(--s1);color:var(--fg);font-weight:600;font-size:15px;font-family:inherit;cursor:pointer}
+  button.main{background:var(--hot);border-color:var(--hot);color:#140800}
 </style>
 
 <div class="card">
   <div class="mark"><i class="bar"></i>ICSZ <span>STUDIOS</span></div>
 
+  <div class="phone">
+    <h1 data-tr="Bu adresi bilgisayarında aç">Open this on your PC</h1>
+    <p data-tr="RaptorDash Bridge, oyun oynadığın Windows bilgisayara kurulan ücretsiz programdır. Telefona ya da tablete kurulmaz.">RaptorDash Bridge is the free program for the Windows PC you play on. It does not run on a phone or tablet.</p>
+    <div class="addr">icszstudios.com/pc</div>
+    <div class="row">
+      <button class="main" id="share" hidden data-tr="Bilgisayarıma gönder">Send it to my PC</button>
+      <button id="copy" data-tr="Adresi kopyala" data-done="Copied" data-done-tr="Kopyalandı">Copy the address</button>
+    </div>
+    <div class="note"><span data-tr="Uygulama telefonunda yok mu?">Don't have the app yet?</span>
+      <a href="https://play.google.com/store/apps/details?id=com.icszstudios.raptordash" data-tr="Google Play'den indir">Get RaptorDash on Google Play</a></div>
+  </div>
+
+  <div class="pc">
   <h1>Downloading RaptorDash Bridge…</h1>
   <p>Your download should start by itself. If nothing happens:</p>
 
-  <a class="btn"
+  <a class="btn" id="get"
      href="https://github.com/ICSZ-studios/RaptorDashBridge/releases/latest/download/RaptorDashBridge-Setup.exe">
     Download for Windows
   </a>
@@ -47,10 +80,30 @@
     <a href="https://github.com/ICSZ-studios/RaptorDashBridge/releases/latest">each release</a>
     first if you prefer.
   </div>
+  </div>
 
   <p class="fine">
-    Windows 10 or later. Installs per-user, no admin rights needed. ·
-    <a href="/">ICSZ Studios</a> · <a href="/privacy/">Privacy</a>
+    <span data-tr="Windows 10 ve üstü. Yönetici izni gerekmez.">Windows 10 or later. Installs per-user, no admin rights needed.</span> ·
+    <a href="/">ICSZ Studios</a> · <a href="/privacy/" data-tr="Gizlilik">Privacy</a>
   </p>
 </div>
+<script>
+  if (!onWindows) {
+    var tr = /^tr/i.test(navigator.language || ''), url = 'https://icszstudios.com/pc';
+    if (tr) {
+      document.documentElement.lang = 'tr';
+      document.querySelectorAll('[data-tr]').forEach(function (e) { e.textContent = e.dataset.tr; });
+    }
+    var share = document.getElementById('share'), copy = document.getElementById('copy');
+    if (navigator.share) {
+      share.hidden = false;
+      share.onclick = function () { navigator.share({ title: 'RaptorDash Bridge', url: url }).catch(function () {}); };
+    } else copy.className = 'main';
+    copy.onclick = function () {
+      navigator.clipboard.writeText(url).then(function () {
+        copy.textContent = tr ? copy.dataset.doneTr : copy.dataset.done;
+      }, function () { getSelection().selectAllChildren(document.querySelector('.addr')); });
+    };
+  }
+</script>
 </html>
