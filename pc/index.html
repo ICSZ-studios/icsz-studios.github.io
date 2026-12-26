@@ -44,6 +44,7 @@
         background:var(--s1);border:1px solid var(--line);border-radius:10px;
         padding:16px 18px;margin:0 0 14px;user-select:all;-webkit-user-select:all}
   .row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+  .hint{font-size:14px;margin:-12px 0 22px}
   button{flex:1 1 150px;padding:14px 18px;border-radius:9px;border:1px solid var(--line);
          background:var(--s1);color:var(--fg);font-weight:600;font-size:15px;font-family:inherit;cursor:pointer}
   button.main{background:var(--hot);border-color:var(--hot);color:#140800}
@@ -57,9 +58,10 @@
     <p data-tr="RaptorDash Bridge, oyun oynadığın Windows bilgisayara kurulan ücretsiz programdır. Telefona ya da tablete kurulmaz.">RaptorDash Bridge is the free program for the Windows PC you play on. It does not run on a phone or tablet.</p>
     <div class="addr">icszstudios.com/pc</div>
     <div class="row">
-      <button class="main" id="share" hidden data-tr="Bilgisayarıma gönder">Send it to my PC</button>
+      <button class="main" id="share" hidden data-tr="Linki paylaş">Share the link</button>
       <button id="copy" data-tr="Adresi kopyala" data-done="Copied" data-done-tr="Kopyalandı">Copy the address</button>
     </div>
+    <p class="hint" id="hint" hidden data-tr="WhatsApp ya da e-posta ile kendine gönder, bilgisayarında aç.">Send it to yourself by WhatsApp or email, then open it on your PC.</p>
     <div class="note"><span data-tr="Uygulama telefonunda yok mu?">Don't have the app yet?</span>
       <a href="https://play.google.com/store/apps/details?id=com.icszstudios.raptordash" data-tr="Google Play'den indir">Get RaptorDash on Google Play</a></div>
   </div>
@@ -96,7 +98,7 @@
     }
     var share = document.getElementById('share'), copy = document.getElementById('copy');
     if (navigator.share) {
-      share.hidden = false;
+      share.hidden = document.getElementById('hint').hidden = false;
       share.onclick = function () { navigator.share({ title: 'RaptorDash Bridge', url: url }).catch(function () {}); };
     } else copy.className = 'main';
     copy.onclick = function () {
