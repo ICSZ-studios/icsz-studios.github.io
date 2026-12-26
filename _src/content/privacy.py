@@ -24,7 +24,7 @@ HTML of ours (links only); a list is a paragraph that is a Python list.
 The page's address stays /privacy/: the Play listing points at it.
 """
 
-UPDATED = {"en": "12 December 2026", "tr": "12 Aralık 2026"}
+UPDATED = {"en": "26 December 2026", "tr": "26 Aralık 2026"}
 
 MLKIT = "https://developers.google.com/ml-kit/android-data-disclosure"
 GOOGLE = "https://policies.google.com/privacy"
@@ -57,6 +57,7 @@ PRIVACY = {
                 ]),
                 ("Keys, wheel, pedals and yoke", [
                     "The keys you touch on the button box, and the phone's steering, pedals and flight yoke, are sent to the bridge over the same network, and the bridge passes them to the game. They go nowhere else. The bridge keeps a short log of key presses on your PC for finding faults; it is described further down.",
+                    "So that a stranger on your network cannot press keys, the bridge asks you before it takes them from a new device. For that the app tells the bridge a random identifier it made for itself and the device's model name. The bridge keeps both on your PC for the devices you allow; they never reach us, and <b>Forget devices</b> in the bridge removes them.",
                 ]),
                 ("Head tracking and the camera", [
                     "Head tracking works in Euro Truck Simulator 2 and American Truck Simulator, and it is off until you switch it on. While it is on and the dashboard is open, the app uses the front camera to find your face. The picture is processed on the device and is never stored or sent anywhere. Only the angles of your head (left and right, up and down, tilt) go to the bridge on your PC.",
@@ -165,6 +166,7 @@ PRIVACY = {
                 ]),
                 ("Tuşlar, direksiyon, pedallar ve uçuş kolu", [
                     "Buton kutusunda dokunduğun tuşlar ile telefonun direksiyonu, pedalları ve uçuş kolu aynı ağ üzerinden köprüye gönderilir, köprü de bunları oyuna iletir. Başka hiçbir yere gitmezler. Köprü, arıza bulmak için tuş basışlarının kısa bir kaydını bilgisayarında tutar; aşağıda anlatılıyor.",
+                    "Ağındaki bir yabancı tuşlara basamasın diye köprü yeni bir cihazdan tuş almadan önce sana sorar. Bunun için uygulama köprüye kendisi için ürettiği rastgele bir kimlik ile cihazın model adını söyler. Köprü izin verdiğin cihazlar için ikisini bilgisayarında tutar; bize ulaşmazlar, köprüdeki <b>Cihazları unut</b> düğmesi onları siler.",
                 ]),
                 ("Kafa takibi ve kamera", [
                     "Kafa takibi Euro Truck Simulator 2 ve American Truck Simulator'da çalışır ve sen açana kadar kapalıdır. Açıkken ve gösterge ekranı açıkken uygulama yüzünü bulmak için ön kamerayı kullanır. Görüntü cihazın içinde işlenir; saklanmaz, hiçbir yere gönderilmez. Bilgisayarındaki köprüye yalnızca başının açıları (sağ-sol, yukarı-aşağı, yana eğim) gider.",

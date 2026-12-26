@@ -16,7 +16,7 @@
 <link rel="icon" href="/assets/img/icsz-mark.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/Archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/IBMPlexSans-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=aa71e586">
+<link rel="stylesheet" href="/assets/site.css?v=9029c6b7">
 </head>
 <body class="studio">
 <a class="skip" href="#main">Skip to content</a>
@@ -58,7 +58,7 @@
     <article class="legal-doc">
       <header class="legal-head">
         <h1>Privacy</h1>
-        <p class="legal-meta">RaptorDash, RaptorDash Bridge and this website<br>Last updated 12 December 2026</p>
+        <p class="legal-meta">RaptorDash, RaptorDash Bridge and this website<br>Last updated 26 December 2026</p>
         <p class="legal-lead">RaptorDash collects no personal data. There is no account, no sign-in, no advertising and no analytics of ours, and we run no server that the app or the bridge talks to.</p>
         <div class="legal-short">
           <h2>In short</h2>
@@ -78,6 +78,7 @@
         <p>With a console there is no bridge: the game on the console sends its data to the phone itself, again over your local network.</p>
 <h3>Keys, wheel, pedals and yoke</h3>
         <p>The keys you touch on the button box, and the phone's steering, pedals and flight yoke, are sent to the bridge over the same network, and the bridge passes them to the game. They go nowhere else. The bridge keeps a short log of key presses on your PC for finding faults; it is described further down.</p>
+        <p>So that a stranger on your network cannot press keys, the bridge asks you before it takes them from a new device. For that the app tells the bridge a random identifier it made for itself and the device's model name. The bridge keeps both on your PC for the devices you allow; they never reach us, and <b>Forget devices</b> in the bridge removes them.</p>
 <h3>Head tracking and the camera</h3>
         <p>Head tracking works in Euro Truck Simulator 2 and American Truck Simulator, and it is off until you switch it on. While it is on and the dashboard is open, the app uses the front camera to find your face. The picture is processed on the device and is never stored or sent anywhere. Only the angles of your head (left and right, up and down, tilt) go to the bridge on your PC.</p>
         <p>The face detection is Google's ML Kit, running on the device. Like other apps that use it, ML Kit sends Google diagnostic information about how the library performs: the device model and Android version, the app's name and version, an identifier for the installation that is not meant to identify you or your device, and performance figures such as processing time and error codes. It does not send the camera picture. Google describes this in its <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noopener">ML Kit data disclosure</a>.</p>
