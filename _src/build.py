@@ -16,6 +16,9 @@ writes plain HTML next to the hand-kept page (/pc/):
     /tr/terms/index.html          Turkish
     /raptordash/guide/index.html      the written guide, English
     /tr/raptordash/guide/index.html   Turkish
+    /raptordash/games/<slug>/index.html      a page a game, English (content/games.py)
+    /tr/raptordash/games/<slug>/index.html   Turkish
+    /sitemap.xml, /robots.txt     every page above, for the search engines
 
 The recordings on the page are assets/clips/<game>-<clip>.mp4 with a poster
 beside each. Every game needs the two in the hero; of the rest a game brings
@@ -40,6 +43,7 @@ from content.raptordash import PACK_BIG, PACK_SMALL, PACKS, PAGE, PRO_PRICE, REE
 from content.privacy import PRIVACY, UPDATED  # noqa: E402
 from content.terms import TERMS, UPDATED as TERMS_UPDATED  # noqa: E402
 from content.guide import GUIDE, VIDEO  # noqa: E402
+from content.games import GAME_PAGES, GAME_WORDS  # noqa: E402
 
 # The app's page on Google Play (live since 21 December 2026).
 PLAY = "https://play.google.com/store/apps/details?id=com.icszstudios.raptordash"
@@ -153,6 +157,9 @@ def main():
     legal(env, v, "privacy", PRIVACY, UPDATED)
     legal(env, v, "terms", TERMS, TERMS_UPDATED)
     guide(env, v)
+    slugs = {i: p["slug"] for p in GAME_PAGES for i in p["ids"]}
+    game_pages(env, v, cv, data)
+    sitemap()
     for lang in LANGS:
         packs_sum = sum(price for price, _ in PACKS.values())
         t = fill(PAGE[lang], n_games=len(games), shown="{shown}", total="{total}", price="{price}",
@@ -160,7 +167,7 @@ def main():
                  pro=money(PRO_PRICE, lang), packs_sum=money(packs_sum, lang))
         html = tpl.render(t=t, video=VIDEO, play=PLAY, lang=lang, langs=LANGS, names={l: PAGE[l]["lang_name"] for l in LANGS},
                           prefix=prefix, path="/raptordash/", games=games, reel=reel, v=v, cv=cv, packs=packs_of(games, lang),
-                          n_games=len(games))
+                          n_games=len(games), slugs=slugs)
         out = ROOT / prefix(lang).lstrip("/") / "raptordash" / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(html, encoding="utf-8", newline="\n")
@@ -246,6 +253,73 @@ def guide(env, v):
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(html, encoding="utf-8", newline="\n")
         print(f"{out.relative_to(ROOT)}  {len(html) // 1024} KB")
+
+
+def game_pages(env, v, cv, data):
+    """A page a game, for whoever looks for their game and not for RaptorDash."""
+    tpl = env.get_template("game.html")
+    games = {g["id"]: g for g in data["games"]}
+    listed = [i for p in GAME_PAGES for i in p["ids"]]
+    problems = [f"{i} has no page" for i in games if i not in listed]
+    problems += [f"{i} is not a game of the app's" for i in listed if i not in games]
+    problems += [f"{i} is on two pages" for i in set(listed) if listed.count(i) > 1]
+    problems += [f"{p['clips']}-dash is missing" for p in GAME_PAGES if p["clips"] and "dash" not in clips_of(p["clips"])]
+    if problems:
+        sys.exit("game pages: " + "; ".join(problems))
+
+    for lang in LANGS:
+        w = GAME_WORDS[lang]
+        t = fill(PAGE[lang], n_games=len(games), shown="{shown}", total="{total}", price="{price}",
+                 free="", small="", big="", pro="", packs_sum="")
+        cards = [{"slug": p["slug"], "name": p.get("name") or games[p["ids"][0]]["name"]} for p in GAME_PAGES]
+        for p, card in zip(GAME_PAGES, cards):
+            gs = [games[i] for i in p["ids"]]
+            flight = "_flight" if gs[0]["flight"] else ""
+            caps = []
+            for k, say in w["caps"].items():
+                has = [g for g in gs if g["caps"].get(k)]
+                if has:
+                    # said of the page's games together only where it is true of them all
+                    caps.append(say if len(has) == len(gs) else
+                                w["only"].format(what=say, games=", ".join(g["name"] for g in has)))
+            boxed = next((g for g in gs if g["box"]), None)
+            tabs = []
+            if boxed:
+                for tab in data["boxes"][boxed["box"]]["tabs"]:
+                    tabs.append({"label": tab["label"][lang], "knobs": [k["label"][lang] for k in tab["knobs"]],
+                                 "groups": [(g["label"][lang], [a["label"][lang] for a in g["actions"]]) for g in tab["groups"]]})
+            pack = PACKS.get(gs[0]["family"])
+            g = {"title": w["title" + flight].format(short=p["short"]), "h1": w["h1" + flight].format(short=p["short"]),
+                 "say": p["say"][lang], "setup": p["setup"][lang], "covers": w["covers"].format(name=card["name"]),
+                 "clips": p["clips"], "accent": gs[0]["accent"], "caps": caps, "box": tabs,
+                 "box_say": p.get("box_say", {}).get(lang),
+                 "box_for": w["box_for"].format(name=boxed["name"]) if boxed and len(gs) > 1 else "",
+                 "price": w["price_free"] if gs[0]["free"] else
+                 w["price_paid"].format(pack=money(pack[0], lang), pro=money(PRO_PRICE, lang)),
+                 "all": w["all"].format(n_games=len(games))}
+            path = f"/raptordash/games/{p['slug']}/"
+            html = tpl.render(t=t, w=w, g=g, lang=lang, langs=LANGS, names={l: GAME_WORDS[l]["lang_name"] for l in LANGS},
+                              prefix=prefix, path=path, play=PLAY, v=v, cv=cv, others=[c for c in cards if c is not card])
+            out = ROOT / (prefix(lang) + path).strip("/") / "index.html"
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(html, encoding="utf-8", newline="\n")
+        print(f"{prefix(lang)}/raptordash/games/  {len(GAME_PAGES)} pages")
+
+
+def sitemap():
+    """Every page in both languages, each naming the other, and where to find the list."""
+    paths = ["/", "/raptordash/", "/raptordash/guide/"] + [f"/raptordash/games/{p['slug']}/" for p in GAME_PAGES]
+    paths += ["/privacy/", "/terms/"]
+    site = "https://icszstudios.com"
+    rows = []
+    for path in paths:
+        alt = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{site}{prefix(l)}{path}"/>' for l in LANGS)
+        rows += [f"<url><loc>{site}{prefix(l)}{path}</loc>{alt}</url>" for l in LANGS]
+    (ROOT / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(rows) + "\n</urlset>\n", encoding="utf-8", newline="\n")
+    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {site}/sitemap.xml\n", encoding="utf-8", newline="\n")
+    print(f"sitemap.xml  {len(rows)} addresses")
 
 
 if __name__ == "__main__":

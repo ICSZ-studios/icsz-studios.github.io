@@ -84,8 +84,6 @@
     root.style.setProperty('--game', b.getAttribute('data-accent'));
     picks.forEach(function (o) { o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
     offer((b.getAttribute('data-clips') || '').split(' '));
-    // what only one game has (the film of a real desk is the truck sim's)
-    document.querySelectorAll('[data-only]').forEach(function (e) { e.hidden = e.getAttribute('data-only') !== id; });
     // an aircraft has no wheel: the headline, its line and the drawing behind them follow the game
     var kind = b.getAttribute('data-kind') || 'car';
     document.querySelectorAll('[data-say]').forEach(function (e) { e.textContent = e.getAttribute('data-' + kind) || e.getAttribute('data-car'); });

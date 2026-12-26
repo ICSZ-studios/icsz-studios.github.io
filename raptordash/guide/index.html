@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RaptorDash: setting it up and using it</title>
-<meta name="description" content="Step by step: install the PC bridge, connect the phone, start a game, then the dashboard, the button box, driving with the phone and head tracking.">
+<meta name="description" content="Step by step: install the PC bridge, connect the phone, start a game, then the dashboard, the button box, driving with the phone, head tracking, flight, consoles, and what to do when something does not work.">
 <link rel="canonical" href="https://icszstudios.com/raptordash/guide/">
 <link rel="alternate" hreflang="en" href="https://icszstudios.com/raptordash/guide/">
 <link rel="alternate" hreflang="tr" href="https://icszstudios.com/tr/raptordash/guide/">
 <link rel="alternate" hreflang="x-default" href="https://icszstudios.com/raptordash/guide/">
 <meta property="og:title" content="RaptorDash: setting it up and using it">
-<meta property="og:description" content="Step by step: install the PC bridge, connect the phone, start a game, then the dashboard, the button box, driving with the phone and head tracking.">
+<meta property="og:description" content="Step by step: install the PC bridge, connect the phone, start a game, then the dashboard, the button box, driving with the phone, head tracking, flight, consoles, and what to do when something does not work.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#03050a">
 <link rel="icon" href="/assets/img/icsz-mark.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/Archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/IBMPlexSans-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=aa71e586">
+<link rel="stylesheet" href="/assets/site.css?v=9029c6b7">
 </head>
 <body class="studio">
 <a class="skip" href="#main">Skip to content</a>
@@ -56,6 +56,8 @@
         <li><a href="#wheel">No wheel? Drive with the phone</a></li>
         <li><a href="#pad">Set the pad up your way</a></li>
         <li><a href="#head">Head tracking in the truck games</a></li>
+        <li><a href="#flight">Flying: Microsoft Flight Simulator 2024 and DCS World</a></li>
+        <li><a href="#console">On a PlayStation or an Xbox</a></li>
         <li><a href="#price">Free, a game pack, or Pro</a></li>
         <li><a href="#help">If something does not work</a></li>
         <li><a href="#contact">Still stuck?</a></li>
@@ -131,13 +133,16 @@
             <p>You can change both answers later in Settings, under How you use it.</p>
             <figure class="guide-fig"><img src="/assets/img/guide/04-question.jpg" width="1280" height="762" alt="The question: how will you use the app?" loading="lazy" decoding="async"></figure>
           </li>
+          <li>
+            <p>Not at the PC yet? Tap <b>Watch a sample drive</b> on the first screen. It plays a real drive that was recorded, so you see what the dashboard looks like in motion. It is not connected to a game: for your own, connect the PC.</p>
+          </li>
         </ol>
       </section>
       <section class="legal-part guide-part" id="connect" aria-labelledby="connect-h">
         <h2 id="connect-h"><span class="guide-no">4</span>Connect</h2>
         <ol class="guide-steps">
           <li>
-            <p>The app looks for the bridge by itself. Your PC appears with its name: tap <b>Connect</b>.</p>
+            <p>The app looks for the bridge by itself. Your PC appears with its name: tap <b>Connect</b>. The next time, the app connects to that PC by itself.</p>
             <figure class="guide-fig"><img src="/assets/img/guide/05-connect.jpg" width="1280" height="834" alt="The app&#39;s connect screen with the PC in the list" loading="lazy" decoding="async"></figure>
           </li>
           <li>
@@ -165,7 +170,7 @@
             <figure class="guide-fig"><img src="/assets/img/guide/06-sdk.jpg" width="960" height="540" alt="The truck game&#39;s confirmation about SDK features" loading="lazy" decoding="async"></figure>
           </li>
           <li>
-            <p>The F1 games and Forza keep their telemetry switch inside the game, and the app's waiting screen tells you where it is. In F1 25: Settings, Telemetry Settings, <b>UDP Telemetry: On</b>. The dashboard fills in at once; no restart.</p>
+            <p>The F1 games, Forza Horizon 5 and Automobilista 2 keep their telemetry switch inside the game, and the app's waiting screen tells you where it is. In F1 25: Settings, Telemetry Settings, <b>UDP Telemetry: On</b>. The dashboard fills in at once; no restart.</p>
             <figure class="guide-fig"><img src="/assets/img/guide/06-hint.jpg" width="1280" height="834" alt="The app&#39;s waiting screen naming the game&#39;s setting" loading="lazy" decoding="async"></figure>
             <figure class="guide-fig"><img src="/assets/img/guide/06-f1udp.jpg" width="1160" height="652" alt="F1 25&#39;s telemetry settings with UDP Telemetry on" loading="lazy" decoding="async"></figure>
           </li>
@@ -282,8 +287,46 @@
           </li>
         </ol>
       </section>
+      <section class="legal-part guide-part" id="flight" aria-labelledby="flight-h">
+        <h2 id="flight-h"><span class="guide-no">11</span>Flying: Microsoft Flight Simulator 2024 and DCS World</h2>
+        <ol class="guide-steps">
+          <li>
+            <p>Connect as for any other game and load a flight. There is nothing to switch on in either sim. In DCS World, a mission that was already running when the bridge set the game up sends its data from its next start.</p>
+            <figure class="guide-fig"><img src="/assets/clips/msfs-dash.jpg" width="1536" height="1000" alt="The flight dashboard in Microsoft Flight Simulator 2024" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p>To fly with the phone, open Controls, then <b>Yoke</b>. Hold the phone the way you will fly it and press <b>Take control</b>: that position is the middle. Turn the phone like a wheel to bank; tip its top toward you to raise the nose, away from you to lower it. Flying needs no driver on the PC.</p>
+            <p>Would you rather keep the phone still? Tap <b>YOKE</b> and choose <b>On-screen stick</b>: you fly by dragging a finger.</p>
+          </li>
+          <li>
+            <p>The other tabs hold the aircraft's keys. In Microsoft Flight Simulator that includes lights, radios and the autopilot; in DCS World the box is made from the key list of the aircraft you are in.</p>
+            <p>If you answered that you have your own stick or HOTAS, the phone leaves flying to it and the Yoke page is not shown.</p>
+          </li>
+        </ol>
+      </section>
+      <section class="legal-part guide-part" id="console" aria-labelledby="console-h">
+        <h2 id="console-h"><span class="guide-no">12</span>On a PlayStation or an Xbox</h2>
+        <ol class="guide-steps">
+          <li>
+            <p>F1 2019 to 25, Forza Horizon 5, Assetto Corsa and Project CARS 2 can send their data straight to the phone, with no PC and no bridge. On a console you get the dashboard only: the button box, the wheel and head tracking press keys in a game on a PC.</p>
+          </li>
+          <li>
+            <p>Put the console and the phone on the same network. On the app's connect screen tap <b>Console</b>. The page shows this device's address.</p>
+          </li>
+          <li>
+            <p>Set the game up once:</p>
+            <p><b>F1:</b> Settings, Telemetry Settings, UDP Telemetry: On. IP: the address the app shows. Port: 20777.</p>
+            <p><b>Forza Horizon 5:</b> Settings, HUD and Gameplay, Data Out: On. IP: the address the app shows. Port: 5300.</p>
+            <p><b>Project CARS 2:</b> Options, System, UDP Frequency: 5, UDP Protocol Version: Project CARS 2. There is no address to type.</p>
+            <p><b>Assetto Corsa:</b> nothing to set.</p>
+          </li>
+          <li>
+            <p>Tap <b>Start listening</b> and go out on track. After the free week, F1 and Forza need the game's pack or Pro here too.</p>
+          </li>
+        </ol>
+      </section>
       <section class="legal-part guide-part" id="price" aria-labelledby="price-h">
-        <h2 id="price-h"><span class="guide-no">11</span>Free, a game pack, or Pro</h2>
+        <h2 id="price-h"><span class="guide-no">13</span>Free, a game pack, or Pro</h2>
         <ol class="guide-steps">
           <li>
             <p>After the seven days, DiRT Rally 2.0, DiRT Rally and DiRT 4 stay free for good, with dashboard, wheel and button box.</p>
@@ -294,17 +337,51 @@
         </ol>
       </section>
       <section class="legal-part guide-part" id="help" aria-labelledby="help-h">
-        <h2 id="help-h"><span class="guide-no">12</span>If something does not work</h2>
+        <h2 id="help-h"><span class="guide-no">14</span>If something does not work</h2>
         <ol class="guide-steps">
           <li>
-            <p>Look at the bridge window first. It tells you what is missing and offers the button to fix it. The <b>Diagnostics</b> button lists what blocks a connection.</p>
+            <p><b>Look at the bridge window first.</b> It says what is missing and offers the button that fixes it. If the window is closed, start RaptorDash Bridge from the Start menu again: it opens the window of the copy already running. The <b>Diagnostics</b> button lists what can block a connection.</p>
+          </li>
+          <li>
+            <p><b>The app does not find the PC.</b> Check these in order:</p>
+            <p>The firewall row in the bridge window. If it says <b>No rule</b>, press <b>Add rule</b>; if it says <b>Blocked by Windows</b>, press <b>Allow</b>. Windows asks for administrator consent once.</p>
+            <p>Both on the same Wi-Fi: not mobile data, not a guest network. Some routers keep devices apart; that setting is called AP isolation or client isolation.</p>
+            <p>A VPN on the PC or the phone: switch it off while you try. An antivirus with a firewall of its own can block the bridge too.</p>
+            <p>Then tap <b>Connect by IP</b> and type the address from the bridge window. A USB cable with USB tethering avoids the Wi-Fi altogether.</p>
+          </li>
+          <li>
+            <p><b>Connected, but the dashboard stays empty.</b> Data comes while you are in the car, not in the menus. In the F1 games, Forza Horizon 5 and Automobilista 2 telemetry has to be switched on once inside the game; the app's waiting screen says where. If the game was open while the bridge set it up, close the game and start it again.</p>
+          </li>
+          <li>
+            <p><b>The connection drops while you drive.</b> The app says so across the dashboard and keeps trying by itself. Move closer to the router, use the 5 GHz network, or use a USB cable.</p>
+          </li>
+          <li>
+            <p><b>The keys do nothing in the game.</b> Click on the game's window: keys go to the window in front. If the bridge says the game runs as administrator, close the game and its launcher and start them normally, because Windows does not pass keys from a normal program to one running as administrator. A few games ask you to bind the keys once; the app shows each step.</p>
+          </li>
+          <li>
+            <p><b>The phone does not steer.</b> Look for the <b>Phone wheel</b> row in the bridge window and press <b>Install</b>. In the app, Settings, How you use it, your own wheel or gamepad must be set to No. If the game asks for a controller, choose the Xbox controller.</p>
+          </li>
+          <li>
+            <p><b>Head tracking does nothing.</b> It works in Euro Truck Simulator 2 and American Truck Simulator only. The bridge window must not show a Head tracking row; if it does, press its button. Then close the game and start it again, look at the monitor and tap <b>Centre</b>.</p>
+          </li>
+          <li>
+            <p><b>The gauges work but no key does on a second phone or tablet.</b> The first device that connects is allowed by itself. For every new one after it, the PC asks <b>Allow this device?</b> at the bottom right of the screen; press <b>Allow</b>. If you pressed <b>No</b> by mistake, close the bridge from its tray icon and open it again.</p>
+          </li>
+          <li>
+            <p><b>You also use SimHub or a similar program.</b> If a game already sends its telemetry to another program, the bridge leaves it alone and says so. To use that game with RaptorDash, open <b>Games</b> and press <b>Switch to RaptorDash</b>; the other program may then get no data from it.</p>
+          </li>
+          <li>
+            <p><b>The bridge says another program is using its port.</b> A second RaptorDash Bridge is usually open, perhaps under another Windows account. Close it, and the bridge carries on by itself within seconds.</p>
+          </li>
+          <li>
+            <p><b>Windows warns about the installer.</b> The file is not code-signed yet. Choose <b>More info</b>, then <b>Run anyway</b>. Download it only from <a href="/pc/">icszstudios.com/pc</a>.</p>
           </li>
         </ol>
       </section>
 
       <section class="legal-part" id="contact" aria-labelledby="contact-h">
         <h2 id="contact-h">Still stuck?</h2>
-        <p>Write to us, and say which game and which phone.</p>
+        <p>In the app, Settings, About, Report a problem opens an e-mail with your versions and the last error already in it. Or write to us here, and say which game and which phone.</p>
         <p class="legal-mail"><a href="mailto:support@icszstudios.com">support@icszstudios.com</a></p>
       </section>
     </article>

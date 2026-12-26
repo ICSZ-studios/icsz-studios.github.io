@@ -17,7 +17,7 @@
 <link rel="icon" href="/assets/img/icsz-mark.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/ChakraPetch-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/IBMPlexSans-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=aa71e586">
+<link rel="stylesheet" href="/assets/site.css?v=9029c6b7">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -80,14 +80,20 @@
     </g>
   </svg>
 
-  <div class="wrap hero-say">
+  <div class="wrap hero-say hero-split">
     <h1 data-say="h1" data-car="Put your phone beside the wheel. It becomes the dashboard." data-flight="Put your phone beside the yoke. It becomes the flight deck.">Put your phone beside the wheel. It becomes the dashboard.</h1>
+    <div class="hero-pic">
+      <div class="film-frame"><video data-clip="desk" data-game="ets2" muted playsinline loop preload="none" width="1280" height="720" poster="/assets/clips/ets2-desk.jpg?v=38aba7ad" aria-label="Screen recording of the RaptorDash app"></video><i aria-hidden="true"></i></div>
+      <p class="fine">Euro Truck Simulator 2: the tablet is the dashboard, the phone is the wheel and the cab&#39;s keys.</p>
+    </div>
+    <div class="hero-words">
     <p class="lede" data-say="lede" data-car="RaptorDash reads live telemetry from the sim on your PC and shows it on the phone or tablet you already own. The same screen is a button box, a wheel with pedals and, in the truck sims, a head tracker." data-flight="RaptorDash reads the live flight data from the sim on your PC and shows it on the phone or tablet you already own. The same screen is the cockpit&#39;s switches and knobs and, in your hands, the yoke and the throttle.">RaptorDash reads live telemetry from the sim on your PC and shows it on the phone or tablet you already own. The same screen is a button box, a wheel with pedals and, in the truck sims, a head tracker.</p>
     <div class="cta">
-      <a class="btn" href="/pc/">Download the PC bridge</a>
-      <a class="btn" href="https://play.google.com/store/apps/details?id=com.icszstudios.raptordash" rel="noopener">Google Play</a>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.icszstudios.raptordash" rel="noopener">Get it on Google Play</a>
+      <a class="btn btn-line" href="/pc/">Download the PC bridge</a>
     </div>
-    <p class="fine">The app is on Google Play. The bridge is free. Windows 10 or later, installs without admin rights.</p>
+    <p class="fine">Two parts: the app on your phone or tablet, the bridge on your PC. The bridge is free. Windows 10 or later, installs without admin rights.</p>
+    </div>
   </div>
 
   <div class="wrap stage">
@@ -107,7 +113,6 @@
       <div class="device tablet"><video data-clip="dash" muted playsinline loop preload="none" width="1536" height="1000" poster="/assets/clips/f1-dash.jpg?v=38aba7ad" aria-label="Screen recording of the RaptorDash app"></video></div>
       <div class="rig-under">
         <div>
-          <div class="film-frame rig-film" data-only="ets2" hidden><video data-clip="desk" data-game="ets2" muted playsinline loop preload="none" width="1280" height="720" poster="/assets/clips/ets2-desk.jpg?v=38aba7ad" aria-label="Screen recording of the RaptorDash app"></video><i aria-hidden="true"></i></div>
           <p class="rig-note" data-note-default="Two devices at once: the tablet is the dashboard, the phone is the wheel and pedals.">Two devices at once: the tablet is the dashboard, the phone is the wheel and pedals.</p>
           <p class="fine">More games are being recorded.</p>
         </div>
@@ -134,7 +139,7 @@
 <section class="band" id="roles">
   <div class="wrap">
     <h2>One screen, four jobs</h2>
-    <p class="intro">Swipe between them while you drive. Each one knows which game is running.</p>
+    <p class="intro">One tap takes you from one to the next while you drive. Each one knows which game is running.</p>
 
     <div class="roles">
       <article class="role role-dash">
@@ -184,7 +189,7 @@
       <article class="role role-head">
         <div class="role-text">
           <h3>Head tracking</h3>
-          <p>In Euro Truck Simulator 2 and American Truck Simulator the front camera follows your head and the cab view follows it. The picture never leaves the device. Tried on a Huawei MatePad 11.5 (Android 12) and a Xiaomi Redmi Note 10 Pro (Android 13).</p>
+          <p>In Euro Truck Simulator 2 and American Truck Simulator the front camera follows your head and the cab view follows it. The picture never leaves the device. On the PC it needs opentrack, a free program the bridge downloads and sets up when you press Install. Tried on a Huawei MatePad 11.5 (Android 12) and a Xiaomi Redmi Note 10 Pro (Android 13).</p>
           <div class="chips" role="group" aria-label="Head tracking" data-fixed>
             <button type="button" data-chip="head" aria-pressed="true">In use</button>
             <button type="button" data-chip="headon" aria-pressed="false">Turn it on</button>
@@ -229,7 +234,7 @@
         <tr data-game data-free="1" data-box="1" data-hgate="0" data-knobs="0" data-head="0" data-console="0">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #FFC300">DR2</span>
-            <span class="game-name">DiRT Rally 2.0</span>
+            <a class="game-name" href="/raptordash/games/dirt-rally/">DiRT Rally 2.0</a>
 <span class="free">Free</span>          </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -240,7 +245,7 @@
         <tr data-game data-free="1" data-box="1" data-hgate="0" data-knobs="0" data-head="0" data-console="0">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #FFC300">DR</span>
-            <span class="game-name">DiRT Rally</span>
+            <a class="game-name" href="/raptordash/games/dirt-rally/">DiRT Rally</a>
 <span class="free">Free</span>          </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -251,7 +256,7 @@
         <tr data-game data-free="1" data-box="1" data-hgate="0" data-knobs="0" data-head="0" data-console="0">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #FFC300">D4</span>
-            <span class="game-name">DiRT 4</span>
+            <a class="game-name" href="/raptordash/games/dirt-rally/">DiRT 4</a>
 <span class="free">Free</span>          </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -262,7 +267,7 @@
         <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="1" data-head="0" data-console="1">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #22D3EE">AC</span>
-            <span class="game-name">Assetto Corsa</span>
+            <a class="game-name" href="/raptordash/games/assetto-corsa/">Assetto Corsa</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -273,7 +278,7 @@
         <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="1" data-head="0" data-console="0">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #22D3EE">ACC</span>
-            <span class="game-name">Assetto Corsa Competizione</span>
+            <a class="game-name" href="/raptordash/games/assetto-corsa-competizione/">Assetto Corsa Competizione</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -284,7 +289,7 @@
         <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="1" data-head="0" data-console="0">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #22D3EE">EVO</span>
-            <span class="game-name">Assetto Corsa EVO</span>
+            <a class="game-name" href="/raptordash/games/assetto-corsa-evo/">Assetto Corsa EVO</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -295,7 +300,7 @@
         <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="1" data-head="0" data-console="0">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #22D3EE">ACR</span>
-            <span class="game-name">Assetto Corsa Rally</span>
+            <a class="game-name" href="/raptordash/games/assetto-corsa-rally/">Assetto Corsa Rally</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -306,7 +311,7 @@
         <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="1" data-head="0" data-console="1">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #E10600">25</span>
-            <span class="game-name">F1 25</span>
+            <a class="game-name" href="/raptordash/games/f1/">F1 25</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -317,7 +322,7 @@
         <tr data-game data-free="0" data-box="0" data-hgate="0" data-knobs="0" data-head="0" data-console="1">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #E10600">24</span>
-            <span class="game-name">F1 24</span>
+            <a class="game-name" href="/raptordash/games/f1/">F1 24</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -328,7 +333,7 @@
         <tr data-game data-free="0" data-box="0" data-hgate="0" data-knobs="0" data-head="0" data-console="1">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #E10600">23</span>
-            <span class="game-name">F1 23</span>
+            <a class="game-name" href="/raptordash/games/f1/">F1 23</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -339,7 +344,7 @@
         <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="1" data-head="0" data-console="1">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #E10600">22</span>
-            <span class="game-name">F1 2022</span>
+            <a class="game-name" href="/raptordash/games/f1/">F1 2022</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -350,7 +355,7 @@
         <tr data-game data-free="0" data-box="0" data-hgate="0" data-knobs="0" data-head="0" data-console="1">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #E10600">21</span>
-            <span class="game-name">F1 2021</span>
+            <a class="game-name" href="/raptordash/games/f1/">F1 2021</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -361,7 +366,7 @@
         <tr data-game data-free="0" data-box="0" data-hgate="0" data-knobs="0" data-head="0" data-console="1">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #E10600">20</span>
-            <span class="game-name">F1 2020</span>
+            <a class="game-name" href="/raptordash/games/f1/">F1 2020</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -372,7 +377,7 @@
         <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="1" data-head="0" data-console="1">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #E10600">19</span>
-            <span class="game-name">F1 2019</span>
+            <a class="game-name" href="/raptordash/games/f1/">F1 2019</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -383,7 +388,7 @@
         <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="0" data-head="0" data-console="0">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #2EC4B6">WRC</span>
-            <span class="game-name">EA SPORTS WRC</span>
+            <a class="game-name" href="/raptordash/games/ea-sports-wrc/">EA SPORTS WRC</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -394,7 +399,7 @@
         <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="0" data-head="0" data-console="0">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #2EC4B6">W10</span>
-            <span class="game-name">WRC 10</span>
+            <a class="game-name" href="/raptordash/games/wrc-generations/">WRC 10</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -405,7 +410,7 @@
         <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="0" data-head="0" data-console="0">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #2EC4B6">WGN</span>
-            <span class="game-name">WRC Generations</span>
+            <a class="game-name" href="/raptordash/games/wrc-generations/">WRC Generations</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -416,7 +421,7 @@
         <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="1" data-head="0" data-console="0">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #FF8A00">iR</span>
-            <span class="game-name">iRacing</span>
+            <a class="game-name" href="/raptordash/games/iracing/">iRacing</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -427,7 +432,7 @@
         <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="1" data-head="0" data-console="0">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #00B4D8">R3E</span>
-            <span class="game-name">RaceRoom Racing Experience</span>
+            <a class="game-name" href="/raptordash/games/raceroom/">RaceRoom Racing Experience</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -438,7 +443,7 @@
         <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="1" data-head="0" data-console="0">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #00B4D8">AMS2</span>
-            <span class="game-name">Automobilista 2</span>
+            <a class="game-name" href="/raptordash/games/automobilista-2/">Automobilista 2</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -449,7 +454,7 @@
         <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="0" data-head="0" data-console="1">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #7B61FF">FH5</span>
-            <span class="game-name">Forza Horizon 5</span>
+            <a class="game-name" href="/raptordash/games/forza-horizon-5/">Forza Horizon 5</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -460,7 +465,7 @@
         <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="0" data-head="0" data-console="0">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #FF4D8D">KK</span>
-            <span class="game-name">KartKraft</span>
+            <a class="game-name" href="/raptordash/games/kartkraft/">KartKraft</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -471,7 +476,7 @@
         <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="0" data-head="0" data-console="0">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #FF8A00">BNG</span>
-            <span class="game-name">BeamNG.drive</span>
+            <a class="game-name" href="/raptordash/games/beamng-drive/">BeamNG.drive</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -482,7 +487,7 @@
         <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="0" data-head="0" data-console="0">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #4CAF50">FS25</span>
-            <span class="game-name">Farming Simulator 25</span>
+            <a class="game-name" href="/raptordash/games/farming-simulator-25/">Farming Simulator 25</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -493,7 +498,7 @@
         <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="1" data-head="0" data-console="0">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #38BDF8">MSFS</span>
-            <span class="game-name">Microsoft Flight Simulator 2024</span>
+            <a class="game-name" href="/raptordash/games/microsoft-flight-simulator-2024/">Microsoft Flight Simulator 2024</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span> Yoke</td>
@@ -504,7 +509,7 @@
         <tr data-game data-free="0" data-box="1" data-hgate="0" data-knobs="0" data-head="0" data-console="0">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #38BDF8">DCS</span>
-            <span class="game-name">DCS World</span>
+            <a class="game-name" href="/raptordash/games/dcs-world/">DCS World</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span> Yoke</td>
@@ -515,7 +520,7 @@
         <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="0" data-head="1" data-console="0">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #8AC926">ETS2</span>
-            <span class="game-name">Euro Truck Simulator 2</span>
+            <a class="game-name" href="/raptordash/games/euro-truck-simulator-2/">Euro Truck Simulator 2</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -526,7 +531,7 @@
         <tr data-game data-free="0" data-box="1" data-hgate="1" data-knobs="0" data-head="1" data-console="0">
           <th scope="row"><span class="game">
             <span class="code" style="--c: #8AC926">ATS</span>
-            <span class="game-name">American Truck Simulator</span>
+            <a class="game-name" href="/raptordash/games/american-truck-simulator/">American Truck Simulator</a>
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">Yes</span></td>
@@ -547,7 +552,7 @@
     <ol class="steps">
       <li><h3>Install the bridge on the PC you play on</h3><p>A small free program. It finds the games you have and switches their telemetry on, so there are no config files to edit.</p></li>
       <li><h3>Open RaptorDash on the same Wi-Fi</h3><p>The phone finds the PC by itself. If it cannot, type the address the bridge shows.</p></li>
-      <li><h3>Start your game</h3><p>The dashboard fills in and takes the shape of that game. Swipe for the button box and the wheel.</p></li>
+      <li><h3>Start your game</h3><p>The dashboard fills in and takes the shape of that game. Tap Controls for the button box and the wheel.</p></li>
     </ol>
     <p class="start-more"><a class="btn" href="/raptordash/guide/">The full guide, step by step with pictures</a> <a class="start-video" href="https://youtu.be/iO32q4O7YD8" rel="noopener">or watch it as a 7-minute video</a></p>
   </div>
@@ -674,12 +679,12 @@
   <div class="wrap">
     <h2>Questions people ask</h2>
     <div class="faq">
-      <details><summary>Do I need a wheel?</summary><p>No. The phone can be the wheel and pedals. If you do have a wheel, pedals or a HOTAS, tell the app once and it leaves driving to them: you keep the dashboard and the button box.</p></details>
+      <details><summary>Do I need a wheel?</summary><p>No. The phone can be the wheel and pedals. Outside the truck games and the flight sims this needs a small free driver on the PC (ViGEmBus); the bridge carries its installer and starts it when you press Install. If you do have a wheel, pedals or a HOTAS, tell the app once and it leaves driving to them: you keep the dashboard and the button box.</p></details>
       <details><summary>Does it work on PlayStation or Xbox?</summary><p>For F1 2019 to 25, Forza Horizon 5, Assetto Corsa and Project CARS 2 the phone reads the console&#39;s telemetry directly, with no PC. On a console you get the dashboard; nothing can press a key there.</p></details>
       <details><summary>Can I connect without Wi-Fi?</summary><p>Yes, by cable. Plug the phone into the PC and switch on USB tethering in the phone&#39;s settings: the app finds the PC over the cable and marks it USB. Not every tablet offers USB tethering.</p></details>
       <details><summary>Is there an iPhone version?</summary><p>Not yet. RaptorDash runs on Android phones and tablets.</p></details>
       <details><summary>Windows warned me about the bridge. Is it safe?</summary><p>The installer is not code-signed yet, so Windows SmartScreen shows a warning the first time. Choose More info, then Run anyway. Each release lists its SHA-256 so you can check the file.</p></details>
-      <details><summary>Does the bridge change my game&#39;s settings?</summary><p>Only what is needed: it switches a game&#39;s telemetry output on, and for a few games adds its own plugin or the keys the button box needs, with a backup beside any file it touches. Its Games window shows every game and lets you undo each one.</p></details>
+      <details><summary>Does the bridge change my game&#39;s settings?</summary><p>Only what is needed: it switches a game&#39;s telemetry output on, and for a few games adds its own plugin or the keys the button box needs, with a backup beside any file it touches. Its Games window lists every game; where the bridge added keys to a game&#39;s own key file, an Undo button there takes them out again.</p></details>
       <details><summary>Can I check that the button box keys really work?</summary><p>Yes. In the bridge, each game has Check the keys: every key of the box beside what the game&#39;s own file binds it to, and why one is left out.</p></details>
       <details><summary>I bought a game pack. What if I want Pro later?</summary><p>You pay only the difference: Pro&#39;s price less what your packs cost. Nothing you bought is lost.</p></details>
       <details><summary>How fast is it?</summary><p>Telemetry arrives 30 times a second over your own Wi-Fi. There is no cloud in between.</p></details>
@@ -702,7 +707,7 @@
       <div>
         <h3>The app for Android</h3>
         <p>On Google Play. Every game is open for the first 7 days.</p>
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.icszstudios.raptordash" rel="noopener">Google Play</a>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.icszstudios.raptordash" rel="noopener">Get it on Google Play</a>
       </div>
     </div>
   </div>
@@ -723,6 +728,6 @@
   </div>
 </footer>
 
-<script src="/assets/site.js?v=aa71e586" defer></script>
+<script src="/assets/site.js?v=9029c6b7" defer></script>
 </body>
 </html>

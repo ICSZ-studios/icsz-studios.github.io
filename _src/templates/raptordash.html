@@ -90,15 +90,22 @@
     </g>
   </svg>
 
-  <div class="wrap hero-say">
+  <div class="wrap hero-say hero-split">
     {% set flying = first.kind is defined and first.kind == 'flight' %}
     <h1 data-say="h1" data-car="{{ t.hero.h1 }}" data-flight="{{ t.hero.h1_flight }}">{{ t.hero.h1_flight if flying else t.hero.h1 }}</h1>
+    {# the whole thing at a glance: the game, the tablet as the dashboard, the phone as the wheel #}
+    <div class="hero-pic">
+      <div class="film-frame">{{ clip('desk', 1280, 720, 'ets2') }}<i aria-hidden="true"></i></div>
+      <p class="fine">{{ t.hero.pic }}</p>
+    </div>
+    <div class="hero-words">
     <p class="lede" data-say="lede" data-car="{{ t.hero.lede }}" data-flight="{{ t.hero.lede_flight }}">{{ t.hero.lede_flight if flying else t.hero.lede }}</p>
     <div class="cta">
-      <a class="btn" href="/pc/">{{ t.hero.cta_bridge }}</a>
       <a class="btn" href="{{ play }}" rel="noopener">{{ t.hero.cta_play }}</a>
+      <a class="btn btn-line" href="/pc/">{{ t.hero.cta_bridge }}</a>
     </div>
     <p class="fine">{{ t.hero.cta_play_note }} {{ t.hero.fine }}</p>
+    </div>
   </div>
 
   <div class="wrap stage">
@@ -115,8 +122,6 @@
       <div class="device tablet">{{ clip('dash', 1536, 1000) }}</div>
       <div class="rig-under">
         <div>
-          {# a camera film of a real desk, the truck sim's: shown while that game is picked #}
-          <div class="film-frame rig-film" data-only="ets2"{% if first.id != 'ets2' %} hidden{% endif %}>{{ clip('desk', 1280, 720, 'ets2') }}<i aria-hidden="true"></i></div>
           <p class="rig-note" data-note-default="{{ t.hero.rig_note }}">{{ first.rig[lang] if first.rig is defined else t.hero.rig_note }}</p>
           <p class="fine">{{ t.hero.reel_more }}</p>
         </div>
@@ -201,7 +206,7 @@
         <tr data-game data-free="{{ 1 if g.free else 0 }}" data-box="{{ 1 if g.caps.box else 0 }}" data-hgate="{{ 1 if g.caps.hgate else 0 }}" data-knobs="{{ 1 if g.caps.knobs else 0 }}" data-head="{{ 1 if g.caps.head else 0 }}" data-console="{{ 1 if g.caps.console else 0 }}">
           <th scope="row"><span class="game">
             <span class="code" style="--c: {{ g.accent }}">{{ g.short }}</span>
-            <span class="game-name">{{ g.name }}</span>
+            <a class="game-name" href="{{ prefix(lang) }}/raptordash/games/{{ slugs[g.id] }}/">{{ g.name }}</a>
             {% if g.free %}<span class="free">{{ t.games.free }}</span>{% endif %}
           </span></th>
           <td><span class="yes" aria-hidden="true"></span><span class="sr">{{ t.games.yes }}</span></td>

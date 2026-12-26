@@ -4,20 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RaptorDash: kurulum ve kullanım</title>
-<meta name="description" content="Adım adım: PC köprüsünü kur, telefonu bağla, oyunu başlat; sonra gösterge, buton kutusu, telefonla sürüş ve kafa takibi.">
+<meta name="description" content="Adım adım: PC köprüsünü kur, telefonu bağla, oyunu başlat; sonra gösterge, buton kutusu, telefonla sürüş, kafa takibi, uçuş, konsol ve bir şey çalışmazsa yapılacaklar.">
 <link rel="canonical" href="https://icszstudios.com/tr/raptordash/guide/">
 <link rel="alternate" hreflang="en" href="https://icszstudios.com/raptordash/guide/">
 <link rel="alternate" hreflang="tr" href="https://icszstudios.com/tr/raptordash/guide/">
 <link rel="alternate" hreflang="x-default" href="https://icszstudios.com/raptordash/guide/">
 <meta property="og:title" content="RaptorDash: kurulum ve kullanım">
-<meta property="og:description" content="Adım adım: PC köprüsünü kur, telefonu bağla, oyunu başlat; sonra gösterge, buton kutusu, telefonla sürüş ve kafa takibi.">
+<meta property="og:description" content="Adım adım: PC köprüsünü kur, telefonu bağla, oyunu başlat; sonra gösterge, buton kutusu, telefonla sürüş, kafa takibi, uçuş, konsol ve bir şey çalışmazsa yapılacaklar.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#03050a">
 <link rel="icon" href="/assets/img/icsz-mark.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/Archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/Archivo-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/IBMPlexSans-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=aa71e586">
+<link rel="stylesheet" href="/assets/site.css?v=9029c6b7">
 </head>
 <body class="studio">
 <a class="skip" href="#main">İçeriğe geç</a>
@@ -57,6 +57,8 @@
         <li><a href="#wheel">Direksiyonun yok mu? Telefonla sür</a></li>
         <li><a href="#pad">Pad&#39;i kendine göre kur</a></li>
         <li><a href="#head">Tır oyunlarında kafa takibi</a></li>
+        <li><a href="#flight">Uçuş: Microsoft Flight Simulator 2024 ve DCS World</a></li>
+        <li><a href="#console">PlayStation ya da Xbox&#39;ta</a></li>
         <li><a href="#price">Ücretsiz, oyun paketi ya da Pro</a></li>
         <li><a href="#help">Bir şey çalışmazsa</a></li>
         <li><a href="#contact">Hâlâ çözemedin mi?</a></li>
@@ -67,7 +69,7 @@
       <header class="legal-head">
         <h1>RaptorDash kurulum ve kullanım</h1>
         <p class="legal-meta">İlk kurulumdan kendi pad&#39;ine ve göstergene kadar</p>
-        <p class="legal-lead">RaptorDash, telefonunu ya da tabletini bilgisayarındaki simülasyonun canlı göstergesine, buton kutusuna ve direksiyonuna çevirir. Yalnızca ihtiyacın olanı kullan: yalnızca gösterge, yalnızca buton kutusu, yalnızca direksiyon ya da hepsi birden.</p>
+        <p class="legal-lead">RaptorDash, telefonunu ya da tabletini bilgisayarındaki simülasyonun canlı göstergesine, buton kutusuna ve direksiyonuna çevirir. Yalnızca ihtiyacın olanı kullan: yalnızca gösterge, yalnızca buton kutusu, yalnızca direksiyon ya da hepsi birden. Resimlerdeki ekranlar İngilizce; düğmelerin yeri aynı, metinde Türkçe adları yazıyor. Program İngilizce açılırsa dili köprüde pencerenin üstündeki TR düğmesinden, uygulamada Settings &gt; Language&#39;dan değiştir.</p>
         <p class="guide-video"><a href="https://youtu.be/iO32q4O7YD8" rel="noopener">İzlemeyi mi tercih edersin? Aynı adımlar 7 dakikalık videoda (İngilizce, Türkçe altyazılı)</a></p>
         <div class="legal-short">
           <h2>Ne gerekiyor</h2>
@@ -98,8 +100,8 @@
             <p>Köprü açılır. İlk açılışta Windows Güvenlik Duvarı, bağlantı kabul edip edemeyeceğini sorar: <b>Erişime izin ver</b>'e bas.</p>
           </li>
           <li>
-            <p>Köprü bu küçük pencereden ibaret. Bu bilgisayarın adresini, açık olan oyunu, bağlı cihazları ve güvenlik duvarı satırını gösterir; o satırda artık <b>Allowed by Windows</b> yazmalı.</p>
-            <p>Pencereyi kapatabilirsin: köprü saatin yanında, tepside çalışmaya devam eder. <b>Start with Windows</b> işaretliyse her oynadığında hazır olur.</p>
+            <p>Köprü bu küçük pencereden ibaret. Bu bilgisayarın adresini, açık olan oyunu, bağlı cihazları ve güvenlik duvarı satırını gösterir; o satırda artık <b>Windows izin veriyor</b> yazmalı.</p>
+            <p>Pencereyi kapatabilirsin: köprü saatin yanında, tepside çalışmaya devam eder. <b>Windows ile birlikte başlat</b> işaretliyse her oynadığında hazır olur.</p>
             <figure class="guide-fig"><img src="/assets/img/guide/02-bridge.jpg" width="486" height="622" alt="İlk açılıştan sonra köprü penceresi" loading="lazy" decoding="async"></figure>
           </li>
         </ol>
@@ -109,12 +111,12 @@
         <ol class="guide-steps">
           <li>
             <p>Yeşil satıra bak. Köprü bu bilgisayardaki oyunları bulmuş ve telemetrilerini açmıştır. Bir dosya düzenlemen ya da bir düğmeye basman gerekmedi.</p>
-            <figure class="guide-fig"><img src="/assets/img/guide/03-setupforyou.jpg" width="486" height="250" alt="Köprü penceresi: Set up for you ve oyunların adları" loading="lazy" decoding="async"></figure>
+            <figure class="guide-fig"><img src="/assets/img/guide/03-setupforyou.jpg" width="486" height="250" alt="Köprü penceresi: senin yerine ayarlanan oyunların adları" loading="lazy" decoding="async"></figure>
           </li>
           <li>
-            <p><b>Games</b> düğmesi, bulduğu desteklenen bütün oyunları listeler ve her biri için göstergenin ve buton kutusunun hazır olup olmadığını söyler.</p>
+            <p><b>Oyunlar</b> düğmesi, bulduğu desteklenen bütün oyunları listeler ve her biri için göstergenin ve buton kutusunun hazır olup olmadığını söyler.</p>
             <p>Bir not: köprü ayarı yaparken oyun açıktıysa oyunu kapatıp yeniden başlat.</p>
-            <figure class="guide-fig"><img src="/assets/img/guide/03-games.jpg" width="606" height="752" alt="Köprünün Games penceresi" loading="lazy" decoding="async"></figure>
+            <figure class="guide-fig"><img src="/assets/img/guide/03-games.jpg" width="606" height="752" alt="Köprünün Oyunlar penceresi" loading="lazy" decoding="async"></figure>
           </li>
         </ol>
       </section>
@@ -129,8 +131,11 @@
             <p>Uygulama iki şey sorar.</p>
             <p><b>Bu cihaz ne olacak:</b> gösterge mi, buton kutusu mu, ikisi de mi? İhtiyacın olanı seç. Seçmediğin şey açılmaz, köprü de onun için hiçbir ayara dokunmaz. İki cihazın varsa her biri kendi cevabını verir: tablet gösterge olurken telefon direksiyon olabilir.</p>
             <p><b>Kendi direksiyonun, oyun kolun, pedalın ya da HOTAS'ın var mı?</b> Evet dersen köprü sürüşü senin donanımına bırakır; gösterge ve buton kutusu sende kalır. Hayır dersen telefon direksiyonun ve pedalların da olur.</p>
-            <p>İki cevabı da sonradan Settings içinde, How you use it altından değiştirebilirsin.</p>
+            <p>İki cevabı da sonradan Ayarlar içinde, Kullanım altından değiştirebilirsin.</p>
             <figure class="guide-fig"><img src="/assets/img/guide/04-question.jpg" width="1280" height="762" alt="Soru: uygulamayı nasıl kullanacaksın?" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p>Henüz bilgisayarın başında değil misin? İlk ekranda <b>Örnek sürüşü izle</b>'ye dokun. Daha önce kaydedilmiş gerçek bir sürüş oynar; göstergenin hareket halinde nasıl göründüğünü görürsün. Bir oyuna bağlı değildir: kendi oyunun için bilgisayarı bağla.</p>
           </li>
         </ol>
       </section>
@@ -138,11 +143,11 @@
         <h2 id="connect-h"><span class="guide-no">4</span>Bağlan</h2>
         <ol class="guide-steps">
           <li>
-            <p>Uygulama köprüyü kendisi arar. Bilgisayarın adıyla listede görünür: <b>Connect</b>'e dokun.</p>
+            <p>Uygulama köprüyü kendisi arar. Bilgisayarın adıyla listede görünür: <b>Bağlan</b>'a dokun. Sonraki açılışlarda uygulama o bilgisayara kendisi bağlanır.</p>
             <figure class="guide-fig"><img src="/assets/img/guide/05-connect.jpg" width="1280" height="834" alt="Uygulamanın bağlantı ekranı, listede bilgisayar" loading="lazy" decoding="async"></figure>
           </li>
           <li>
-            <p>Bilgisayar listede çıkmazsa <b>Connect by IP</b>'ye dokun ve köprü penceresindeki adresi yaz.</p>
+            <p>Bilgisayar listede çıkmazsa <b>IP ile bağlan</b>'a dokun ve köprü penceresindeki adresi yaz.</p>
           </li>
           <li>
             <p>Oynadığın yerde Wi-Fi yok mu? Telefonu bilgisayara kabloyla tak ve telefonun ayarlarından USB internet paylaşımını aç. Bilgisayar listede USB etiketiyle görünür. USB internet paylaşımı her tablette bulunmaz.</p>
@@ -166,7 +171,7 @@
             <figure class="guide-fig"><img src="/assets/img/guide/06-sdk.jpg" width="960" height="540" alt="Tır oyununun SDK özellikleri onay penceresi" loading="lazy" decoding="async"></figure>
           </li>
           <li>
-            <p>F1 oyunları ve Forza telemetri ayarını oyunun içinde tutar; uygulamanın bekleme ekranı ayarın yerini söyler. F1 25'te: Settings, Telemetry Settings, <b>UDP Telemetry: On</b>. Gösterge hemen dolar; yeniden başlatmak gerekmez.</p>
+            <p>F1 oyunları, Forza Horizon 5 ve Automobilista 2 telemetri ayarını oyunun içinde tutar; uygulamanın bekleme ekranı ayarın yerini söyler. F1 25'te: Settings, Telemetry Settings, <b>UDP Telemetry: On</b>. Gösterge hemen dolar; yeniden başlatmak gerekmez.</p>
             <figure class="guide-fig"><img src="/assets/img/guide/06-hint.jpg" width="1280" height="834" alt="Uygulamanın bekleme ekranı oyundaki ayarı söylüyor" loading="lazy" decoding="async"></figure>
             <figure class="guide-fig"><img src="/assets/img/guide/06-f1udp.jpg" width="1160" height="652" alt="F1 25&#39;in telemetri ayarları, UDP Telemetry açık" loading="lazy" decoding="async"></figure>
           </li>
@@ -180,16 +185,16 @@
             <figure class="guide-fig"><img src="/assets/clips/dr2-dash.jpg" width="1536" height="1000" alt="Ralli göstergesi" loading="lazy" decoding="async"></figure>
           </li>
           <li>
-            <p>Sağ üstteki menü düzeni değiştirir: Everything, Speed only, Timing, Car condition ya da Custom.</p>
+            <p>Sağ üstteki menü düzeni değiştirir: Tümü, Sadece hız, Zamanlar, Araç durumu ya da Özel.</p>
             <figure class="guide-fig"><img src="/assets/img/guide/07-menu.jpg" width="1280" height="834" alt="Düzen menüsü, açık" loading="lazy" decoding="async"></figure>
           </li>
           <li>
-            <p>Custom senindir. Oyun açıkken <b>Edit the custom layout</b>'a gir: panelleri aç ya da kapat, oklarla sırala ve üst blokta ne kalacağını seç. Ekrandaki oyunun düzenini değiştirir; sonucu hemen görürsün.</p>
+            <p>Özel düzen senindir. Oyun açıkken <b>Özel düzeni düzenle</b>'ye gir: panelleri aç ya da kapat, oklarla sırala ve üst blokta ne kalacağını seç. Ekrandaki oyunun düzenini değiştirir; sonucu hemen görürsün.</p>
             <figure class="guide-fig"><img src="/assets/img/guide/07-editor.jpg" width="1280" height="834" alt="Özel düzen editörü: paneller açılmış ve sıralanmış" loading="lazy" decoding="async"></figure>
             <figure class="guide-fig"><img src="/assets/img/guide/07-result.jpg" width="1280" height="834" alt="Hemen ardından gösterge: üstte hız ve vites, altında seçilen paneller" loading="lazy" decoding="async"></figure>
           </li>
           <li>
-            <p>Menünün yanındaki düğme kokpitin görünümünü değiştirir. Automatic'te bırakırsan oyuna göre kendisi seçer.</p>
+            <p>Menünün yanındaki düğme kokpitin görünümünü değiştirir. Otomatik'te bırakırsan oyuna göre kendisi seçer.</p>
           </li>
         </ol>
       </section>
@@ -197,7 +202,7 @@
         <h2 id="box-h"><span class="guide-no">7</span>Buton kutusu</h2>
         <ol class="guide-steps">
           <li>
-            <p><b>Controls</b>'a dokun. Her oyunun sekmelere ayrılmış kendi buton kutusu vardır. Tırda: farlar, silecekler, hız sabitleyici, motor freni, akslar ve daha fazlası. Tuşlar tırın gerçek durumuna göre yanar; klavyeden bastıktan sonra bile doğru gösterir.</p>
+            <p><b>Tuşlar</b>'a dokun. Her oyunun sekmelere ayrılmış kendi buton kutusu vardır. Tırda: farlar, silecekler, hız sabitleyici, motor freni, akslar ve daha fazlası. Tuşlar tırın gerçek durumuna göre yanar; klavyeden bastıktan sonra bile doğru gösterir.</p>
             <figure class="guide-fig"><img src="/assets/clips/ets2-tabs.jpg" width="1536" height="1000" alt="Tırın kabin tuşları, oyundaki duruma göre yanıyor" loading="lazy" decoding="async"></figure>
           </li>
           <li>
@@ -205,8 +210,8 @@
             <figure class="guide-fig"><img src="/assets/clips/f1-knobs.jpg" width="1536" height="1000" alt="Formula arabasının döner düğmeleri" loading="lazy" decoding="async"></figure>
           </li>
           <li>
-            <p><b>Custom</b> sekmesi senin kendi sayfandır. Yalnızca kullandığın tuşları ve düğmeleri seç, istediğin gibi diz ya da bir şablondan başla.</p>
-            <figure class="guide-fig"><img src="/assets/img/guide/08-custom.jpg" width="1280" height="834" alt="Custom sekmesi: kendi sayfanı yap ya da şablondan başla" loading="lazy" decoding="async"></figure>
+            <p><b>Özel</b> sekmesi senin kendi sayfandır. Yalnızca kullandığın tuşları ve düğmeleri seç, istediğin gibi diz ya da bir şablondan başla.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/08-custom.jpg" width="1280" height="834" alt="Özel sekmesi: kendi sayfanı yap ya da şablondan başla" loading="lazy" decoding="async"></figure>
           </li>
           <li>
             <p>Çoğu oyunda hiçbir tuş atamazsın: köprü oyunun kendi tuş ayarlarını okur ve yalnızca eksik olanı ekler. Birkaç oyunda uygulama tuşları bir kez atamanda sana yol gösterir.</p>
@@ -220,11 +225,11 @@
             <p>Kendi direksiyonun ya da oyun kolun olmadığını söylediysen telefon senin direksiyonundur. Tır oyunlarında hemen çalışır.</p>
           </li>
           <li>
-            <p>Diğer oyunlarda bilgisayara küçük bir sürücü gerekir; böylece telefon bir oyun kolu gibi görünür. Köprü penceresi bunu söyler: <b>Phone wheel</b>, sürücü eksik. <b>Install</b>'a bas ve Windows'un sorusuna Evet de. Sürücünün kendi kurulumu açılır: lisansını kabul et ve ilerlet. Bilgisayarı yeniden başlatmayı önerirse gerek yok.</p>
-            <figure class="guide-fig"><img src="/assets/img/guide/09-driver.jpg" width="486" height="290" alt="Köprü penceresi: sanal kolun sürücüsü eksik ve Install düğmesi" loading="lazy" decoding="async"></figure>
+            <p>Diğer oyunlarda bilgisayara küçük bir sürücü gerekir; böylece telefon bir oyun kolu gibi görünür. Köprü penceresi bunu söyler: <b>Telefon direksiyonu</b> satırında sanal oyun kolunun sürücüsünün olmadığı yazar. <b>Kur</b>'a bas ve Windows'un sorusuna Evet de. Sürücünün kendi kurulumu açılır: lisansını kabul et ve ilerlet. Bilgisayarı yeniden başlatmayı önerirse gerek yok.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/09-driver.jpg" width="486" height="290" alt="Köprü penceresi: sanal kolun sürücüsü eksik ve Kur düğmesi" loading="lazy" decoding="async"></figure>
           </li>
           <li>
-            <p>Şimdi Controls'u, sonra <b>Pad</b>'i aç. Telefonu eğerek direksiyon çevir. Pedallar başparmaklarının altında, vites tuşları üstte. Oyun hangi kontrolcüyü kullanacağını sorarsa Xbox kontrolcüsünü seç.</p>
+            <p>Şimdi Tuşlar'ı, sonra <b>Pad</b>'i aç. Telefonu eğerek direksiyon çevir. Pedallar başparmaklarının altında, vites tuşları üstte. Oyun hangi kontrolcüyü kullanacağını sorarsa Xbox kontrolcüsünü seç.</p>
             <figure class="guide-fig"><img src="/assets/img/guide/09-pad.jpg" width="1280" height="576" alt="Telefonda pad: direksiyon, pedallar ve vites tuşları" loading="lazy" decoding="async"></figure>
           </li>
         </ol>
@@ -234,25 +239,25 @@
         <ol class="guide-steps">
           <li>
             <p>Pad sayfasında <b>PAD</b>'e dokun. Pad ile ilgili her şey bu tek menüdedir.</p>
-            <figure class="guide-fig"><img src="/assets/img/guide/10-menu.jpg" width="1280" height="576" alt="Pad menüsü: yerleşim, direksiyon, pedallar, hold pedals, edit keys" loading="lazy" decoding="async"></figure>
+            <figure class="guide-fig"><img src="/assets/img/guide/10-menu.jpg" width="1280" height="576" alt="Pad menüsü: düzen, direksiyon, pedallar, sabit pedal, tuşları düzenle" loading="lazy" decoding="async"></figure>
           </li>
           <li>
-            <p><b>Layout (yerleşim).</b> Wheel and pedals sürüş içindir. Gamepad ise bir çubuk, dört düğme ve omuz tuşları verir; kontrolcü isteyen oyunlar ve menüler için.</p>
-            <figure class="guide-fig"><img src="/assets/img/guide/10-gamepad.jpg" width="1280" height="576" alt="Gamepad yerleşimi" loading="lazy" decoding="async"></figure>
+            <p><b>Düzen.</b> Direksiyon ve pedallar sürüş içindir. Oyun kolu ise bir çubuk, dört düğme ve omuz tuşları verir; kontrolcü isteyen oyunlar ve menüler için.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/10-gamepad.jpg" width="1280" height="576" alt="Oyun kolu düzeni" loading="lazy" decoding="async"></figure>
           </li>
           <li>
-            <p><b>Steering (direksiyon).</b> Tilt to steer'da telefonun kendisi direksiyondur. Wheel on the screen'de direksiyonu başparmağınla çevirirsin; telefon masada durabilir.</p>
-            <p>Steering range, tam kilit için ne kadar çevireceğini belirler: küçük açı hızlı eller için, büyük açı hassas sürüş için. <b>Centre</b>, telefonu şu an tuttuğun konumu düz kabul eder.</p>
+            <p><b>Direksiyon.</b> Eğerek sür'de telefonun kendisi direksiyondur. Ekrandaki direksiyon'da onu başparmağınla çevirirsin; telefon masada durabilir.</p>
+            <p>Direksiyon açısı, tam kilit için ne kadar çevireceğini belirler: küçük açı hızlı eller için, büyük açı hassas sürüş için. <b>Ortala</b>, telefonu şu an tuttuğun konumu düz kabul eder.</p>
             <figure class="guide-fig"><img src="/assets/img/guide/10-touch.jpg" width="1280" height="576" alt="Ekrandaki direksiyon, başparmakla çevriliyor" loading="lazy" decoding="async"></figure>
           </li>
           <li>
-            <p><b>Pedals (pedallar).</b> Drawn on the pad, her başparmağının altına bir pedal koyar. <b>Whole side</b>'da aranacak bir şey yoktur: ekranın solunun tamamı fren, sağının tamamı gazdır. Parmağını nereye koyarsan koy, yukarı kaydır. Pedal ısırınca telefon titrer, tam basınca bir kez daha.</p>
-            <p>Hold pedals, pedalı bıraktığın yerde tutar; el gazı gibi.</p>
-            <figure class="guide-fig"><img src="/assets/img/guide/10-wholeside.jpg" width="1280" height="576" alt="Whole side: gaza basıldıkça ekranın sağı doluyor" loading="lazy" decoding="async"></figure>
+            <p><b>Pedallar.</b> Ekrandaki pedallar, her başparmağının altına bir pedal koyar. <b>Ekranın yarısı</b>'nda aranacak bir şey yoktur: ekranın solunun tamamı fren, sağının tamamı gazdır. Parmağını nereye koyarsan koy, yukarı kaydır. Pedal ısırınca telefon titrer, tam basınca bir kez daha.</p>
+            <p>Sabit pedal, pedalı bıraktığın yerde tutar; el gazı gibi.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/10-wholeside.jpg" width="1280" height="576" alt="Ekranın yarısı: gaza basıldıkça ekranın sağı doluyor" loading="lazy" decoding="async"></figure>
           </li>
           <li>
-            <p><b>Edit keys</b> pad'i karelere böler. Bir kareye dokun ve oraya ne geleceğini seç: vites, el freni ya da oyunun herhangi bir tuşu. <b>Done</b>'a bas; pad artık senin.</p>
-            <figure class="guide-fig"><img src="/assets/img/guide/10-edit.jpg" width="1280" height="576" alt="Edit keys: karelere bölünmüş pad" loading="lazy" decoding="async"></figure>
+            <p><b>Tuşları düzenle</b> pad'i karelere böler. Bir kareye dokun ve oraya ne geleceğini seç: vites, el freni ya da oyunun herhangi bir tuşu. <b>Bitti</b>'ye bas; pad artık senin.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/10-edit.jpg" width="1280" height="576" alt="Tuşları düzenle: karelere bölünmüş pad" loading="lazy" decoding="async"></figure>
             <figure class="guide-fig"><img src="/assets/img/guide/10-pick.jpg" width="1280" height="576" alt="Bir kareye ne geleceğini seçmek" loading="lazy" decoding="async"></figure>
             <figure class="guide-fig"><img src="/assets/img/guide/10-done.jpg" width="1280" height="576" alt="Bitmiş pad" loading="lazy" decoding="async"></figure>
           </li>
@@ -263,7 +268,7 @@
         <ol class="guide-steps">
           <li>
             <p>Euro Truck Simulator 2 ve American Truck Simulator'da tabletin ön kamerası, kabin görüşünü başınla birlikte çevirebilir.</p>
-            <p>Bağlantı ekranında <b>Head Tracking</b>'i aç. Tableti monitörünün altına, kamerası sana bakacak şekilde yerleştir.</p>
+            <p>Bağlantı ekranında <b>AI Kafa Takibi</b>'ni aç. Tableti monitörünün altına, kamerası sana bakacak şekilde yerleştir.</p>
             <figure class="guide-fig"><img src="/assets/img/guide/11-switch.jpg" width="1280" height="834" alt="Bağlantı ekranında kafa takibi açık" loading="lazy" decoding="async"></figure>
             <figure class="guide-fig"><img src="/assets/clips/ets2-head.jpg" width="1280" height="720" alt="Monitörün altındaki tablet; kabin görüşü başı izliyor" loading="lazy" decoding="async"></figure>
           </li>
@@ -271,20 +276,58 @@
             <p>Oyunu başlat. Tablet kamerayı kullanmak için izin ister: izin ver. Görüntü cihazdan hiç çıkmaz; bilgisayara yalnızca başının açısı gider.</p>
           </li>
           <li>
-            <p>İlk seferde köprü penceresi opentrack'in kurulu olmadığını söyler. <b>Install</b>'a bas. Köprü opentrack'i resmi sayfasından indirir, kurar ve senin yerine ayarlar. Dosya büyüktür, birkaç dakika sürebilir. Ardından oyunu kapatıp bir kez yeniden başlat.</p>
-            <figure class="guide-fig"><img src="/assets/img/guide/11-opentrack.jpg" width="486" height="300" alt="Köprü penceresi: opentrack kurulu değil ve Install düğmesi" loading="lazy" decoding="async"></figure>
+            <p>İlk seferde köprü penceresi opentrack'in kurulu olmadığını söyler. <b>Kur</b>'a bas. Köprü opentrack'i resmi sayfasından indirir, kurar ve senin yerine ayarlar. Dosya büyüktür, birkaç dakika sürebilir. Ardından oyunu kapatıp bir kez yeniden başlat.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/11-opentrack.jpg" width="486" height="300" alt="Köprü penceresi: opentrack kurulu değil ve Kur düğmesi" loading="lazy" decoding="async"></figure>
           </li>
           <li>
-            <p>Monitöre bak ve <b>Centre</b>'a dokun. Üçten geriye sayar. Şimdi başını çevir; görüş seni izler.</p>
+            <p>Monitöre bak ve <b>Merkez</b>'e dokun. Üçten geriye sayar. Şimdi başını çevir; görüş seni izler.</p>
           </li>
           <li>
-            <p>Baş, görüşü sağa ve sola çevirir. Yukarı aşağı da bakmak istersen Settings'te, Head Tracking altında <b>Left-right and up-down</b>'u seç.</p>
-            <figure class="guide-fig"><img src="/assets/img/guide/11-settings.jpg" width="1280" height="834" alt="Settings, Head Tracking: baş görüşü hangi yöne çevirsin" loading="lazy" decoding="async"></figure>
+            <p>Baş, görüşü sağa ve sola çevirir. Yukarı aşağı da bakmak istersen Ayarlar'da, Kafa Takibi altında <b>Sağa-sola ve yukarı-aşağı</b>'yı seç.</p>
+            <figure class="guide-fig"><img src="/assets/img/guide/11-settings.jpg" width="1280" height="834" alt="Ayarlar, Kafa Takibi: baş görüşü hangi yöne çevirsin" loading="lazy" decoding="async"></figure>
+          </li>
+        </ol>
+      </section>
+      <section class="legal-part guide-part" id="flight" aria-labelledby="flight-h">
+        <h2 id="flight-h"><span class="guide-no">11</span>Uçuş: Microsoft Flight Simulator 2024 ve DCS World</h2>
+        <ol class="guide-steps">
+          <li>
+            <p>Diğer oyunlardaki gibi bağlan ve bir uçuş yükle. İki simülasyonda da açman gereken bir ayar yok. DCS World'de, köprü oyunu ayarlarken bir görev zaten açıksa o görev verisini bir sonraki başlangıcında gönderir.</p>
+            <figure class="guide-fig"><img src="/assets/clips/msfs-dash.jpg" width="1536" height="1000" alt="Microsoft Flight Simulator 2024&#39;te uçuş göstergesi" loading="lazy" decoding="async"></figure>
+          </li>
+          <li>
+            <p>Telefonla uçmak için Tuşlar'ı, sonra <b>Lövye</b>'yi aç. Telefonu uçuracağın gibi tut ve <b>Kumandayı al</b>'a bas: o duruş orta kabul edilir. Telefonu direksiyon gibi çevirince uçak yatar; üst kenarını kendine doğru eğince burun kalkar, ileri eğince iner. Uçmak için bilgisayara sürücü gerekmez.</p>
+            <p>Telefonu sabit tutmak mı istiyorsun? <b>LÖVYE</b>'ye dokun ve <b>Ekrandaki çubukla</b>'yı seç: parmağını sürükleyerek uçarsın.</p>
+          </li>
+          <li>
+            <p>Diğer sekmelerde uçağın tuşları vardır. Microsoft Flight Simulator'da ışıklar, telsizler ve otopilot bunların arasındadır; DCS World'de kutu, bindiğin uçağın tuş listesinden oluşturulur.</p>
+            <p>Kendi kumanda kolun ya da HOTAS'ın olduğunu söylediysen telefon uçuşu ona bırakır ve Lövye sayfası görünmez.</p>
+          </li>
+        </ol>
+      </section>
+      <section class="legal-part guide-part" id="console" aria-labelledby="console-h">
+        <h2 id="console-h"><span class="guide-no">12</span>PlayStation ya da Xbox&#39;ta</h2>
+        <ol class="guide-steps">
+          <li>
+            <p>F1 2019–25, Forza Horizon 5, Assetto Corsa ve Project CARS 2 verisini doğrudan telefona gönderebilir; bilgisayar da köprü de gerekmez. Konsolda yalnızca gösterge çalışır: buton kutusu, direksiyon ve kafa takibi bilgisayardaki oyuna tuş basar.</p>
+          </li>
+          <li>
+            <p>Konsolla telefon aynı ağda olsun. Uygulamanın bağlantı ekranında <b>Konsol</b>'a dokun. Açılan sayfa bu cihazın adresini gösterir.</p>
+          </li>
+          <li>
+            <p>Oyunu bir kez ayarla:</p>
+            <p><b>F1:</b> Settings, Telemetry Settings, UDP Telemetry: On. IP: uygulamanın gösterdiği adres. Port: 20777.</p>
+            <p><b>Forza Horizon 5:</b> Settings, HUD and Gameplay, Data Out: On. IP: uygulamanın gösterdiği adres. Port: 5300.</p>
+            <p><b>Project CARS 2:</b> Options, System, UDP Frequency: 5, UDP Protocol Version: Project CARS 2. Adres yazılmaz.</p>
+            <p><b>Assetto Corsa:</b> ayar gerekmez.</p>
+          </li>
+          <li>
+            <p><b>Dinlemeyi başlat</b>'a dokun ve piste çık. Ücretsiz haftadan sonra F1 ve Forza için burada da oyunun paketi ya da Pro gerekir.</p>
           </li>
         </ol>
       </section>
       <section class="legal-part guide-part" id="price" aria-labelledby="price-h">
-        <h2 id="price-h"><span class="guide-no">11</span>Ücretsiz, oyun paketi ya da Pro</h2>
+        <h2 id="price-h"><span class="guide-no">13</span>Ücretsiz, oyun paketi ya da Pro</h2>
         <ol class="guide-steps">
           <li>
             <p>Yedi gün bittikten sonra DiRT Rally 2.0, DiRT Rally ve DiRT 4 süresiz ücretsiz kalır: gösterge, direksiyon ve buton kutusuyla.</p>
@@ -295,17 +338,51 @@
         </ol>
       </section>
       <section class="legal-part guide-part" id="help" aria-labelledby="help-h">
-        <h2 id="help-h"><span class="guide-no">12</span>Bir şey çalışmazsa</h2>
+        <h2 id="help-h"><span class="guide-no">14</span>Bir şey çalışmazsa</h2>
         <ol class="guide-steps">
           <li>
-            <p>Önce köprü penceresine bak. Neyin eksik olduğunu söyler ve düzeltmek için düğmeyi sunar. <b>Diagnostics</b> düğmesi, bağlantıyı neyin engellediğini listeler.</p>
+            <p><b>Önce köprü penceresine bak.</b> Neyin eksik olduğunu söyler ve düzelten düğmeyi sunar. Pencere kapalıysa Başlat menüsünden RaptorDash Bridge'i yeniden aç: çalışan köprünün penceresi gelir. <b>Tanılama</b> düğmesi, bağlantıyı neyin engelleyebileceğini listeler.</p>
+          </li>
+          <li>
+            <p><b>Uygulama bilgisayarı bulamıyor.</b> Sırayla bak:</p>
+            <p>Köprü penceresindeki güvenlik duvarı satırı. <b>Kural yok</b> yazıyorsa <b>Kuralı ekle</b>'ye, <b>Windows engelliyor</b> yazıyorsa <b>İzin ver</b>'e bas. Windows bir kez yönetici izni ister.</p>
+            <p>İkisi aynı Wi-Fi'da olmalı: mobil veri ya da misafir ağı olmaz. Bazı modemler cihazların birbirini görmesini engeller; bu ayarın adı AP isolation ya da istemci yalıtımıdır.</p>
+            <p>Bilgisayarda ya da telefonda VPN varsa denerken kapat. Kendi güvenlik duvarı olan bir antivirüs de köprüyü engelleyebilir.</p>
+            <p>Sonra <b>IP ile bağlan</b>'a dokun ve köprü penceresindeki adresi yaz. USB kablo ve USB internet paylaşımıyla Wi-Fi'a hiç gerek kalmaz.</p>
+          </li>
+          <li>
+            <p><b>Bağlandı ama gösterge boş.</b> Veri menülerde değil, araca oturunca gelir. F1 oyunlarında, Forza Horizon 5'te ve Automobilista 2'de telemetriyi oyunun içinden bir kez açman gerekir; yerini uygulamanın bekleme ekranı söyler. Köprü ayarı yaparken oyun açıktıysa oyunu kapatıp yeniden başlat.</p>
+          </li>
+          <li>
+            <p><b>Sürerken bağlantı kopuyor.</b> Uygulama bunu göstergenin üstünde yazar ve kendiliğinden yeniden dener. Modeme yaklaş, 5 GHz ağı kullan ya da USB kabloyla bağlan.</p>
+          </li>
+          <li>
+            <p><b>Tuşlar oyunda bir şey yapmıyor.</b> Oyunun penceresine bir kez tıkla: tuşlar öndeki pencereye gider. Köprü, oyunun yönetici olarak çalıştığını söylüyorsa oyunu ve başlatıcısını kapatıp normal başlat; Windows, normal bir programın tuşlarını yönetici olarak çalışan bir programa iletmez. Birkaç oyunda tuşları bir kez ataman gerekir; uygulama her adımı gösterir.</p>
+          </li>
+          <li>
+            <p><b>Telefon direksiyonu çevirmiyor.</b> Köprü penceresinde <b>Telefon direksiyonu</b> satırı varsa <b>Kur</b>'a bas. Uygulamada Ayarlar, Kullanım altında kendi direksiyonun ya da oyun kolun için Yok seçili olmalı. Oyun kontrolcü sorarsa Xbox kontrolcüsünü seç.</p>
+          </li>
+          <li>
+            <p><b>Kafa takibi çalışmıyor.</b> Yalnızca Euro Truck Simulator 2 ve American Truck Simulator'da vardır. Köprü penceresinde Kafa takibi satırı görünüyorsa düğmesine bas. Sonra oyunu kapatıp yeniden başlat, monitöre bak ve <b>Merkez</b>'e dokun.</p>
+          </li>
+          <li>
+            <p><b>İkinci bir telefon ya da tablette gösterge çalışıyor ama tuşlar çalışmıyor.</b> İlk bağlanan cihaza kendiliğinden izin verilir. Sonraki her yeni cihaz için bilgisayar ekranın sağ altında <b>Bu cihaza izin ver?</b> diye sorar; <b>İzin ver</b>'e bas. Yanlışlıkla <b>Hayır</b> dediysen köprüyü simgesinden kapatıp yeniden aç.</p>
+          </li>
+          <li>
+            <p><b>SimHub ya da benzeri bir program da kullanıyorsun.</b> Bir oyunun telemetrisi zaten başka bir programa gidiyorsa köprü ona dokunmaz ve bunu yazar. O oyunu RaptorDash ile kullanmak için <b>Oyunlar</b>'ı aç ve <b>RaptorDash'e çevir</b>'e bas; diğer program o oyundan artık veri almayabilir.</p>
+          </li>
+          <li>
+            <p><b>Köprü, portunu başka bir programın kullandığını söylüyor.</b> Genellikle ikinci bir RaptorDash Bridge açıktır; başka bir Windows hesabında da olabilir. Onu kapat, köprü birkaç saniye içinde kendiliğinden devam eder.</p>
+          </li>
+          <li>
+            <p><b>Windows kurulum dosyası için uyarıyor.</b> Dosya henüz kod imzalı değil. <b>Ek bilgi</b>'ye, sonra <b>Yine de çalıştır</b>'a bas. Dosyayı yalnızca <a href="/pc/">icszstudios.com/pc</a> adresinden indir.</p>
           </li>
         </ol>
       </section>
 
       <section class="legal-part" id="contact" aria-labelledby="contact-h">
         <h2 id="contact-h">Hâlâ çözemedin mi?</h2>
-        <p>Bize yaz; hangi oyun ve hangi telefon olduğunu da söyle.</p>
+        <p>Uygulamada Ayarlar, Hakkında, Sorun bildir: sürümlerin ve son hatanın hazır yazıldığı bir e-posta açar. Ya da buradan yaz; hangi oyun ve hangi telefon olduğunu da söyle.</p>
         <p class="legal-mail"><a href="mailto:support@icszstudios.com">support@icszstudios.com</a></p>
       </section>
     </article>

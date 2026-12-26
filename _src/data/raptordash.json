@@ -6633,7 +6633,7 @@
          "id": "f1.headtrack",
          "label": {
           "en": "Reset head tracking",
-          "tr": "Baş takibini sıfırla"
+          "tr": "Kafa takibini sıfırla"
          },
          "hold": false,
          "lamp": false
@@ -7155,7 +7155,7 @@
          "id": "f1.headtrack",
          "label": {
           "en": "Reset head tracking",
-          "tr": "Baş takibini sıfırla"
+          "tr": "Kafa takibini sıfırla"
          },
          "hold": false,
          "lamp": false
@@ -7667,7 +7667,7 @@
          "id": "f1.headtrack",
          "label": {
           "en": "Reset head tracking",
-          "tr": "Baş takibini sıfırla"
+          "tr": "Kafa takibini sıfırla"
          },
          "hold": false,
          "lamp": false
@@ -14498,7 +14498,7 @@
   },
   "head": {
    "en": "HEAD TRACK",
-   "tr": "BAŞ TAKİBİ"
+   "tr": "KAFA TAKİBİ"
   },
   "console": {
    "en": "PS / XBOX UDP",

@@ -15,8 +15,9 @@ PAGE = {
             "h1_flight": "Put your phone beside the yoke. It becomes the flight deck.",
             "lede_flight": "RaptorDash reads the live flight data from the sim on your PC and shows it on the phone or tablet you already own. The same screen is the cockpit's switches and knobs and, in your hands, the yoke and the throttle.",
             "cta_bridge": "Download the PC bridge",
-            "cta_play": "Google Play",
-            "cta_play_note": "The app is on Google Play.",
+            "cta_play": "Get it on Google Play",
+            "cta_play_note": "Two parts: the app on your phone or tablet, the bridge on your PC.",
+            "pic": "Euro Truck Simulator 2: the tablet is the dashboard, the phone is the wheel and the cab's keys.",
             "fine": "The bridge is free. Windows 10 or later, installs without admin rights.",
             "reel_caption": "Recorded from the app during a real session. Pick a game: the dashboard takes that game's shape and colours, and so does this page.",
             "reel_pick": "Game",
@@ -37,7 +38,7 @@ PAGE = {
         },
         "roles": {
             "h2": "One screen, four jobs",
-            "intro": "Swipe between them while you drive. Each one knows which game is running.",
+            "intro": "One tap takes you from one to the next while you drive. Each one knows which game is running.",
             "items": [
                 {
                     "id": "dash", "name": "Dashboard",
@@ -56,7 +57,7 @@ PAGE = {
                 },
                 {
                     "id": "head", "name": "Head tracking",
-                    "body": "In Euro Truck Simulator 2 and American Truck Simulator the front camera follows your head and the cab view follows it. The picture never leaves the device. Tried on a Huawei MatePad 11.5 (Android 12) and a Xiaomi Redmi Note 10 Pro (Android 13).",
+                    "body": "In Euro Truck Simulator 2 and American Truck Simulator the front camera follows your head and the cab view follows it. The picture never leaves the device. On the PC it needs opentrack, a free program the bridge downloads and sets up when you press Install. Tried on a Huawei MatePad 11.5 (Android 12) and a Xiaomi Redmi Note 10 Pro (Android 13).",
                     # filmed in the truck sim whatever game is picked above
                     "game": "ets2", "chips": [("head", "In use"), ("headon", "Turn it on")],
                 },
@@ -81,7 +82,7 @@ PAGE = {
             "steps": [
                 ("Install the bridge on the PC you play on", "A small free program. It finds the games you have and switches their telemetry on, so there are no config files to edit."),
                 ("Open RaptorDash on the same Wi-Fi", "The phone finds the PC by itself. If it cannot, type the address the bridge shows."),
-                ("Start your game", "The dashboard fills in and takes the shape of that game. Swipe for the button box and the wheel."),
+                ("Start your game", "The dashboard fills in and takes the shape of that game. Tap Controls for the button box and the wheel."),
             ],
             "guide": "The full guide, step by step with pictures",
             "video": "or watch it as a 7-minute video",
@@ -119,12 +120,12 @@ PAGE = {
         "faq": {
             "h2": "Questions people ask",
             "items": [
-                ("Do I need a wheel?", "No. The phone can be the wheel and pedals. If you do have a wheel, pedals or a HOTAS, tell the app once and it leaves driving to them: you keep the dashboard and the button box."),
+                ("Do I need a wheel?", "No. The phone can be the wheel and pedals. Outside the truck games and the flight sims this needs a small free driver on the PC (ViGEmBus); the bridge carries its installer and starts it when you press Install. If you do have a wheel, pedals or a HOTAS, tell the app once and it leaves driving to them: you keep the dashboard and the button box."),
                 ("Does it work on PlayStation or Xbox?", "For F1 2019 to 25, Forza Horizon 5, Assetto Corsa and Project CARS 2 the phone reads the console's telemetry directly, with no PC. On a console you get the dashboard; nothing can press a key there."),
                 ("Can I connect without Wi-Fi?", "Yes, by cable. Plug the phone into the PC and switch on USB tethering in the phone's settings: the app finds the PC over the cable and marks it USB. Not every tablet offers USB tethering."),
                 ("Is there an iPhone version?", "Not yet. RaptorDash runs on Android phones and tablets."),
                 ("Windows warned me about the bridge. Is it safe?", "The installer is not code-signed yet, so Windows SmartScreen shows a warning the first time. Choose More info, then Run anyway. Each release lists its SHA-256 so you can check the file."),
-                ("Does the bridge change my game's settings?", "Only what is needed: it switches a game's telemetry output on, and for a few games adds its own plugin or the keys the button box needs, with a backup beside any file it touches. Its Games window shows every game and lets you undo each one."),
+                ("Does the bridge change my game's settings?", "Only what is needed: it switches a game's telemetry output on, and for a few games adds its own plugin or the keys the button box needs, with a backup beside any file it touches. Its Games window lists every game; where the bridge added keys to a game's own key file, an Undo button there takes them out again."),
                 ("Can I check that the button box keys really work?", "Yes. In the bridge, each game has Check the keys: every key of the box beside what the game's own file binds it to, and why one is left out."),
                 ("I bought a game pack. What if I want Pro later?", "You pay only the difference: Pro's price less what your packs cost. Nothing you bought is lost."),
                 ("How fast is it?", "Telemetry arrives 30 times a second over your own Wi-Fi. There is no cloud in between."),
@@ -156,8 +157,9 @@ PAGE = {
             "h1_flight": "Telefonunu lövyenin yanına koy. Uçuş göstergesine dönüşsün.",
             "lede_flight": "RaptorDash, bilgisayarındaki simülasyonun canlı uçuş verisini okur ve zaten elinde olan telefonda ya da tablette gösterir. Aynı ekran kokpitin düğmeleri ve anahtarları, elinde tuttuğunda da lövye ve gaz kolu olur.",
             "cta_bridge": "PC köprüsünü indir",
-            "cta_play": "Google Play",
-            "cta_play_note": "Uygulama Google Play'de.",
+            "cta_play": "Google Play'den indir",
+            "cta_play_note": "İki parça: uygulama telefonuna ya da tabletine, köprü bilgisayarına.",
+            "pic": "Euro Truck Simulator 2: tablet gösterge paneli, telefon direksiyon ve kabin tuşları.",
             "fine": "Köprü ücretsizdir. Windows 10 ve üzeri, yönetici izni gerektirmeden kurulur.",
             "reel_caption": "Gerçek bir sürüş sırasında uygulamadan kaydedildi. Bir oyun seç: gösterge o oyunun şeklini ve renklerini alır, bu sayfa da.",
             "reel_pick": "Oyun",
@@ -178,7 +180,7 @@ PAGE = {
         },
         "roles": {
             "h2": "Tek ekran, dört iş",
-            "intro": "Sürerken aralarında kaydırarak geçersin. Her biri hangi oyunun açık olduğunu bilir.",
+            "intro": "Sürerken birinden diğerine tek dokunuşla geçersin. Her biri hangi oyunun açık olduğunu bilir.",
             "items": [
                 {
                     "id": "dash", "name": "Gösterge paneli",
@@ -197,7 +199,7 @@ PAGE = {
                 },
                 {
                     "id": "head", "name": "Kafa takibi",
-                    "body": "Euro Truck Simulator 2 ve American Truck Simulator'da ön kamera başını izler, kabin görüşü de onu. Görüntü cihazdan hiç çıkmaz. Huawei MatePad 11.5'te (Android 12) ve Xiaomi Redmi Note 10 Pro'da (Android 13) denendi.",
+                    "body": "Euro Truck Simulator 2 ve American Truck Simulator'da ön kamera başını izler, kabin görüşü de onu. Görüntü cihazdan hiç çıkmaz. Bilgisayarda opentrack gerekir: ücretsiz bir program, Kur'a basınca köprü indirip ayarlar. Huawei MatePad 11.5'te (Android 12) ve Xiaomi Redmi Note 10 Pro'da (Android 13) denendi.",
                     "game": "ets2", "chips": [("head", "Kullanırken"), ("headon", "Nasıl açılır")],
                 },
             ],
@@ -221,7 +223,7 @@ PAGE = {
             "steps": [
                 ("Köprüyü oyun oynadığın bilgisayara kur", "Küçük ve ücretsiz bir program. Yüklü oyunlarını bulur ve telemetrilerini açar; ayar dosyası düzenlemen gerekmez."),
                 ("RaptorDash'i aynı Wi-Fi'da aç", "Telefon bilgisayarı kendisi bulur. Bulamazsa köprünün gösterdiği adresi yazarsın."),
-                ("Oyununu başlat", "Gösterge dolar ve o oyunun şeklini alır. Buton kutusu ve direksiyon için kaydır."),
+                ("Oyununu başlat", "Gösterge dolar ve o oyunun şeklini alır. Buton kutusu ve direksiyon için Tuşlar'a dokun."),
             ],
             "guide": "Kılavuzun tamamı: adım adım, ekran görüntüleriyle",
             "video": "ya da 7 dakikalık videosunu izle",
@@ -259,12 +261,12 @@ PAGE = {
         "faq": {
             "h2": "Sık sorulanlar",
             "items": [
-                ("Direksiyon setim olması gerekiyor mu?", "Hayır. Telefon direksiyon ve pedal olabilir. Direksiyonun, pedalların ya da HOTAS'ın varsa uygulamaya bir kez söylersin; sürüşü onlara bırakır, gösterge ve buton kutusu sende kalır."),
+                ("Direksiyon setim olması gerekiyor mu?", "Hayır. Telefon direksiyon ve pedal olabilir. Tır oyunları ve uçuş simülasyonları dışında bunun için bilgisayara küçük, ücretsiz bir sürücü (ViGEmBus) gerekir; kurulumu köprünün içindedir, Kur'a basınca başlar. Direksiyonun, pedalların ya da HOTAS'ın varsa uygulamaya bir kez söylersin; sürüşü onlara bırakır, gösterge ve buton kutusu sende kalır."),
                 ("PlayStation ya da Xbox'ta çalışır mı?", "F1 2019–25, Forza Horizon 5, Assetto Corsa ve Project CARS 2'de telefon konsolun telemetrisini bilgisayar olmadan doğrudan okur. Konsolda yalnızca gösterge vardır; orada hiçbir şey tuşa basamaz."),
                 ("Wi-Fi olmadan bağlanabilir miyim?", "Evet, kabloyla. Telefonu bilgisayara tak ve telefonun ayarlarından USB internet paylaşımını aç: uygulama bilgisayarı kablo üzerinden bulur ve yanına USB yazar. Her tablette USB internet paylaşımı bulunmaz."),
                 ("iPhone sürümü var mı?", "Henüz yok. RaptorDash, Android telefon ve tabletlerde çalışır."),
                 ("Windows köprü için uyarı verdi. Güvenli mi?", "Kurulum dosyası henüz kod imzalı değil; bu yüzden Windows SmartScreen ilk seferde uyarı gösterir. Ek bilgi'ye, sonra Yine de çalıştır'a bas. Her sürümün SHA-256 değeri yayınlanır; dosyayı onunla doğrulayabilirsin."),
-                ("Köprü oyunumun ayarlarını değiştirir mi?", "Yalnızca gerekeni: oyunun telemetri çıkışını açar; birkaç oyunda kendi eklentisini ya da buton kutusunun ihtiyaç duyduğu tuşları ekler ve dokunduğu her dosyanın yanına yedek bırakır. Oyunlar penceresi her oyunu gösterir ve her birini geri almana izin verir."),
+                ("Köprü oyunumun ayarlarını değiştirir mi?", "Yalnızca gerekeni: oyunun telemetri çıkışını açar; birkaç oyunda kendi eklentisini ya da buton kutusunun ihtiyaç duyduğu tuşları ekler ve dokunduğu her dosyanın yanına yedek bırakır. Oyunlar penceresi bütün oyunları listeler; köprünün bir oyunun kendi tuş dosyasına eklediği tuşları oradaki Geri al düğmesiyle çıkarabilirsin."),
                 ("Buton kutusunun tuşlarının gerçekten çalıştığını kontrol edebilir miyim?", "Evet. Köprüde her oyunun Tuşları denetle düğmesi vardır: kutunun her tuşu, oyunun kendi dosyasındaki karşılığıyla birlikte ve bir tuş neden devre dışıysa sebebiyle gösterilir."),
                 ("Oyun paketi aldım. Sonradan Pro istersem?", "Yalnızca farkı ödersin: Pro'nun fiyatından paketlerine ödediğin düşülür. Aldığın hiçbir şey boşa gitmez."),
                 ("Ne kadar hızlı?", "Telemetri kendi Wi-Fi ağın üzerinden saniyede 30 kez gelir. Arada bulut yoktur."),

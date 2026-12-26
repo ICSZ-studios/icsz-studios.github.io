@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="{{ lang }}" data-game="{{ g.clips or '' }}" data-clips-v="{{ cv }}" style="--game: {{ g.accent }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ g.title }}</title>
+<meta name="description" content="{{ g.say }}">
+<link rel="canonical" href="https://icszstudios.com{{ prefix(lang) }}{{ path }}">
+{% for l in langs %}
+<link rel="alternate" hreflang="{{ l }}" href="https://icszstudios.com{{ prefix(l) }}{{ path }}">
+{% endfor %}
+<link rel="alternate" hreflang="x-default" href="https://icszstudios.com{{ path }}">
+<meta property="og:title" content="{{ g.title }}">
+<meta property="og:description" content="{{ g.say }}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://icszstudios.com/assets/clips/{{ g.clips or 'ets2' }}-{{ 'dash' if g.clips else 'desk' }}.jpg?v={{ cv }}">
+<meta name="theme-color" content="#03050a">
+<link rel="icon" href="/assets/img/icsz-mark.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/ChakraPetch-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/IBMPlexSans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v={{ v }}">
+</head>
+<body>
+<a class="skip" href="#main">{{ t.skip }}</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="{{ prefix(lang) }}/raptordash/">
+      <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M11.22 46A24 24 0 0 1 40.21 11.45" stroke="#5C2E0E" stroke-width="6.5"/><path d="M40.21 11.45A24 24 0 0 1 56 34" stroke="#FF7A1A" stroke-width="6.5"/><path d="M56 34A24 24 0 0 1 52.78 46" stroke="#FF453A" stroke-width="6.5"/><path d="M39.6 17.8 35.1 35.5 28.9 32.6Z" fill="#FF9447"/><circle cx="32" cy="34" r="4.8" fill="#F2F2F5"/></svg>
+      <span class="brand-studio">ICSZ Studios</span>
+      <span class="brand-product">RaptorDash</span>
+    </a>
+    <nav class="top-nav" aria-label="RaptorDash">
+      <a href="{{ prefix(lang) }}/raptordash/#games">{{ t.nav.games }}</a>
+      <a href="{{ prefix(lang) }}/raptordash/guide/">{{ t.nav.guide }}</a>
+      <a href="{{ prefix(lang) }}/raptordash/#price">{{ t.nav.price }}</a>
+      <a href="{{ prefix(lang) }}/raptordash/#faq">{{ t.nav.faq }}</a>
+    </nav>
+    <div class="top-end">
+      <div class="langs" role="group" aria-label="Language">
+        {% for l in langs %}
+        <a href="{{ prefix(l) }}{{ path }}" lang="{{ l }}" hreflang="{{ l }}"{% if l == lang %} aria-current="true"{% endif %} title="{{ names[l] }}">{{ l|upper }}</a>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero hero-game">
+  <div class="wrap hero-say">
+    <h1>{{ g.h1 }}</h1>
+    <p class="lede">{{ g.say }}</p>
+    <div class="cta">
+      <a class="btn" href="{{ play }}" rel="noopener">{{ t.hero.cta_play }}</a>
+      <a class="btn btn-line" href="/pc/">{{ t.hero.cta_bridge }}</a>
+    </div>
+    <p class="fine">{{ g.covers }} {{ t.hero.fine }}</p>
+  </div>
+  {% if g.clips %}
+  <div class="wrap game-film">
+    <div class="device tablet"><video data-clip="dash" data-game="{{ g.clips }}" muted playsinline loop preload="none" width="1536" height="1000" poster="/assets/clips/{{ g.clips }}-dash.jpg?v={{ cv }}" aria-label="{{ t.hero.video_alt }}"></video></div>
+    <p class="fine">{{ w.seen }}</p>
+  </div>
+  {% endif %}
+</section>
+
+<section class="band">
+  <div class="wrap game-two">
+    <div>
+      <h2>{{ w.what }}</h2>
+      <ul class="ticks">
+        {% for c in g.caps %}
+        <li>{{ c }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div>
+      <h2>{{ w.price }}</h2>
+      <p class="intro">{{ g.price }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>{{ w.start }}</h2>
+    <ol class="game-steps">
+      {% for s in w.start_steps %}
+      <li>{{ s }}</li>
+      {% endfor %}
+      <li>{{ g.setup }}</li>
+    </ol>
+    <p class="start-more"><a class="btn" href="/pc/">{{ t.hero.cta_bridge }}</a> <a class="start-video" href="{{ prefix(lang) }}/raptordash/guide/">{{ w.guide }}</a></p>
+  </div>
+</section>
+
+{% if g.box or g.box_say %}
+<section class="band">
+  <div class="wrap">
+    <h2>{{ w.box_h }}</h2>
+    <p class="intro">{{ g.box_say or w.box_say }}{% if g.box_for %} {{ g.box_for }}{% endif %}</p>
+    {% if g.box %}
+    <div class="keys">
+      {% for tab in g.box %}
+      <div class="keys-tab">
+        <h3>{{ tab.label }}</h3>
+        {% if tab.knobs %}<p><b>{{ w.knobs }}</b> {{ tab.knobs|join(', ') }}</p>{% endif %}
+        {% for label, keys in tab.groups %}
+        <p><b>{{ label }}</b> {{ keys|join(', ') }}</p>
+        {% endfor %}
+      </div>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</section>
+{% endif %}
+
+<section class="band">
+  <div class="wrap">
+    <h2>{{ w.more }}</h2>
+    <p class="game-links">
+      {% for o in others %}
+      <a href="{{ prefix(lang) }}/raptordash/games/{{ o.slug }}/">{{ o.name }}</a>
+      {% endfor %}
+    </p>
+    <p class="start-more"><a href="{{ prefix(lang) }}/raptordash/">{{ g.all }}</a></p>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><a href="{{ prefix(lang) }}/">{{ t.footer.studio }}</a></p>
+    <p class="foot-links">
+      <a href="{{ prefix(lang) }}/privacy/">{{ t.footer.privacy }}</a>
+      <a href="{{ prefix(lang) }}/terms/">{{ t.footer.terms }}</a>
+      <a href="mailto:support@icszstudios.com">{{ t.footer.contact }}</a>
+    </p>
+    <p class="fine">{{ t.footer.trademarks }}</p>
+  </div>
+</footer>
+<script src="/assets/site.js?v={{ v }}" defer></script>
+</body>
+</html>
